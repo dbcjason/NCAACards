@@ -169,6 +169,43 @@ def fetch_text(url: str) -> str:
     return fetch_bytes(url).decode("utf-8", errors="replace")
 
 
+def fetch_best_csv(url: str, headers: list[str]) -> list[list[str]]:
+    """Fetch all Bart endpoint variants and keep the most advanced snapshot.
+
+    Bart's direct, www, and translation-proxy endpoints can be on different
+    CDN edges during the season. A valid response is not necessarily the
+    newest response, so selecting the first successful fetch can silently
+    roll the season back.
+    """
+    candidates: list[tuple[tuple[float, float, int], list[list[str]]]] = []
+    errors: list[str] = []
+    for candidate in fetch_candidates(url):
+        try:
+            txt = fetch_text(candidate)
+            parsed = [r for r in csv.reader(txt.splitlines()) if r]
+            if not parsed:
+                continue
+            rows = [
+                {headers[i]: value for i, value in enumerate(row[:len(headers)])}
+                for row in parsed
+            ]
+            gps: list[float] = []
+            for row in rows:
+                try:
+                    gps.append(float(row.get("GP", "")))
+                except (TypeError, ValueError):
+                    continue
+            score = (sum(gps), max(gps, default=0.0), len(rows))
+            candidates.append((score, parsed))
+            print(f"[bart-refresh] candidate score={score} url={candidate}", flush=True)
+        except Exception as exc:
+            errors.append(f"{candidate}: {exc}")
+    if not candidates:
+        detail = "; ".join(errors[-3:])
+        raise RuntimeError(f"No usable Bart CSV response for {url}. {detail}")
+    return max(candidates, key=lambda item: item[0])[1]
+
+
 def ensure_dir(p: Path) -> None:
     p.mkdir(parents=True, exist_ok=True)
 
@@ -193,10 +230,7 @@ def write_csv(path: Path, header: list[str], rows: list[dict[str, str]]) -> None
 
 def refresh_advstats(bt_dir: Path, year: int, history_start: int = 2010) -> None:
     url = f"https://barttorvik.com/getadvstats.php?year={year}&csv=1"
-    txt = fetch_text(url)
-    parsed = [r for r in csv.reader(txt.splitlines()) if r]
-    if not parsed:
-        raise RuntimeError(f"Empty advstats response for {year}")
+    parsed = fetch_best_csv(url, BT_ADV_HEADERS)
 
     # getadvstats.php returns data rows only (no header row).
     h26 = list(BT_ADV_HEADERS)
