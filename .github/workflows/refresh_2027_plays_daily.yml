@@ -1,0 +1,66 @@
+name: Refresh 2027 Plays (Daily)
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: "Optional YYYY-MM-DD; blank uses yesterday ET"
+        required: false
+        default: ""
+  schedule:
+    - cron: '30 10 * * *'
+
+concurrency:
+  group: refresh-2027-plays-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            .github/workflows
+            cbbd_seasons/2026-2027/tables
+            cbbd_seasons/2026-2027/manifest
+            player_cards_pipeline/scripts/refresh_2026_plays_daily_append.py
+            player_cards_pipeline/scripts/build_pbp_player_cache.py
+            player_cards_pipeline/data/cache/pbp
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Append 2027 plays
+        run: |
+          EXTRA_ARGS=""
+          if [ -n "${{ github.event.inputs.target_date }}" ]; then
+            EXTRA_ARGS="--date ${{ github.event.inputs.target_date }}"
+          fi
+          python3 player_cards_pipeline/scripts/refresh_2026_plays_daily_append.py \
+            --project-root . \
+            --season 2027 \
+            ${EXTRA_ARGS}
+      - name: Build compact card caches
+        run: |
+          if [ -f cbbd_seasons/2026-2027/tables/plays_regular.csv ]; then
+            python3 player_cards_pipeline/scripts/build_pbp_player_cache.py \
+              --plays-csv cbbd_seasons/2026-2027/tables/plays_regular.csv \
+              --season 2027 \
+              --out-dir player_cards_pipeline/data/cache/pbp
+          else
+            echo "No 2027 regular-season plays file yet; leaving the existing cache unchanged."
+          fi
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f cbbd_seasons/2026-2027/tables/ cbbd_seasons/2026-2027/manifest/ || true
+          git add -f player_cards_pipeline/data/cache/pbp/2027_shots.csv player_cards_pipeline/data/cache/pbp/2027_team_impact.csv || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh 2027 plays datasets"
+          git pull --rebase origin main
+          git push origin main
