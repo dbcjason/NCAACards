@@ -1,0 +1,24 @@
+{
+  "ingested_dates": [
+    "2027:2026-12-05"
+  ],
+  "history": [
+    {
+      "ingest_key": "2027:2026-12-05",
+      "season": 2027,
+      "date": "2026-12-05",
+      "games": 10,
+      "target_game_ids": 10,
+      "matched_teams": 20,
+      "unmatched_teams": [],
+      "rows_appended": {
+        "plays_regular": 9530,
+        "plays_postseason": 0,
+        "plays_daily_unknown_game_map": 0,
+        "plays_fullseason": 9530
+      },
+      "request_count": 22,
+      "finished_utc": "2026-12-07T00:59:34.372091Z"
+    }
+  ]
+}
