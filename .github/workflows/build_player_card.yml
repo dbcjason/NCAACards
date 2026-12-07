@@ -35,17 +35,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            cbb_player_cards_v1/
-            player_cards_pipeline/config/
-            player_cards_pipeline/data/bt/
-            player_cards_pipeline/data/manual/
-            cbbd_seasons/2025-2026/tables/plays_regular.csv
-            cbbd_seasons/2026-2027/tables/plays_regular.csv
 
       - name: Setup Python
         uses: actions/setup-python@v5
