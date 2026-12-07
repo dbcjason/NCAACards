@@ -25,21 +25,6 @@ on:
         required: false
         default: false
         type: boolean
-      include_plays_data:
-        description: "Include raw plays/PBP inputs (optional; daily compact cache is automatic)"
-        required: false
-        default: false
-        type: boolean
-      transfer_up:
-        description: "Render Transfer Up Projection instead of draft projection (default keeps draft projection)"
-        required: false
-        default: false
-        type: boolean
-      destination_conference:
-        description: "Destination conference for Transfer Up projection"
-        required: false
-        default: ""
-        type: string
 
 jobs:
   build-card:
@@ -48,28 +33,8 @@ jobs:
       contents: write
 
     steps:
-      - name: Checkout (sparse)
+      - name: Checkout
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-          filter: blob:none
-          sparse-checkout: |
-            .github/workflows
-            cbb_player_cards_v1
-            player_cards_pipeline/config
-            player_cards_pipeline/output
-            player_cards_pipeline/data/manual/bio
-            player_cards_pipeline/data/manual/rsci
-
-      - name: Optionally include raw plays/PBP paths
-        if: ${{ github.event.inputs.include_plays_data == 'true' }}
-        run: |
-          git sparse-checkout add \
-            player_cards_pipeline/data/manual/pbp_metrics \
-            player_cards_pipeline/data/manual/plays_by_year \
-            cbbd_seasons/2024-2025/tables \
-            cbbd_seasons/2025-2026/tables \
-            cbbd_seasons/2026-2027/tables
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -78,43 +43,44 @@ jobs:
 
       - name: Resolve config paths
         id: cfg
+        env:
+          INPUT_YEAR: ${{ github.event.inputs.year }}
+          INPUT_PLAYER: ${{ github.event.inputs.player }}
+          INPUT_TEAM: ${{ github.event.inputs.team }}
+          INPUT_OUTPUT_FILENAME: ${{ github.event.inputs.output_filename }}
         run: |
           python3 - <<'PY'
           import json
+          import os
           from pathlib import Path
 
           root = Path('.').resolve()
           cfg_path = root / 'player_cards_pipeline' / 'config' / 'settings.json'
           cfg = json.loads(cfg_path.read_text(encoding='utf-8'))
 
-          year = '${{ github.event.inputs.year }}'.strip()
+          year = os.environ.get('INPUT_YEAR', '').strip()
           if not year:
               raise SystemExit('Missing input: year')
 
           def resolve_from_repo(value: str) -> str:
               p = (root / 'player_cards_pipeline' / value).resolve()
               return str(p)
-          
-          def resolve_path(value: str) -> str:
-              p = Path(value)
-              if p.is_absolute():
-                  return str(p)
-              return resolve_from_repo(value)
 
           plays_map = cfg.get('plays_csv_by_year', {})
           adv_map = cfg.get('advgames_csv_by_year', {})
           pbp_map = cfg.get('pbp_metrics_csv_by_year', {})
-          include_plays = '${{ github.event.inputs.include_plays_data }}'.strip().lower() == 'true'
+
+          plays = plays_map.get(year, '')
+          if not plays:
+              raise SystemExit(f'No plays_csv_by_year entry for year={year} in settings.json')
 
           env_lines = []
           env_lines.append(f"YEAR={year}")
-          plays = plays_map.get(year, '').strip()
-          if include_plays and plays:
-              env_lines.append(f"PLAYS_CSV={resolve_from_repo(plays)}")
+          env_lines.append(f"PLAYS_CSV={resolve_from_repo(plays)}")
 
           bio = cfg.get('bio_csv', '').strip()
           if bio:
-              env_lines.append(f"BIO_CSV={resolve_path(bio)}")
+              env_lines.append(f"BIO_CSV={bio}")
 
           bt = cfg.get('bt_advstats_csv', '').strip()
           if bt:
@@ -125,95 +91,40 @@ jobs:
               env_lines.append(f"ADVGAMES_CSV={resolve_from_repo(adv)}")
 
           pbp = pbp_map.get(year, '').strip()
-          if include_plays and pbp:
+          if pbp:
               env_lines.append(f"PBP_METRICS_CSV={resolve_from_repo(pbp)}")
 
           bt_ps_tpl = cfg.get('bt_playerstat_url_template', 'https://barttorvik.com/{year}_pbp_playerstat_array.json')
           env_lines.append(f"BT_PLAYERSTAT_URL_TEMPLATE={bt_ps_tpl}")
 
-          out_name = '${{ github.event.inputs.output_filename }}'.strip()
+          out_name = os.environ.get('INPUT_OUTPUT_FILENAME', '').strip()
           if not out_name:
-              safe_player = ''.join(ch.lower() if ch.isalnum() else '_' for ch in '${{ github.event.inputs.player }}').strip('_')
+              safe_player = ''.join(ch.lower() if ch.isalnum() else '_' for ch in os.environ.get('INPUT_PLAYER', '')).strip('_')
               out_name = f"{safe_player}_{year}.html"
           out_path = root / 'player_cards_pipeline' / 'output' / out_name
           out_path.parent.mkdir(parents=True, exist_ok=True)
           env_lines.append(f"OUT_HTML={str(out_path)}")
-          cache_db = root / 'player_cards_pipeline' / 'data' / 'cache' / 'card_sections' / f"{year}.sqlite"
-          env_lines.append(f"CARD_CACHE_DB={str(cache_db)}")
 
           env_file = Path('${{ github.env }}')
           with env_file.open('a', encoding='utf-8') as f:
               for line in env_lines:
                   f.write(line + '\n')
-
-      - name: Fetch only requested season data
-        shell: bash
-        run: |
-          set -euo pipefail
-          repo_root="$GITHUB_WORKSPACE"
-          rel_path() {
-            local value="$1"
-            printf '%s\n' "${value#${repo_root}/}"
-          }
-          bt_rel="$(rel_path "$BT_CSV")"
-          adv_rel="$(rel_path "${ADVGAMES_CSV:-}")"
-          patterns=(
-            "/.github/workflows/"
-            "/cbb_player_cards_v1/"
-            "/player_cards_pipeline/config/"
-            "/player_cards_pipeline/output/"
-            "/player_cards_pipeline/data/manual/bio/"
-            "/player_cards_pipeline/data/manual/rsci/"
-            "/player_cards_pipeline/data/bt/bt_playerstat_${YEAR}.csv"
-            "/player_cards_pipeline/data/bt/raw_playerstat_json/${YEAR}_pbp_playerstat_array.json"
-            "/player_cards_pipeline/data/cache/card_sections/${YEAR}.sqlite"
-            "/player_cards_pipeline/data/manual/enriched_players/by_script_season/players_all_Men_scriptSeason_${YEAR}_fromJsonYear_$((YEAR - 1)).json"
-            "/${bt_rel}"
-          )
-          if [ -n "$adv_rel" ]; then
-            patterns+=("/${adv_rel}")
-          fi
-          if [ "${{ github.event.inputs.include_plays_data }}" = "true" ]; then
-            patterns+=(
-              "/player_cards_pipeline/data/manual/pbp_metrics/${YEAR}/"
-              "/player_cards_pipeline/data/manual/plays_by_year/${YEAR}/"
-              "/cbbd_seasons/"
-            )
-          fi
-          git sparse-checkout set --no-cone "${patterns[@]}"
+          PY
 
       - name: Validate required files
         run: |
+          test -f "$PLAYS_CSV" || (echo "Missing plays CSV: $PLAYS_CSV" && exit 1)
           test -f "$BT_CSV" || (echo "Missing BT CSV: $BT_CSV" && exit 1)
-          if [ -f "${CARD_CACHE_DB:-}" ]; then
-            echo "Card cache present: $CARD_CACHE_DB"
-            python3 -c 'import os,sqlite3;p=os.environ.get("CARD_CACHE_DB","");conn=sqlite3.connect(p);n=conn.execute("SELECT COUNT(*) FROM card_cache").fetchone()[0];md=dict(conn.execute("SELECT key, value FROM metadata").fetchall());conn.close();print(f"Card cache rows={n} season={md.get(\"season\")} min_games={md.get(\"min_games\")} schema={md.get(\"schema_version\")}")' || echo "Card cache read error"
-          else
-            echo "Card cache missing: ${CARD_CACHE_DB:-<unset>}"
-          fi
-
-      - name: Expand gz plays (if needed)
-        run: |
-          if [[ -n "${PLAYS_CSV:-}" && "$PLAYS_CSV" == *.gz ]]; then
-            OUT="${RUNNER_TEMP}/plays_unzipped.csv"
-            gunzip -c "$PLAYS_CSV" > "$OUT"
-            echo "PLAYS_CSV=$OUT" >> "$GITHUB_ENV"
-          fi
 
       - name: Build card
         run: |
           CMD=(python3 cbb_player_cards_v1/build_player_card.py \
+            --plays-csv "$PLAYS_CSV" \
             --player "${{ github.event.inputs.player }}" \
             --season "$YEAR" \
             --bt-csv "$BT_CSV" \
             --bt-playerstat-url-template "$BT_PLAYERSTAT_URL_TEMPLATE" \
-            --no-transfer-up \
-            --card-cache-db "$CARD_CACHE_DB" \
             --out-html "$OUT_HTML")
-
-          if [ -n "${PLAYS_CSV:-}" ] && [ -f "$PLAYS_CSV" ]; then
-            CMD+=(--plays-csv "$PLAYS_CSV")
-          fi
 
           if [ -n "${{ github.event.inputs.team }}" ]; then
             CMD+=(--team "${{ github.event.inputs.team }}")
@@ -227,43 +138,9 @@ jobs:
           if [ -n "${PBP_METRICS_CSV:-}" ] && [ -f "$PBP_METRICS_CSV" ]; then
             CMD+=(--pbp-metrics-csv "$PBP_METRICS_CSV")
           fi
-          if [ "${{ github.event.inputs.transfer_up }}" = "true" ]; then
-            CMD+=(--transfer-up)
-          fi
-          if [ -n "${{ github.event.inputs.destination_conference }}" ]; then
-            CMD+=(--destination-conference "${{ github.event.inputs.destination_conference }}")
-          fi
 
           echo "Running: ${CMD[*]}"
           "${CMD[@]}"
-
-
-      - name: Add browser-open HTML link to run summary
-        run: |
-          python3 - <<'PY'
-          import base64
-          from pathlib import Path
-
-          out = Path("${OUT_HTML}")
-          if not out.exists():
-              summary = Path("${GITHUB_STEP_SUMMARY}")
-              summary.open("a", encoding="utf-8").write("\n### HTML Preview Link\nOutput HTML not found; run likely failed before render.\n")
-              raise SystemExit(0)
-
-          b = out.read_bytes()
-          max_bytes = 800_000
-          summary = Path("${GITHUB_STEP_SUMMARY}")
-          if len(b) > max_bytes:
-              summary.open("a", encoding="utf-8").write(
-                  f"\n### HTML Preview Link\nGenerated file is too large ({len(b)} bytes) for inline data URL in summary. Use artifact section.\n"
-              )
-          else:
-              data_url = "data:text/html;base64," + base64.b64encode(b).decode("ascii")
-              summary.open("a", encoding="utf-8").write(
-                  "\n### HTML Preview Link\n"
-                  f"[Open Generated HTML]({data_url})\n"
-              )
-          PY
 
       - name: Upload card artifact
         uses: actions/upload-artifact@v4
@@ -276,23 +153,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          # Bring local main up to date before staging output to reduce push races.
-          git pull --rebase --autostash origin main || true
-          git add --sparse -f "$OUT_HTML"
+          git add "$OUT_HTML"
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0
           fi
           git commit -m "Build player card: ${{ github.event.inputs.player }} (${{ github.event.inputs.year }})"
-          for attempt in 1 2 3; do
-            if git push origin main; then
-              exit 0
-            fi
-            echo "Push rejected, rebasing attempt ${attempt}..."
-            git pull --rebase --autostash origin main || {
-              git rebase --abort || true
-              sleep 2
-            }
-          done
-          echo "Failed to push after 3 attempts"
-          exit 1
+          git push
