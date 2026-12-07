@@ -349,7 +349,7 @@ def main() -> None:
     for index, team in enumerate(matched_teams, start=1):
         team_id = team.get("team_id")
         team_name = str(team.get("team_name") or "")
-        status, payload = client.get("/plays/team", {"season": args.season, "team": team_id if team_id else team_name})
+        status, payload = client.get("/plays/team", {"season": args.season, "team": team_name})
         plays = to_records(payload) if status == 200 else []
         for row in plays:
             gid = row.get("gameId")
@@ -380,6 +380,11 @@ def main() -> None:
             )
 
     full_rows = [*regular_rows, *postseason_rows, *unknown_rows]
+    if not full_rows:
+        raise RuntimeError(
+            f"No play rows matched {len(target_game_ids)} games for {args.date}; "
+            "leaving the manifest unchanged so the date can be retried."
+        )
     wrote_regular = append_csv(tables / "plays_regular.csv", regular_rows)
     wrote_post = append_csv(tables / "plays_postseason.csv", postseason_rows)
     wrote_unknown = append_csv(tables / "plays_daily_unknown_game_map.csv", unknown_rows)
