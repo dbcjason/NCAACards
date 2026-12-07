@@ -1,6 +1,7 @@
 {
   "ingested_dates": [
-    "2027:2026-12-05"
+    "2027:2026-12-05",
+    "2027:2026-12-06"
   ],
   "history": [
     {
@@ -19,6 +20,23 @@
       },
       "request_count": 22,
       "finished_utc": "2026-12-07T00:59:34.372091Z"
+    },
+    {
+      "ingest_key": "2027:2026-12-06",
+      "season": 2027,
+      "date": "2026-12-06",
+      "games": 11,
+      "target_game_ids": 11,
+      "matched_teams": 22,
+      "unmatched_teams": [],
+      "rows_appended": {
+        "plays_regular": 10862,
+        "plays_postseason": 0,
+        "plays_daily_unknown_game_map": 0,
+        "plays_fullseason": 10862
+      },
+      "request_count": 24,
+      "finished_utc": "2026-12-07T23:56:14.441686Z"
     }
   ]
 }
