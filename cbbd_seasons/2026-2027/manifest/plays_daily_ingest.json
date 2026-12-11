@@ -3,7 +3,8 @@
     "2027:2026-12-05",
     "2027:2026-12-06",
     "2027:2026-12-07",
-    "2027:2026-12-08"
+    "2027:2026-12-08",
+    "2027:2026-12-09"
   ],
   "history": [
     {
@@ -75,6 +76,30 @@
       },
       "request_count": 21,
       "finished_utc": "2026-12-10T01:01:39.903976Z"
+    },
+    {
+      "ingest_key": "2027:2026-12-09",
+      "season": 2027,
+      "date": "2026-12-09",
+      "games": 22,
+      "target_game_ids": 22,
+      "matched_teams": 38,
+      "unmatched_teams": [
+        "Baptist Bible",
+        "Bryant & Stratton",
+        "Defiance",
+        "Johnson & Wales (RI)",
+        "Point University",
+        "St. Ambrose"
+      ],
+      "rows_appended": {
+        "plays_regular": 16983,
+        "plays_postseason": 0,
+        "plays_daily_unknown_game_map": 0,
+        "plays_fullseason": 16983
+      },
+      "request_count": 40,
+      "finished_utc": "2026-12-11T03:42:20.015687Z"
     }
   ]
 }
