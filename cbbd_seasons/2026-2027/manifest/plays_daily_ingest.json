@@ -4,7 +4,8 @@
     "2027:2026-12-06",
     "2027:2026-12-07",
     "2027:2026-12-08",
-    "2027:2026-12-09"
+    "2027:2026-12-09",
+    "2027:2026-12-10"
   ],
   "history": [
     {
@@ -100,6 +101,30 @@
       },
       "request_count": 40,
       "finished_utc": "2026-12-11T03:42:20.015687Z"
+    },
+    {
+      "ingest_key": "2027:2026-12-10",
+      "season": 2027,
+      "date": "2026-12-10",
+      "games": 19,
+      "target_game_ids": 19,
+      "matched_teams": 32,
+      "unmatched_teams": [
+        "Apprentice School",
+        "Barry University",
+        "Bryant & Stratton-Syracuse",
+        "Cornerstone University",
+        "Rhode Island College",
+        "Voorhees"
+      ],
+      "rows_appended": {
+        "plays_regular": 15101,
+        "plays_postseason": 0,
+        "plays_daily_unknown_game_map": 0,
+        "plays_fullseason": 15101
+      },
+      "request_count": 34,
+      "finished_utc": "2026-12-12T03:33:54.345016Z"
     }
   ]
 }
