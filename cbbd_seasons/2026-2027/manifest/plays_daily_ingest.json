@@ -5,7 +5,8 @@
     "2027:2026-12-07",
     "2027:2026-12-08",
     "2027:2026-12-09",
-    "2027:2026-12-10"
+    "2027:2026-12-10",
+    "2027:2026-12-11"
   ],
   "history": [
     {
@@ -125,6 +126,25 @@
       },
       "request_count": 34,
       "finished_utc": "2026-12-12T03:33:54.345016Z"
+    },
+    {
+      "ingest_key": "2027:2026-12-11",
+      "season": 2027,
+      "date": "2026-12-11",
+      "games": 8,
+      "target_game_ids": 8,
+      "matched_teams": 15,
+      "unmatched_teams": [
+        "Spalding"
+      ],
+      "rows_appended": {
+        "plays_regular": 6478,
+        "plays_postseason": 0,
+        "plays_daily_unknown_game_map": 0,
+        "plays_fullseason": 6478
+      },
+      "request_count": 17,
+      "finished_utc": "2026-12-13T02:09:46.483595Z"
     }
   ]
 }
