@@ -6,7 +6,8 @@
     "2027:2026-12-08",
     "2027:2026-12-09",
     "2027:2026-12-10",
-    "2027:2026-12-11"
+    "2027:2026-12-11",
+    "2027:2026-12-12"
   ],
   "history": [
     {
@@ -145,6 +146,26 @@
       },
       "request_count": 17,
       "finished_utc": "2026-12-13T02:09:46.483595Z"
+    },
+    {
+      "ingest_key": "2027:2026-12-12",
+      "season": 2027,
+      "date": "2026-12-12",
+      "games": 6,
+      "target_game_ids": 6,
+      "matched_teams": 10,
+      "unmatched_teams": [
+        "Cumberland (TN)",
+        "Kentucky Christian"
+      ],
+      "rows_appended": {
+        "plays_regular": 4761,
+        "plays_postseason": 0,
+        "plays_daily_unknown_game_map": 0,
+        "plays_fullseason": 4761
+      },
+      "request_count": 12,
+      "finished_utc": "2026-12-14T02:06:10.958059Z"
     }
   ]
 }
