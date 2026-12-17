@@ -9,7 +9,8 @@
     "2027:2026-12-11",
     "2027:2026-12-12",
     "2027:2026-12-14",
-    "2027:2026-12-15"
+    "2027:2026-12-15",
+    "2027:2026-12-16"
   ],
   "history": [
     {
@@ -202,6 +203,27 @@
       },
       "request_count": 8,
       "finished_utc": "2026-12-16T19:59:37.961311Z"
+    },
+    {
+      "ingest_key": "2027:2026-12-16",
+      "season": 2027,
+      "date": "2026-12-16",
+      "games": 16,
+      "target_game_ids": 16,
+      "matched_teams": 29,
+      "unmatched_teams": [
+        "Bluefield University",
+        "Lesley University",
+        "Westminster (MO)"
+      ],
+      "rows_appended": {
+        "plays_regular": 13180,
+        "plays_postseason": 0,
+        "plays_daily_unknown_game_map": 0,
+        "plays_fullseason": 13180
+      },
+      "request_count": 31,
+      "finished_utc": "2026-12-17T16:46:48.544438Z"
     }
   ]
 }
