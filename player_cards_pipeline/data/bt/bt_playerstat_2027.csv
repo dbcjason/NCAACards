@@ -1,7 +1,7 @@
 year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assisted,three_made,three_miss,three_assisted,dunks_made,dunks_miss,dunks_assisted
 2027,70501,Rahmir Moore,Delaware St.,1,2,1,0,7,0,2,2,2,0,0,0
 2027,70941,Steele Venters,Washington,3,2,2,0,5,0,32,38,31,0,0,0
-2027,71840,Liam McChesney,Manhattan,6,5,3,2,1,1,7,22,5,2,0,2
+2027,71840,Liam McChesney,Manhattan,7,6,4,2,2,1,10,27,8,2,0,2
 2027,72254,Jahari Long,Wichita St.,8,11,1,4,8,0,15,25,8,0,0,0
 2027,72501,Jay Rodgers,Penn St.,4,5,2,1,4,0,5,3,4,0,0,0
 2027,72799,Cam'Ron Fletcher,High Point,32,13,23,1,3,0,7,19,7,14,0,13
@@ -14,7 +14,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,74189,James Graham,Alabama A&M,17,10,10,18,15,4,21,30,16,8,0,6
 2027,74203,Franck Kepnang,Kentucky,11,5,6,0,5,0,0,0,0,6,1,4
 2027,74229,Trey Patterson,Saint Peter's,5,6,4,3,3,2,3,13,3,0,0,0
-2027,74336,Daeshun Ruffin,Jackson St.,7,7,0,6,17,0,1,16,1,0,0,0
+2027,74336,Daeshun Ruffin,Jackson St.,9,8,1,7,20,0,3,18,3,0,0,0
 2027,74339,Jalen Haynes,Dayton,18,7,13,6,10,2,0,7,0,0,0,0
 2027,74405,Tahj Staveskie,Akron,9,5,0,11,16,2,24,60,18,0,0,0
 2027,74410,Robert Vaihola,San Jose St.,41,13,30,3,6,0,0,0,0,0,0,0
@@ -42,7 +42,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,75076,Brent Bland,Miami FL,5,4,1,1,2,1,20,36,20,0,0,0
 2027,75086,Chris Walker,Norfolk St.,12,6,5,0,6,0,18,50,18,2,0,1
 2027,75107,RJ Keene,N.C. State,0,0,0,0,0,0,3,6,3,0,0,0
-2027,75182,Will Felton,North Carolina A&T,24,26,11,2,4,0,0,0,0,0,0,0
+2027,75182,Will Felton,North Carolina A&T,31,31,17,2,4,0,0,0,0,1,0,1
 2027,75184,Demari Williams,UTSA,6,4,1,7,4,4,3,4,3,0,0,0
 2027,75251,Kehlin Farooq,Texas Southern,5,14,0,3,4,1,1,16,1,1,1,0
 2027,75281,Babacar Faye,Utah,11,6,9,0,1,0,0,2,0,6,1,5
@@ -91,12 +91,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76023,Joe Hurlburt,The Citadel,15,9,9,2,4,0,12,16,12,6,1,4
 2027,76026,Tavi Jackson,Eastern Washington,0,3,0,3,2,0,1,2,1,0,0,0
 2027,76027,Jack Payne,Long Beach St.,18,20,6,4,4,2,7,26,7,4,2,3
-2027,76029,KyeRon Lindsay-Martin,UAB,10,5,6,11,15,8,0,2,0,1,0,1
+2027,76029,KyeRon Lindsay-Martin,UAB,14,11,7,14,16,10,0,2,0,1,0,1
 2027,76030,Brandon Klatsky,Georgia,0,0,0,0,0,0,1,0,1,0,0,0
 2027,76031,Jaden Newell,Jacksonville,5,1,3,0,2,0,0,0,0,0,0,0
 2027,76032,Emil Skytta,Portland St.,11,9,6,3,4,2,0,8,0,0,0,0
 2027,76060,Keyshawn Hall,St. John's,57,26,24,5,18,0,21,35,18,4,0,4
-2027,76066,Josiah Sabino,Manhattan,44,39,26,2,8,2,3,17,3,4,2,3
+2027,76066,Josiah Sabino,Manhattan,48,42,29,2,8,2,3,18,3,5,2,4
 2027,76068,Michael Wolf,Xavier,0,1,0,1,0,1,0,2,0,0,0,0
 2027,76069,Josiah Davis,Cal St. Northridge,31,39,4,6,10,1,0,3,0,1,1,1
 2027,76074,Cam Thrower,Elon,9,8,1,1,5,0,12,22,10,0,0,0
@@ -164,7 +164,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76365,Elijah Brooks,Florida Gulf Coast,28,19,6,3,9,0,1,1,1,2,1,2
 2027,76366,Chase Martin,Oral Roberts,8,5,5,5,6,2,2,5,2,0,0,0
 2027,76367,Amarri Monroe,Syracuse,30,4,13,2,2,1,14,25,14,4,1,1
-2027,76368,"Anthony Arrington, Jr.",Mount St. Mary's,16,16,2,13,27,2,12,17,10,0,0,0
+2027,76368,"Anthony Arrington, Jr.",Mount St. Mary's,16,16,2,15,28,2,14,22,12,0,0,0
 2027,76372,Rex Sunderland,Utah Tech,0,0,0,0,0,0,0,1,0,0,0,0
 2027,76374,Ridvan Tutic,Sacramento St.,3,4,3,0,2,0,0,0,0,1,0,1
 2027,76375,Braden Appelhans,Xavier,0,0,0,1,1,1,0,2,0,0,0,0
@@ -182,7 +182,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76454,Adante’ Holiman,Old Dominion,16,10,2,2,9,0,23,41,17,0,0,0
 2027,76455,Isaiah Barganier,Alabama St.,6,9,2,2,1,1,1,14,1,0,0,0
 2027,76457,Brandon Walker,Jacksonville St.,7,0,3,0,3,0,0,2,0,0,0,0
-2027,76458,Wilguens Junior Exacte,Mount St. Mary's,30,23,16,6,6,2,7,25,7,2,0,1
+2027,76458,Wilguens Junior Exacte,Mount St. Mary's,32,25,16,7,7,2,7,30,7,2,0,1
 2027,76460,Ryan Zan,New Hampshire,24,22,12,4,10,0,24,42,24,2,0,2
 2027,76461,Chris Dockery,Nebraska Omaha,2,2,1,0,1,0,0,3,0,0,0,0
 2027,76475,Cade Bennett,Northern Arizona,3,2,0,0,0,0,12,14,10,0,0,0
@@ -220,7 +220,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76582,MJ Collins,Cincinnati,32,8,16,5,9,2,14,33,12,8,0,5
 2027,76583,Rodney Rice,USC,11,12,3,14,22,4,29,46,17,0,0,0
 2027,76603,Jevon Hill,San Diego,2,0,2,0,0,0,30,36,28,0,0,0
-2027,76604,AJ Storr,UNLV,6,4,2,1,5,0,0,5,0,0,1,0
+2027,76604,AJ Storr,UNLV,11,4,4,1,7,0,0,7,0,0,1,0
 2027,76606,Kalen Garry,South Dakota St.,6,5,1,3,4,0,5,4,4,0,0,0
 2027,76610,Paul McMillan IV,Alabama St.,24,25,7,6,15,1,11,18,7,0,0,0
 2027,76611,A'lahn Sumler,Pittsburgh,17,11,6,5,20,1,21,29,15,0,0,0
@@ -237,22 +237,22 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76658,Javan Simmons,Ohio,39,16,18,2,8,0,3,8,3,5,0,5
 2027,76661,Cade Hornecker,Abilene Christian,3,0,3,0,2,0,0,0,0,1,0,1
 2027,76665,Dylan Williamson,Rhode Island,15,19,2,17,12,1,20,39,11,0,0,0
-2027,76674,Tafara Gapare,Coppin St.,22,16,10,4,12,1,10,26,6,3,0,2
-2027,76679,Kareem Watson,Wagner,8,4,3,6,10,1,15,32,14,0,0,0
+2027,76674,Tafara Gapare,Coppin St.,22,18,10,4,13,1,11,27,7,3,0,2
+2027,76679,Kareem Watson,Wagner,9,8,3,7,11,1,17,40,16,0,0,0
 2027,76691,Perry Smith Jr.,Delaware St.,17,10,6,2,5,1,1,4,1,1,0,0
 2027,76692,Jackson Skipper,Gardner Webb,6,10,1,1,2,0,10,20,8,0,0,0
 2027,76694,Kellen Thames,Saint Louis,63,18,32,4,1,0,2,4,2,15,3,7
-2027,76697,Jordan Pope,Texas A&M,10,3,5,12,5,2,25,30,18,0,0,0
+2027,76697,Jordan Pope,Texas A&M,11,3,5,12,5,2,26,39,18,0,0,0
 2027,76699,Cam Amboree,Southern,3,3,0,4,11,1,12,17,9,0,0,0
 2027,76703,Caleb Shaw,Grand Canyon,1,0,1,0,0,0,2,4,2,0,0,0
 2027,76705,Xavier Amos,Loyola Chicago,13,5,5,1,1,1,3,18,3,1,0,1
 2027,76708,Langston Reynolds,Northern Colorado,37,31,12,2,9,0,1,9,1,1,0,0
-2027,76713,B.J. Edwards,Oklahoma,23,18,6,4,18,0,17,27,11,1,0,0
+2027,76713,B.J. Edwards,Oklahoma,24,19,6,5,18,0,21,29,15,1,0,0
 2027,76717,Sami Pissis,Alabama A&M,6,8,0,10,23,1,16,22,10,0,0,0
 2027,76719,PJ Haggerty,Texas A&M,40,19,14,23,34,5,8,12,8,0,0,0
 2027,76736,Fredrick King,Creighton,20,8,11,2,6,2,0,0,0,7,1,6
-2027,76737,Ben Shtolzberg,Murray St.,8,4,3,1,2,1,10,9,10,0,0,0
-2027,76738,Sean Logan,Saint Joseph's,32,21,20,4,4,1,0,2,0,7,0,7
+2027,76737,Ben Shtolzberg,Murray St.,11,4,4,1,2,1,11,9,11,0,0,0
+2027,76738,Sean Logan,Saint Joseph's,35,21,22,4,7,1,0,2,0,9,0,9
 2027,76739,Reed Bailey,St. John's,7,8,2,0,5,0,0,0,0,0,0,0
 2027,76741,Cooper Noard,Samford,22,9,10,2,4,0,30,47,28,0,0,0
 2027,76746,Elijah Hulsewe,UCF,14,3,8,4,2,2,0,0,0,1,0,0
@@ -263,7 +263,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76759,Ryan Agarwal,Loyola Chicago,5,10,3,3,3,1,19,37,18,0,0,0
 2027,76760,Jalen Washington,Tennessee,7,4,6,2,3,1,0,0,0,3,0,2
 2027,76774,Halil Barre,Akron,5,4,3,0,2,0,0,2,0,0,0,0
-2027,76778,Terrance Ford Jr.,UNLV,0,3,0,0,1,0,1,9,1,0,0,0
+2027,76778,Terrance Ford Jr.,UNLV,0,4,0,0,1,0,1,9,1,0,0,0
 2027,76780,Dallin Hall,Utah St.,20,11,7,0,0,0,36,29,26,1,0,1
 2027,76784,Tanner Toolson,TCU,15,16,14,3,3,2,11,25,11,4,1,4
 2027,76785,Tanner Hayhurst,Western Michigan,6,5,5,0,4,0,11,19,11,0,0,0
@@ -274,14 +274,14 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76812,Dylan Anderson,Northern Arizona,3,2,3,2,3,1,5,10,5,1,1,1
 2027,76815,Filip Borovicanin,Xavier,26,8,13,5,9,3,7,23,7,3,0,2
 2027,76826,Jaden Alexander,Cal St. Bakersfield,21,21,9,3,16,1,18,25,17,4,0,3
-2027,76828,Shane Lancaster,North Carolina A&T,3,5,1,3,2,1,3,13,3,0,0,0
+2027,76828,Shane Lancaster,North Carolina A&T,3,5,1,3,2,1,3,16,3,0,0,0
 2027,76834,Davis Molnar,Furman,8,4,8,0,1,0,0,4,0,0,0,0
 2027,76836,Riley Kugel,UCF,19,15,7,11,16,0,14,34,9,1,1,0
 2027,76837,De'Ante Green,Tennessee Tech,24,13,14,3,8,1,12,25,12,4,0,2
 2027,76842,Tom House,Furman,10,12,4,1,1,0,22,35,21,0,0,0
 2027,76865,Trey Thomas,Alcorn St.,24,33,8,15,49,3,23,50,12,0,0,0
 2027,76872,Louis Hutchinson,West Georgia,3,4,1,3,9,3,8,15,8,2,0,1
-2027,76873,T.J. Caldwell,UAB,8,13,4,10,18,3,12,17,12,4,2,2
+2027,76873,T.J. Caldwell,UAB,9,13,4,10,19,3,12,18,12,4,2,2
 2027,76875,Malique Ewin,Oregon,43,21,20,6,13,2,0,1,0,8,2,4
 2027,76876,Robert Cowherd,Louisiana Monroe,3,6,1,5,14,1,8,25,8,0,0,0
 2027,76877,Luke Jungers,Iona,4,2,1,2,1,1,26,48,22,0,0,0
@@ -295,7 +295,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76897,Amaree Abram,Drexel,14,15,3,13,18,0,20,40,16,0,0,0
 2027,76901,Jordan Crawford,Missouri,1,1,0,0,0,0,3,4,3,0,0,0
 2027,76907,Amari Jedkins,Montana,3,4,2,0,1,0,2,5,2,1,1,0
-2027,76915,Ose Okojie,Howard,10,10,4,1,2,0,4,5,4,0,0,0
+2027,76915,Ose Okojie,Howard,15,12,6,1,2,0,4,8,4,1,0,1
 2027,76946,Rickey Bradley,VMI,23,35,3,23,20,1,7,28,2,0,0,0
 2027,76970,MJ Russell,Stephen F. Austin,18,18,5,1,8,0,2,22,2,3,1,1
 2027,76971,Alphonzo Billups III,Longwood,17,14,7,10,14,1,23,43,16,6,1,4
@@ -304,7 +304,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,76988,RaSheed Jones,Rutgers,2,0,2,3,1,0,11,17,9,1,0,1
 2027,76991,Marcus Kell,Furman,25,13,8,2,5,0,17,34,17,0,0,0
 2027,77000,Cole Farrell,Niagara,22,17,9,3,11,1,9,22,9,5,3,4
-2027,77003,Cale Jacobsen,Nebraska,19,9,6,7,8,1,4,9,4,0,0,0
+2027,77003,Cale Jacobsen,Nebraska,19,10,6,8,8,1,5,9,5,0,0,0
 2027,77009,Regimantas Ciunys,UMBC,7,3,6,0,1,0,0,2,0,0,0,0
 2027,77011,Christ Essandoko,Bowling Green,1,0,1,0,0,0,0,0,0,0,0,0
 2027,77015,Quinton Webb,Cal St. Northridge,0,1,0,0,0,0,0,1,0,0,0,0
@@ -319,8 +319,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77057,Duke Brennan,Oklahoma,12,9,11,1,0,0,0,0,0,2,0,2
 2027,77070,Khalil London,Louisiana Monroe,13,22,3,11,23,4,13,24,11,0,0,0
 2027,77071,Donovan Atwell,Texas Tech,3,0,2,0,3,0,20,42,20,0,0,0
-2027,77083,Rylan Griffen,Texas A&M,10,7,6,2,4,0,12,17,11,2,1,1
-2027,77085,Tyler Hendricks,Oklahoma,3,1,0,1,0,1,2,10,2,1,0,0
+2027,77083,Rylan Griffen,Texas A&M,12,9,7,2,5,0,12,21,11,2,1,1
+2027,77085,Tyler Hendricks,Oklahoma,3,1,0,1,0,1,3,12,3,1,0,0
 2027,77086,Quin Patterson,Idaho St.,0,0,0,0,0,0,2,7,2,0,0,0
 2027,77091,Cade Pendleton,UC San Diego,1,0,0,0,0,0,1,1,1,0,0,0
 2027,77092,Roddie Anderson III,Seton Hall,11,19,4,4,19,1,18,37,17,0,2,0
@@ -370,7 +370,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77239,Elijah Fisher,Seton Hall,28,20,18,2,5,0,7,8,7,3,2,3
 2027,77241,Jackson Paveletzke,Ohio,18,13,3,12,7,3,9,6,7,0,0,0
 2027,77243,Robert Jennings,Maryland,8,3,5,0,0,0,1,7,1,1,0,1
-2027,77244,Pop Isaacs,Oklahoma,8,8,3,4,3,1,27,40,23,0,0,0
+2027,77244,Pop Isaacs,Oklahoma,9,9,3,4,3,1,29,41,25,0,0,0
 2027,77251,Christian Reeves,Kansas,19,7,13,5,2,1,0,0,0,12,1,11
 2027,77254,Jaden Schutt,Kansas St.,6,4,4,2,7,0,23,42,22,1,0,1
 2027,77255,Noah Shelby,UT Arlington,1,0,1,1,9,0,30,33,28,0,0,0
@@ -378,8 +378,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77260,Ethan Potter,Utah Tech,28,18,21,27,21,6,2,10,2,7,0,6
 2027,77263,Jamal Sumlin,Kent St.,9,15,3,5,12,2,8,12,8,0,0,0
 2027,77264,Colin Smith,Northwestern,0,2,0,0,2,0,7,15,7,0,0,0
-2027,77276,Malik Messina-Moore,Illinois St.,21,9,8,15,13,4,18,40,13,1,0,0
-2027,77279,Connor Essegian,Nebraska,8,4,3,0,1,0,8,9,8,0,1,0
+2027,77276,Malik Messina-Moore,Illinois St.,25,9,8,15,15,4,21,42,15,1,0,0
+2027,77279,Connor Essegian,Nebraska,10,5,4,0,2,0,11,9,11,0,1,0
 2027,77280,Josh Ojianwuna,Ohio St.,6,3,6,0,2,0,0,0,0,2,0,2
 2027,77283,Rowan Brumbaugh,SMU,12,11,7,5,12,2,7,24,7,0,0,0
 2027,77284,Yoro Diallo,Notre Dame,3,4,1,0,1,0,0,1,0,1,0,1
@@ -439,21 +439,21 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77669,Emmanuel Okorafor,Wichita St.,13,6,8,1,6,0,0,0,0,5,1,4
 2027,77677,Simeon Wilcher,Seton Hall,3,5,3,6,7,2,5,16,5,0,0,0
 2027,77678,Cameron Grant,UNC Greensboro,18,17,2,6,7,0,21,51,21,0,0,0
-2027,77679,Kanaan Carlyle,Florida Atlantic,14,10,2,15,18,1,25,37,16,2,0,0
+2027,77679,Kanaan Carlyle,Florida Atlantic,14,10,2,15,18,1,25,36,16,2,0,0
 2027,77699,Belal El Shakery,Oakland,16,18,9,4,3,1,0,1,0,2,0,2
 2027,77700,Jeremy Lorenz,St. Thomas,58,32,33,11,9,3,4,17,4,6,1,5
-2027,77702,John Blackwell,Duke,12,16,8,4,3,1,24,44,21,0,0,0
+2027,77702,John Blackwell,Duke,13,17,8,5,3,1,28,49,25,0,0,0
 2027,77703,Jack Janicki,Wisconsin,5,2,4,1,0,1,3,7,3,0,0,0
 2027,77704,Nolan Winter,Wisconsin,28,16,17,4,10,1,7,25,7,3,2,2
 2027,77705,Gus Yalden,Vermont,23,12,9,1,2,0,8,14,6,0,0,0
-2027,77707,Deng Garang,Illinois St.,7,4,4,0,3,0,7,8,7,0,1,0
+2027,77707,Deng Garang,Illinois St.,7,6,4,0,3,0,7,9,7,0,1,0
 2027,77708,Eric Acker,Northern Kentucky,24,23,4,13,18,0,11,49,10,3,0,2
 2027,77711,Omaha Biliew,Grand Canyon,7,3,6,0,0,0,0,5,0,4,1,4
 2027,77713,Milan Momcilovic,Kentucky,5,1,3,14,15,4,37,50,35,0,0,0
 2027,77714,JT Rock,Kansas St.,2,2,1,1,2,0,0,7,0,0,1,0
 2027,77719,Dani Pounds,Louisiana,15,13,10,1,8,1,2,10,2,11,2,8
 2027,77720,Grant Stubblefield,Nebraska Omaha,26,28,2,6,4,0,8,21,7,0,0,0
-2027,77722,Josh Jones,North Dakota,11,6,5,0,4,0,0,2,0,1,0,1
+2027,77722,Josh Jones,North Dakota,13,8,7,1,6,0,0,2,0,1,0,1
 2027,77726,Tito Deng,Charleston Southern,9,6,8,1,0,1,0,0,0,2,0,2
 2027,77729,Isaiah Manning,Western Carolina,13,8,4,4,12,0,7,35,5,1,1,1
 2027,77730,Jace Posey,UT Rio Grande Valley,33,30,16,5,21,3,4,10,4,6,0,3
@@ -461,7 +461,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77733,Rodney Brown Jr.,Seton Hall,5,3,3,5,6,2,21,31,17,1,0,1
 2027,77734,Ethan McComb,Butler,0,0,0,0,0,0,0,0,0,0,0,0
 2027,77735,Augusto Cassia,UTEP,18,8,4,4,7,0,3,14,2,10,2,4
-2027,77736,Boden Kapke,Nebraska,33,10,23,14,15,8,4,18,4,7,0,6
+2027,77736,Boden Kapke,Nebraska,34,12,23,16,15,8,5,20,5,7,0,6
 2027,77737,Finley Bizjack,West Virginia,13,13,0,3,8,0,16,36,15,0,0,0
 2027,77739,Sean Cusano,Chattanooga,15,7,5,0,0,0,4,3,4,1,0,0
 2027,77740,Bryan Ndjonga,Stony Brook,36,7,12,3,16,1,5,14,4,2,0,2
@@ -470,7 +470,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77755,Jean Aranguren,George Washington,27,13,6,4,3,1,9,17,4,0,0,0
 2027,77756,Gabe Cupps,Illinois Chicago,15,6,4,2,2,1,10,21,9,0,0,0
 2027,77757,James Goodis,Baylor,0,0,0,0,0,0,0,1,0,0,0,0
-2027,77758,Mackenzie Mgbako,Texas A&M,23,21,14,5,10,3,20,37,19,3,1,3
+2027,77758,Mackenzie Mgbako,Texas A&M,28,23,14,6,10,3,24,38,23,3,1,3
 2027,77759,Jakai Newton,UMass Lowell,32,34,7,2,7,1,11,15,11,6,1,2
 2027,77761,Eli Shetlar,Drake,3,0,3,3,1,2,25,40,22,0,0,0
 2027,77762,Jaden Daughtry,Stony Brook,41,16,12,3,13,2,5,26,5,2,0,1
@@ -510,8 +510,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77847,Jacob Meyer,Georgia St.,23,27,0,35,24,5,14,31,9,2,1,0
 2027,77849,Adam Clark,Mississippi,20,9,7,38,34,8,7,16,6,0,0,0
 2027,77853,Mason Jones,Ball St.,4,12,1,1,4,1,5,19,5,0,1,0
-2027,77871,Jaylen Jones,Bethune Cookman,7,11,0,7,9,0,6,9,2,0,0,0
-2027,77872,Drew Scharnowski,Duke,11,6,8,0,0,0,1,0,1,5,1,4
+2027,77871,Jaylen Jones,Bethune Cookman,7,14,0,7,10,0,9,9,4,0,0,0
+2027,77872,Drew Scharnowski,Duke,12,6,9,0,0,0,1,0,1,5,1,4
 2027,77879,Mac Wrecke,Green Bay,3,1,2,1,0,0,1,10,1,0,0,0
 2027,77881,Blake Buchanan,Iowa St.,20,13,15,10,11,7,0,0,0,9,2,8
 2027,77883,Seth Joba,Idaho,6,7,2,1,3,0,10,17,10,0,0,0
@@ -524,10 +524,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77891,DaJohn Craig,Coastal Carolina,0,1,0,3,2,0,11,29,8,0,0,0
 2027,77892,Jeremy Fears Jr.,Michigan St.,19,11,4,13,12,0,12,18,11,0,0,0
 2027,77902,Takai Simpkins,Lipscomb,31,25,8,7,20,3,16,41,14,4,0,2
-2027,77904,Youssouf Singare,Wagner,17,12,10,4,4,2,0,1,0,2,0,2
+2027,77904,Youssouf Singare,Wagner,18,12,11,4,4,2,0,1,0,3,0,3
 2027,77905,Jayden Ross,Connecticut,17,7,12,3,3,3,21,33,21,9,1,7
 2027,77909,Fred Payne,Oregon,32,16,11,16,19,6,16,31,12,2,0,1
-2027,77913,Kevin Patton Jr.,Bethune Cookman,14,6,8,4,6,1,4,9,3,3,0,3
+2027,77913,Kevin Patton Jr.,Bethune Cookman,14,7,8,5,6,1,4,10,3,3,0,3
 2027,77914,Matai Baptiste,Boston University,4,7,1,1,1,1,3,20,3,0,0,0
 2027,77916,Bilal Abdur-Rahman,Alabama A&M,6,9,2,3,10,0,8,10,5,0,0,0
 2027,77929,Malek Gomma,Utah,10,6,8,0,2,0,0,0,0,5,0,5
@@ -545,12 +545,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,77944,Ma'Shy Hill,Jacksonville St.,3,3,2,2,1,2,0,0,0,1,0,1
 2027,77945,Darrion Baker,SIU Edwardsville,8,7,4,4,6,1,10,19,10,0,0,0
 2027,77950,Koree Cotton,DePaul,13,14,6,4,7,0,18,32,17,1,0,1
-2027,77951,Michael Belle,VCU,9,9,6,7,4,6,4,7,4,4,2,4
+2027,77951,Michael Belle,VCU,9,10,6,7,4,6,4,7,4,4,2,4
 2027,77952,AJ Clark,VMI,7,1,3,0,1,0,0,1,0,2,0,0
 2027,77953,Stephen Olowoniyi,Duquesne,7,10,5,1,1,1,0,0,0,4,0,4
 2027,77960,Augustinas Kiudulas,Western Michigan,16,11,8,7,14,1,13,23,12,0,0,0
 2027,77962,Tyler Mrus,The Citadel,5,13,2,1,1,1,25,42,24,0,0,0
-2027,77967,Eli Rice,Middle Tennessee,0,2,0,1,3,0,6,12,6,0,0,0
+2027,77967,Eli Rice,Middle Tennessee,0,3,0,1,3,0,10,12,10,0,0,0
 2027,77981,Tariq Francis,Rutgers,7,4,1,31,39,6,19,30,17,0,0,0
 2027,77982,JJ Chaikovsky,Long Beach St.,5,1,3,2,2,1,0,1,0,0,0,0
 2027,77984,Cornelius Robinson Jr.,Hampton,7,11,3,5,8,0,1,5,1,0,0,0
@@ -571,16 +571,17 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78016,KiJan Robinson,Binghamton,5,11,1,0,2,0,7,9,6,0,0,0
 2027,78017,Silas Demary Jr.,Connecticut,24,20,7,11,21,2,18,32,6,0,0,0
 2027,78018,Dylan James,George Washington,39,17,23,13,11,5,0,0,0,21,1,16
+2027,78019,Joe Nugent,Holy Cross,0,0,0,1,1,0,4,3,4,0,0,0
 2027,78021,Parker Strauss,UC Riverside,1,0,0,0,1,0,0,6,0,0,0,0
 2027,78022,Jordan Clayton,Massachusetts,12,11,2,11,16,2,26,55,25,0,0,0
 2027,78023,Dez White,Temple,0,3,0,0,7,0,21,30,19,0,0,0
 2027,78024,Blake Barkley,Grand Canyon,21,16,13,0,2,0,5,15,4,3,1,3
 2027,78025,Kaleb Glenn,Michigan St.,12,10,9,1,5,1,4,11,4,2,0,2
-2027,78026,Dennis Evans,Oregon St.,12,3,12,1,2,0,0,0,0,11,2,11
+2027,78026,Dennis Evans,Oregon St.,14,3,14,1,2,0,0,0,0,13,2,13
 2027,78027,Curtis Williams Jr.,High Point,8,3,6,4,5,2,15,40,14,0,0,0
 2027,78028,Ty-Laur Johnson,Tennessee St.,17,10,3,9,8,0,14,18,13,0,0,0
 2027,78031,Joshua Ingram,Lehigh,24,19,4,6,8,0,9,19,4,4,0,0
-2027,78036,Cam Gillus,Howard,14,20,5,4,11,0,13,28,11,0,0,0
+2027,78036,Cam Gillus,Howard,15,22,5,4,11,0,15,30,13,0,0,0
 2027,78048,De'Shayne Montgomery,Louisville,5,2,1,0,5,0,4,5,2,3,0,0
 2027,78049,Simeon Murchison,Milwaukee,3,4,3,0,1,0,0,0,0,0,0,0
 2027,78050,George Washington III,Florida Gulf Coast,0,1,0,0,1,0,0,5,0,0,0,0
@@ -626,7 +627,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78123,Will Lange,Saint Joseph's,1,0,0,0,0,0,0,0,0,0,0,0
 2027,78131,Jerry Deng,Memphis,2,4,1,1,0,0,4,8,4,0,0,0
 2027,78132,Donovan Raymond,Western Carolina,3,4,1,1,0,0,0,0,0,1,0,0
-2027,78133,Chris Johnson,Oregon St.,19,17,7,3,13,1,21,33,14,5,2,2
+2027,78133,Chris Johnson,Oregon St.,19,18,7,3,14,1,24,34,17,5,2,2
 2027,78135,Luke Stansbury,LSU,0,0,0,0,0,0,0,1,0,0,0,0
 2027,78136,Devon Pryor,UT Rio Grande Valley,17,13,6,5,25,0,4,12,4,6,0,5
 2027,78137,Alex Doyle,Stetson,1,3,1,0,3,0,10,30,10,1,0,1
@@ -635,7 +636,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78142,Tucker Anderson,Central Arkansas,7,5,4,0,3,0,12,22,12,3,0,1
 2027,78149,Javion Guy-King,Ball St.,5,6,1,6,0,1,13,27,12,0,0,0
 2027,78151,Kycen Pruett,Southeast Missouri St.,0,0,0,0,2,0,3,9,3,0,0,0
-2027,78152,Logan Carey,Saint Joseph's,12,10,7,2,3,1,5,3,5,0,0,0
+2027,78152,Logan Carey,Saint Joseph's,13,11,8,2,3,1,5,3,5,0,0,0
 2027,78153,Aaron McBride,Loyola Marymount,26,15,16,4,7,3,2,3,2,3,0,3
 2027,78154,Tre Norman,Milwaukee,33,30,9,10,23,3,3,13,2,1,1,1
 2027,78156,Al Amadou,Milwaukee,5,2,2,2,0,1,4,1,4,2,0,1
@@ -665,13 +666,13 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78214,Nick Richart,Cal Baptist,7,7,5,2,0,2,0,0,0,1,0,1
 2027,78215,Braeden Shrewsberry,Notre Dame,16,9,5,15,7,1,42,55,28,0,0,0
 2027,78216,Carey Booth,Colorado St.,32,10,24,8,6,5,18,35,17,14,1,12
-2027,78217,Christian Jones,Murray St.,8,10,2,0,6,0,16,23,9,2,0,1
+2027,78217,Christian Jones,Murray St.,8,11,2,0,6,0,16,24,9,2,0,1
 2027,78218,Markus Burton,Indiana,16,21,0,28,22,8,16,16,14,0,0,0
 2027,78219,Logan Imes,Notre Dame,11,2,3,3,3,0,13,19,13,1,0,0
 2027,78220,Morris Ugusuk,Stony Brook,16,9,7,8,7,2,12,32,9,1,0,0
 2027,78221,Austin Herro,St. Thomas,12,7,4,6,9,1,3,7,2,0,0,0
 2027,78222,Arden Conyers,Charlotte,5,0,3,1,1,0,22,25,19,2,0,2
-2027,78226,Lazar Djokovic,VCU,27,15,23,7,15,3,13,19,12,13,0,12
+2027,78226,Lazar Djokovic,VCU,27,15,22,7,15,3,13,19,13,14,0,12
 2027,78227,Jonas Sirtautas,Georgia St.,0,2,0,0,0,0,0,0,0,0,0,0
 2027,78228,Christian Bliss,Stanford,6,4,0,7,16,0,15,23,13,0,0,0
 2027,78230,Kris Parker,Kennesaw St.,20,14,4,1,1,0,4,9,3,1,0,1
@@ -695,18 +696,18 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78262,Braelon Green,Eastern Michigan,17,12,3,7,16,0,4,9,4,2,0,1
 2027,78264,Sebastian Hartmann,UMKC,15,10,8,2,2,2,6,19,6,0,0,0
 2027,78265,Mason Williams,Seattle,18,10,2,11,15,1,29,42,21,0,0,0
-2027,78267,Chip Brunt,Jackson St.,5,5,1,1,4,0,2,0,1,1,0,0
+2027,78267,Chip Brunt,Jackson St.,5,7,1,1,4,0,2,0,1,1,0,0
 2027,78271,Vice Zanki,La Salle,2,1,2,3,3,0,6,18,6,0,0,0
 2027,78272,Emmett Marquardt,Eastern Washington,15,9,6,14,12,7,13,34,12,2,0,2
 2027,78273,Zion Stanford,Towson,26,23,7,10,23,1,11,23,8,3,0,1
-2027,78277,Cade Phillips,Texas A&M,18,7,13,0,0,0,0,0,0,9,1,8
+2027,78277,Cade Phillips,Texas A&M,22,8,16,0,1,0,0,0,0,10,1,9
 2027,78280,J.P. Estrella,Michigan,66,12,47,5,6,3,8,11,8,29,1,26
 2027,78281,Rueben Chinyelu,Florida,38,13,21,7,7,3,1,0,1,8,1,7
 2027,78282,Christian King,Montana St.,11,4,2,7,7,0,15,27,13,1,0,0
 2027,78283,Max Frazier,Hampton,21,18,16,13,26,5,0,1,0,10,1,9
 2027,78285,Mike Evbagharu,North Alabama,19,13,4,2,2,1,5,5,5,1,0,0
 2027,78291,Tunde Vahlberg Fasasi,New Mexico,7,1,6,0,1,0,27,35,27,2,0,2
-2027,78293,Louie Semona,Illinois St.,11,5,6,1,2,1,4,23,3,2,0,1
+2027,78293,Louie Semona,Illinois St.,12,5,6,1,2,1,4,24,3,2,0,1
 2027,78294,Drew Fielder,Alabama,16,11,8,2,4,0,20,42,20,2,0,2
 2027,78300,Todd Brogna,Merrimack,13,10,5,4,2,2,6,34,6,1,0,1
 2027,78304,Zvonimir Ivisic,Illinois,13,2,11,0,0,0,4,16,4,11,1,10
@@ -724,7 +725,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78334,Cyr Malonga,Wichita St.,0,2,0,0,1,0,0,0,0,0,0,0
 2027,78335,Arop Arop,Nicholls St.,3,3,1,0,3,0,1,2,1,0,1,0
 2027,78337,Ryan Archey,North Carolina Central,10,15,3,9,21,2,7,10,5,0,0,0
-2027,78340,Tyshawn Archie,Texas A&M,17,6,3,4,1,1,6,11,6,3,0,1
+2027,78340,Tyshawn Archie,Texas A&M,20,7,3,4,1,1,7,12,7,3,0,1
 2027,78342,Cbo Newton,Tennessee Tech,4,6,0,0,5,0,9,8,8,0,0,0
 2027,78345,Tom Beattie,UC San Diego,10,15,1,1,1,1,8,5,6,0,0,0
 2027,78346,Drew Steffe,Buffalo,21,17,3,11,14,3,13,27,10,0,0,0
@@ -733,7 +734,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78349,Eemeli Yalaho,N.C. State,6,4,4,2,3,1,7,16,7,1,1,0
 2027,78350,Spencer Elliott,UNC Wilmington,10,11,5,0,2,0,0,0,0,2,1,2
 2027,78365,Evan Otten,Arizona,4,1,2,0,0,0,0,0,0,2,0,2
-2027,78368,Chase Walker,Illinois St.,33,15,18,6,7,2,1,8,1,1,1,1
+2027,78368,Chase Walker,Illinois St.,37,17,20,6,8,2,1,8,1,1,1,1
 2027,78373,Sasa Ciani,Sacramento St.,23,11,10,2,4,0,0,1,0,2,0,2
 2027,78377,Junjie Wang,Massachusetts,31,17,13,4,10,1,13,28,13,1,0,1
 2027,78379,Jasen Brooks,UC San Diego,0,1,0,0,0,0,5,5,4,0,0,0
@@ -751,9 +752,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78413,Kai Yu,Valparaiso,1,1,0,0,1,0,0,7,0,0,0,0
 2027,78433,Lase Olalere,Charleston Southern,35,18,22,1,2,0,0,0,0,12,1,10
 2027,78438,Trent Middleton Jr.,Louisiana,12,15,6,4,10,2,11,20,10,1,0,0
-2027,78441,Brandon White,Cleveland St.,5,2,3,0,1,0,0,0,0,2,0,2
+2027,78441,Brandon White,Cleveland St.,8,2,6,0,1,0,0,0,0,4,0,4
 2027,78443,Keynan Davis,The Citadel,1,2,0,0,0,0,3,6,3,0,0,0
-2027,78445,Rayvon Griffith,Cleveland St.,13,10,7,14,11,3,8,19,8,0,0,0
+2027,78445,Rayvon Griffith,Cleveland St.,13,10,7,20,14,5,10,20,10,0,0,0
 2027,78446,Mayar Wol,Seton Hall,3,5,2,1,3,1,8,9,8,1,0,1
 2027,78447,James Scott,Georgia,22,5,16,1,0,1,0,0,0,16,1,13
 2027,78449,Christian Moore,Butler,2,1,0,0,0,0,3,11,3,0,0,0
@@ -769,7 +770,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78467,Ryan Beasley,Washington,22,12,7,1,2,0,15,40,11,0,0,0
 2027,78468,Grant Gondrezick II,Jacksonville St.,0,0,0,4,7,2,5,2,5,0,0,0
 2027,78469,Aidan Burke,UC San Diego,0,1,0,0,2,0,2,7,2,0,0,0
-2027,78470,Sebastian Mack,UNLV,29,19,5,16,24,2,11,30,9,0,0,0
+2027,78470,Sebastian Mack,UNLV,32,22,7,17,24,2,11,33,9,0,0,0
 2027,78471,Kendall Campbell,East Tennessee St.,18,18,5,1,2,1,0,0,0,2,0,2
 2027,78475,Ned Hull,Virginia Tech,0,0,0,0,0,0,2,1,2,0,0,0
 2027,78488,Stef van Bussel,South Dakota,29,14,14,6,9,4,0,0,0,7,0,4
@@ -793,7 +794,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78563,Tylen Riley,Cincinnati,17,16,3,8,12,0,11,17,6,3,0,1
 2027,78564,Jonathan Griman,Arizona St.,18,4,13,5,6,4,0,1,0,8,2,8
 2027,78570,Jermaine Coleman,Youngstown St.,2,3,0,0,0,0,5,21,5,0,1,0
-2027,78571,Tyler Perkins,Villanova,19,22,7,12,20,1,23,46,12,0,1,0
+2027,78571,Tyler Perkins,Villanova,23,28,8,13,23,1,27,50,15,0,1,0
 2027,78578,Junseok Yeo,Seattle,11,7,3,2,6,1,6,24,6,3,0,1
 2027,78585,Cade Kelderman,South Dakota,9,5,8,3,4,1,20,43,19,0,0,0
 2027,78586,Kayden Fish,Belmont,16,9,6,3,5,2,0,2,0,0,0,0
@@ -823,14 +824,14 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78638,Jahmere Tripp,Rhode Island,18,21,3,3,6,0,4,17,3,0,0,0
 2027,78639,Bryce Darbyshire,Northern Kentucky,0,0,0,0,0,0,0,0,0,0,0,0
 2027,78640,Devin Vanterpool,Providence,9,8,2,3,5,0,9,16,7,0,0,0
-2027,78642,Johnny Kinziger,Illinois St.,10,0,4,10,14,4,24,40,24,0,0,0
+2027,78642,Johnny Kinziger,Illinois St.,11,0,4,11,14,4,26,43,25,0,0,0
 2027,78643,Ty Pence,Akron,24,14,10,2,10,0,9,30,9,6,0,5
 2027,78644,Dra Gibbs-Lawhorn,Texas Tech,30,28,6,8,9,0,16,50,13,2,1,2
 2027,78645,Miles Klapper,Idaho,21,8,3,9,14,2,14,31,11,0,0,0
 2027,78647,Kristian Gonzalez,Idaho,15,5,4,6,9,0,14,35,14,0,0,0
-2027,78648,Cam Estevez,Wagner,7,9,1,5,21,0,19,48,14,0,0,0
+2027,78648,Cam Estevez,Wagner,7,10,1,5,22,0,21,56,15,0,0,0
 2027,78649,Thomas Ndong,Saint Mary's,13,2,8,1,9,1,1,1,1,2,0,2
-2027,78651,Josiah Lake II,Oregon St.,33,15,2,6,7,0,20,24,16,2,1,0
+2027,78651,Josiah Lake II,Oregon St.,33,15,2,7,7,0,23,27,19,2,1,0
 2027,78654,David Fuchs,Clemson,25,11,20,3,4,1,5,11,3,9,0,9
 2027,78655,Connor Dubsky,UNC Asheville,4,0,3,1,5,0,30,48,25,0,0,0
 2027,78656,Nils Cooper,UC Irvine,30,16,14,3,8,1,1,7,1,9,1,6
@@ -854,17 +855,17 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78705,"Mike McNair, Jr.",Maryland,0,6,0,0,4,0,36,41,29,0,0,0
 2027,78708,David Simon,West Georgia,9,9,2,2,7,0,2,7,2,2,0,1
 2027,78709,David Douglas Jr.,Northern Illinois,23,24,6,2,14,0,33,44,30,1,0,1
-2027,78710,Marcus Hall,Green Bay,10,16,5,3,6,1,21,28,19,1,0,1
+2027,78710,Marcus Hall,Green Bay,12,16,6,3,7,1,25,35,23,1,0,1
 2027,78713,Andrew Phillips,George Washington,11,6,3,0,0,0,6,10,6,1,0,0
 2027,78714,Mark Butler,Rider,10,18,0,15,31,1,3,5,3,0,0,0
 2027,78716,Luke Rasmussen,Marshall,5,3,2,0,0,0,6,17,6,1,0,0
-2027,78717,Jameel Morris,Bethune Cookman,13,18,2,6,8,1,5,9,4,1,0,0
+2027,78717,Jameel Morris,Bethune Cookman,13,19,2,6,8,1,5,11,4,1,0,0
 2027,78718,Taylor Bol Bowen,Oregon,7,3,4,1,4,0,3,9,3,2,0,1
 2027,78719,Rich Barron,Toledo,6,10,1,3,5,1,5,13,4,0,0,0
 2027,78720,Garwey Dual,Syracuse,14,5,0,3,6,1,5,2,4,4,0,0
 2027,78721,Carl Parrish,Presbyterian,9,3,1,13,23,5,25,44,19,0,0,0
 2027,78722,Kory Mincy,South Carolina,11,6,1,13,34,1,10,22,5,1,0,1
-2027,78725,Tyler Harris,UNLV,6,8,3,1,5,0,10,10,10,2,0,1
+2027,78725,Tyler Harris,UNLV,9,9,5,1,6,0,11,12,11,3,0,2
 2027,78727,Kelcy Phipps,UNC Asheville,10,8,1,3,6,0,4,14,4,1,0,0
 2027,78730,Josh Townley-Thomas,South Dakota,17,6,13,0,6,0,1,1,1,2,1,2
 2027,78734,Karon Boyd,Mercer,25,16,5,5,10,1,12,22,12,4,1,1
@@ -894,9 +895,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78797,Izzy Miles,Northwestern St.,6,9,2,6,11,2,7,9,7,0,0,0
 2027,78798,Emmanuel Innocenti,Arizona St.,4,2,3,3,0,2,4,21,4,0,0,0
 2027,78799,Bubu Benjamin,Old Dominion,20,14,5,3,7,0,19,31,16,1,0,0
-2027,78812,Chris Mubiru,Houston Christian,11,13,3,4,1,2,13,11,13,2,0,1
+2027,78812,Chris Mubiru,Houston Christian,15,15,5,4,2,2,15,13,15,2,0,1
 2027,78815,Baye Ndongo,Pittsburgh,68,26,45,16,15,10,4,13,4,19,4,16
-2027,78816,Darryl Simmons II,Villanova,2,3,0,2,8,1,7,17,5,0,0,0
+2027,78816,Darryl Simmons II,Villanova,2,3,0,2,10,1,7,19,5,0,0,0
 2027,78817,Dhiaukuei Manyiel Dut,California,0,1,0,0,1,0,0,0,0,0,0,0
 2027,78818,Eddrin Bronson,The Citadel,9,8,3,1,9,0,9,18,9,1,0,1
 2027,78819,Tommy Humphries,St. Thomas,0,0,0,0,0,0,1,0,1,0,0,0
@@ -906,8 +907,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78831,Jake Brack,South Dakota,4,3,3,0,0,0,0,0,0,0,0,0
 2027,78833,William Whorton,Memphis,14,4,11,1,1,1,0,0,0,8,0,7
 2027,78834,Joe Sayler,South Dakota St.,16,20,2,15,23,4,26,40,21,0,1,0
-2027,78835,Bubz Alvarez,Houston Christian,22,10,11,1,1,0,4,13,4,2,0,2
-2027,78837,Damon Wilkinson,Nebraska,35,16,19,1,10,0,6,8,6,3,1,3
+2027,78835,Bubz Alvarez,Houston Christian,28,11,15,1,1,0,7,16,7,3,0,3
+2027,78837,Damon Wilkinson,Nebraska,36,17,19,1,11,0,6,10,6,3,1,3
 2027,78838,Jayden Reid,Memphis,34,17,9,27,27,3,20,38,9,0,0,0
 2027,78844,Kaspar Sepp,Cornell,22,14,3,4,3,1,6,11,6,0,0,0
 2027,78845,Cooper Schwieger,Florida St.,4,5,3,4,3,3,3,9,3,3,0,2
@@ -915,11 +916,11 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78847,Lucas Scroggins,Illinois Chicago,27,13,23,0,6,0,0,0,0,14,3,12
 2027,78848,Jahari Williamson,Pepperdine,9,4,3,1,2,0,18,39,11,0,0,0
 2027,78853,Malik Presley,George Mason,11,1,5,3,1,0,1,5,0,1,0,1
-2027,78857,Delyle Williams,Jackson St.,4,2,2,0,3,0,4,12,4,0,0,0
+2027,78857,Delyle Williams,Jackson St.,5,2,2,0,3,0,6,14,5,0,0,0
 2027,78864,Donovan Hunter,Southern Indiana,4,3,1,7,8,1,13,31,12,0,0,0
 2027,78865,Ahmad Henderson II,Illinois Chicago,13,9,2,7,19,2,9,25,9,0,0,0
-2027,78869,Sam Orme,Nebraska,14,1,10,0,0,0,12,14,12,3,0,2
-2027,78870,Brigham Rogers,Murray St.,27,10,12,3,5,2,0,0,0,3,0,2
+2027,78869,Sam Orme,Nebraska,14,1,10,0,0,0,14,17,14,3,0,2
+2027,78870,Brigham Rogers,Murray St.,31,13,13,3,6,2,0,0,0,3,0,2
 2027,78871,Evan Ashe,Binghamton,13,12,2,1,9,1,4,10,3,1,0,1
 2027,78872,Gavin Walsh,UNC Wilmington,25,18,10,1,4,0,16,21,14,2,0,2
 2027,78875,Win Miller,Samford,0,0,0,0,0,0,5,10,4,0,0,0
@@ -948,7 +949,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78924,Kolton Mitchell,Ohio,5,3,3,2,5,0,22,36,21,0,0,0
 2027,78925,Joseph Tugler,Houston,26,15,14,19,28,12,1,3,1,3,0,3
 2027,78926,Jacob McFarland,Pacific,9,3,8,1,3,1,0,0,0,1,1,1
-2027,78929,Declan Ryan,Holy Cross,21,11,13,6,6,4,0,1,0,0,0,0
+2027,78929,Declan Ryan,Holy Cross,21,14,13,11,7,8,0,1,0,0,0,0
 2027,78940,Caedin Hamilton,Marquette,3,0,2,0,0,0,0,0,0,0,0,0
 2027,78941,Logan Suber,Southeastern Louisiana,1,3,0,3,1,1,0,2,0,0,0,0
 2027,78942,Abdi Bashir Jr.,LSU,1,4,1,4,5,0,34,48,31,0,0,0
@@ -956,8 +957,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78944,Jordan Butler,Furman,4,4,3,1,1,1,8,10,8,0,0,0
 2027,78946,Hayden Tibbits,St. Thomas,27,16,7,3,4,1,28,43,16,0,0,0
 2027,78947,Kevin Overton,Auburn,9,14,0,7,4,1,15,38,11,0,0,0
-2027,78949,Ladji Dembele,Washington St.,10,12,8,5,5,3,6,15,6,0,0,0
-2027,78950,Pryce Sandfort,Nebraska,21,5,7,10,12,2,37,57,35,1,0,1
+2027,78949,Ladji Dembele,Washington St.,13,15,10,5,5,3,6,15,6,0,0,0
+2027,78950,Pryce Sandfort,Nebraska,21,8,7,10,12,2,44,65,41,1,0,1
 2027,78952,Mike Loughnane,Northeastern,18,14,6,4,8,1,11,29,11,1,0,1
 2027,78953,Rikus Schulte,Fordham,14,15,9,5,11,5,0,3,0,3,0,2
 2027,78954,Brock Harding,TCU,13,20,2,8,18,1,19,21,16,0,0,0
@@ -975,25 +976,25 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,78976,Chudi Dioramma,Cal St. Bakersfield,25,7,14,2,0,1,0,0,0,0,0,0
 2027,78980,Alex Kovatchev,Florida,0,0,0,0,1,0,2,1,2,0,0,0
 2027,78981,Bowyn Beatty,La Salle,6,8,3,0,1,0,0,0,0,0,2,0
-2027,78982,Lukas Walls,Texas A&M,1,1,0,0,0,0,2,6,2,0,0,0
+2027,78982,Lukas Walls,Texas A&M,1,1,0,0,0,0,3,6,3,0,0,0
 2027,78983,Josh Holloway,Memphis,2,11,0,3,6,1,2,7,1,0,0,0
 2027,78984,Ace Talbert,Gardner Webb,5,4,2,4,6,0,10,17,6,0,0,0
 2027,78985,Riley Allenspach,Cincinnati,22,5,19,0,2,0,7,6,7,4,0,4
 2027,78988,Mookie Cook,San Jose St.,15,5,10,4,4,3,7,16,7,2,0,2
 2027,78989,Keith Richard,Morgan St.,12,21,2,4,16,1,10,25,8,0,0,0
 2027,78990,Jackson Shelstad,Louisville,15,5,9,4,16,1,29,65,18,0,0,0
-2027,78991,Kwame Evans Jr.,Villanova,21,16,15,5,11,1,2,17,2,6,1,6
+2027,78991,Kwame Evans Jr.,Villanova,23,18,16,6,12,2,3,18,3,7,1,7
 2027,78993,Kendrick De Luna,Cal St. Fullerton,12,5,10,2,5,1,0,0,0,1,0,1
 2027,78996,Trey Green,Saint Louis,11,4,1,1,1,1,36,43,27,0,0,0
 2027,78998,Kaden Brown,Southern Indiana,2,10,1,5,15,0,22,38,17,0,0,0
 2027,79000,Carson Schwieger,Tulane,3,2,3,0,1,0,9,19,9,1,0,1
 2027,79001,Jacob Theodosiou,Duke,1,0,0,0,0,0,0,1,0,0,0,0
-2027,79002,Kael Combs,Iowa,15,9,8,8,6,1,5,10,5,0,0,0
-2027,79003,Cam Manyawu,Iowa,24,6,15,0,3,0,0,0,0,6,0,6
+2027,79002,Kael Combs,Iowa,16,9,8,8,7,1,6,11,6,0,0,0
+2027,79003,Cam Manyawu,Iowa,25,8,16,0,3,0,0,0,0,6,0,6
 2027,79004,Tristan Gross,Radford,10,3,4,9,13,5,12,24,12,0,0,0
 2027,79008,Mason Dorsey,Northern Arizona,2,3,1,0,1,0,0,2,0,0,0,0
 2027,79018,Canin Jefferson,Wyoming,3,4,1,0,0,0,3,4,3,0,0,0
-2027,79020,Antallah Sandlin-El,UAB,2,1,1,4,3,3,4,10,4,0,0,0
+2027,79020,Antallah Sandlin-El,UAB,2,1,1,4,3,3,4,11,4,0,0,0
 2027,79021,Titas Sargiunas,Lipscomb,19,9,4,8,6,3,22,47,22,0,0,0
 2027,79022,Luca Ace-Nasteski,Harvard,11,3,10,0,1,0,0,0,0,5,0,4
 2027,79023,Miles Rubin,Tennessee,30,8,27,7,6,4,0,0,0,18,1,18
@@ -1008,13 +1009,13 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79035,Drayton Jones,Butler,13,13,11,3,0,2,1,5,1,8,2,6
 2027,79036,Mitchell Taylor,South Carolina St.,14,13,4,13,14,0,4,15,1,1,0,1
 2027,79037,Matar Diop,Lindenwood,4,4,1,0,2,0,0,3,0,1,0,0
-2027,79038,Mambourou Mara,Houston Christian,24,8,18,1,0,1,1,8,1,12,2,11
+2027,79038,Mambourou Mara,Houston Christian,27,9,20,1,0,1,1,9,1,12,3,11
 2027,79040,Alex Cotton,Howard,6,5,2,1,12,1,13,32,13,0,0,0
 2027,79044,Villiam Garcia Adsten,Maine,13,7,6,3,7,2,3,9,3,2,1,1
 2027,79045,Hunter Adam,Portland,13,4,9,5,4,3,26,48,23,3,0,3
 2027,79046,Niccolo Moretti,Lamar,26,15,6,3,2,0,7,17,4,0,0,0
-2027,79047,Shawn Simmons II,Houston Christian,12,3,8,1,1,0,0,0,0,7,0,7
-2027,79049,Kris Keinys,Houston Christian,14,6,11,1,1,0,3,7,3,7,0,7
+2027,79047,Shawn Simmons II,Houston Christian,15,8,11,1,1,0,0,0,0,9,2,9
+2027,79049,Kris Keinys,Houston Christian,15,6,12,1,1,0,3,8,3,7,0,7
 2027,79050,T'Johnn Brown,UT Rio Grande Valley,7,7,2,5,6,0,2,4,1,0,0,0
 2027,79052,Dalen Davis,Princeton,2,8,0,7,17,0,3,19,1,0,0,0
 2027,79054,Jackson Hicke,Princeton,44,20,9,12,14,2,18,30,14,2,0,1
@@ -1022,7 +1023,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79060,Gai Chol,Mississippi St.,0,0,0,0,0,0,0,1,0,0,0,0
 2027,79062,Arne Osojnik,Northwestern St.,3,4,1,1,2,0,6,14,6,0,0,0
 2027,79063,Emanuel Richards,Eastern Michigan,24,15,8,9,13,1,10,24,9,0,0,0
-2027,79066,Camaren Sparrow,Coppin St.,14,13,7,9,13,4,0,3,0,1,1,1
+2027,79066,Camaren Sparrow,Coppin St.,16,13,8,11,13,6,0,3,0,1,1,1
 2027,79067,Dragos Lungu,Fresno St.,38,39,9,7,12,2,7,21,4,1,0,1
 2027,79068,Santiago Trouet,Mississippi,27,13,20,13,8,10,5,7,5,7,0,4
 2027,79070,David Meriwether,Alabama A&M,0,0,0,0,2,0,0,1,0,0,0,0
@@ -1040,7 +1041,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79085,Khali Horton,Morgan St.,1,1,0,1,1,1,1,5,1,1,0,0
 2027,79086,Creed Williamson,Arkansas Pine Bluff,22,16,11,7,16,4,2,6,2,0,0,0
 2027,79087,Conrad Martinez,High Point,6,2,0,0,2,0,9,18,5,0,0,0
-2027,79089,Ofri Naveh,Middle Tennessee,16,13,5,2,1,0,6,5,5,1,2,0
+2027,79089,Ofri Naveh,Middle Tennessee,19,14,5,2,1,0,6,6,5,1,2,0
 2027,79090,KJ Lewis,USC,22,20,14,4,10,1,10,16,9,5,0,2
 2027,79091,Noah Jones,American,0,1,0,0,0,0,0,0,0,0,0,0
 2027,79093,Paulius Murauskas,Arizona St.,54,30,21,20,24,9,14,42,14,6,4,5
@@ -1079,7 +1080,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79180,Kyan Evans,Minnesota,21,19,5,6,8,1,24,40,16,1,1,1
 2027,79182,Jaylin Stewart,SMU,4,1,2,1,6,0,9,13,8,0,0,0
 2027,79183,Solo Ball,Connecticut,4,0,2,1,2,0,1,9,1,1,0,1
-2027,79184,Jake DiMichele,Duquesne,27,7,13,2,6,2,6,13,6,1,0,1
+2027,79184,Jake DiMichele,Duquesne,27,7,14,2,6,2,6,13,6,1,0,1
 2027,79185,Comeh Emuobor,N.C. State,0,0,0,0,0,0,0,1,0,0,0,0
 2027,79189,Arrinten Page,Providence,31,10,19,5,10,3,19,31,16,11,0,11
 2027,79192,Brandon Gardner,Norfolk St.,3,0,3,0,0,0,1,1,1,3,0,3
@@ -1094,7 +1095,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79205,Zach Matulu,Albany,12,12,6,3,14,2,19,49,18,2,0,2
 2027,79207,N'famara Dabo,Brown,45,34,32,3,6,2,0,0,0,4,1,4
 2027,79221,DeAndre Craig,Purdue Fort Wayne,28,16,3,9,16,2,17,24,14,0,0,0
-2027,79225,Jake Fiegen,Villanova,7,0,2,0,2,0,34,47,31,1,0,0
+2027,79225,Jake Fiegen,Villanova,8,0,3,0,2,0,37,52,33,1,0,0
 2027,79227,Kerrington Kiel,Troy,22,17,9,2,5,0,7,7,7,2,0,2
 2027,79228,Ethan Kizer,South Dakota,0,0,0,0,0,0,10,21,9,0,0,0
 2027,79229,Xavier Thomas,Saint Peter's,13,13,4,13,18,2,16,33,16,0,1,0
@@ -1106,12 +1107,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79236,Marcus Millender,Georgia,17,19,2,10,15,0,17,29,8,0,0,0
 2027,79240,Jacoi Hutchinson,Troy,27,32,3,10,14,2,8,19,6,0,0,0
 2027,79241,Jaylen Benard,Longwood,34,17,14,6,9,1,22,47,18,5,0,3
-2027,79243,Brandon Hardy,Grambling St.,14,12,9,2,4,0,7,10,7,0,0,0
+2027,79243,Brandon Hardy,Grambling St.,16,13,11,3,4,0,8,12,8,1,0,1
 2027,79248,Jordan Burks,Oklahoma St.,28,14,12,1,4,0,18,41,14,15,0,10
 2027,79249,D.J. Wagner,Maryland,28,19,4,5,5,0,13,23,9,3,1,2
 2027,79253,Aaron Bradshaw,Tennessee St.,16,11,8,6,15,4,8,15,8,6,1,5
 2027,79256,Dai Dai Ames,Tennessee,13,6,4,15,10,3,20,20,19,0,0,0
-2027,79257,RJ Jones,Washington St.,3,2,2,0,3,0,14,21,13,0,0,0
+2027,79257,RJ Jones,Washington St.,3,3,2,0,3,0,16,24,15,0,0,0
 2027,79258,Macaleab Rich,Arkansas Pine Bluff,16,15,6,8,16,0,1,9,1,2,0,2
 2027,79259,RJ Johnson,Mississippi St.,26,20,2,10,12,0,11,28,10,5,0,0
 2027,79260,Frankquon Sherman,High Point,24,14,11,0,4,0,1,7,0,9,1,7
@@ -1130,7 +1131,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79288,Assane Diop,UMKC,27,9,12,10,18,5,7,9,6,5,0,5
 2027,79289,Zamoku Weluche-Ume,Old Dominion,9,6,2,0,2,0,0,4,0,3,0,2
 2027,79296,Jurian Dixon,Virginia,7,5,4,7,2,3,5,10,5,2,0,0
-2027,79301,Connor Sevilla,UC Davis,11,6,3,6,11,3,16,29,11,0,0,0
+2027,79301,Connor Sevilla,UC Davis,11,7,3,6,12,3,19,31,13,0,0,0
 2027,79302,Randall Pettus II,Elon,17,10,6,11,19,2,23,42,13,0,0,0
 2027,79303,Tyler Tejada,Cincinnati,27,15,17,13,9,4,22,30,17,6,1,6
 2027,79304,Mekhi Lowery,Illinois Chicago,28,12,15,6,21,2,0,0,0,8,0,6
@@ -1147,7 +1148,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79340,Zach Kraft,North Dakota,9,4,8,0,2,0,18,42,16,0,0,0
 2027,79344,Davide Poser,New Hampshire,1,2,0,0,0,0,0,10,0,0,0,0
 2027,79349,Ethan Anish,Duquesne,0,2,0,0,0,0,0,2,0,0,0,0
-2027,79353,Caleb Foster,Duke,8,7,2,2,4,0,17,31,13,1,0,1
+2027,79353,Caleb Foster,Duke,9,7,2,3,4,0,20,35,16,1,0,1
 2027,79355,Sean Stewart,Oregon,17,5,10,0,5,0,0,2,0,10,0,7
 2027,79356,TJ Power,Penn,14,23,1,14,23,5,32,43,27,0,0,0
 2027,79357,Jakub Nečas,South Carolina,21,14,10,7,9,0,9,18,9,3,0,2
@@ -1156,7 +1157,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79362,Ryan Soulis,Northwestern,2,2,1,1,1,1,0,0,0,0,2,0
 2027,79363,Collin Tanner,Richmond,11,3,5,1,1,1,2,4,2,0,0,0
 2027,79365,Dean Shepherd,Delaware St.,12,9,5,0,2,0,2,2,2,0,0,0
-2027,79369,Mari Jordan,Bethune Cookman,16,11,9,9,17,2,11,16,8,1,0,1
+2027,79369,Mari Jordan,Bethune Cookman,20,12,10,10,18,3,11,21,8,1,0,1
 2027,79370,Blue Cain,Georgia,38,20,12,5,14,1,23,32,16,1,1,0
 2027,79371,Thomas Batties II,Harvard,13,8,5,17,16,7,12,43,10,2,0,1
 2027,79372,Xavier Nesbitt,Harvard,0,0,0,0,0,0,1,6,1,0,0,0
@@ -1168,7 +1169,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,79401,Nasir Muhammad,Delaware St.,11,9,1,13,21,4,21,35,11,0,0,0
 2027,79403,JB Frankel,Boston College,0,0,0,0,3,0,4,10,4,0,0,0
 2027,79408,Taison Chatman,Utah,7,7,3,6,13,3,29,32,19,0,0,0
-2027,79409,Devin Royal,Villanova,29,16,20,9,18,6,9,19,9,7,0,7
+2027,79409,Devin Royal,Villanova,32,16,21,10,18,6,11,21,11,7,0,7
 2027,79414,Kolby Gilles,Air Force,0,1,0,0,0,0,0,0,0,0,0,0
 2027,79416,Po'Boigh King,Pacific,1,1,0,2,2,0,4,8,4,0,0,0
 2027,79420,Josh Smith,Duquesne,16,5,5,2,6,0,7,19,7,1,0,1
@@ -1208,23 +1209,23 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126567,Eli Robinson,Air Force,3,6,3,0,0,0,0,0,0,0,0,0
 2027,126568,Kyle Marshall,Bucknell,7,7,6,0,3,0,3,8,3,3,0,3
 2027,126573,Joey Matteoni,Iowa,6,0,3,1,0,1,0,0,0,0,0,0
-2027,126574,Isaia Howard,Iowa,13,6,6,3,5,1,13,17,13,2,0,1
+2027,126574,Isaia Howard,Iowa,13,10,6,3,6,1,14,20,14,2,0,1
 2027,126575,Kamrin Oriol,Akron,6,8,0,7,4,1,16,29,11,0,0,0
 2027,126578,Jaylan Ouwinga,Toledo,19,11,10,30,36,20,11,30,11,8,0,5
 2027,126579,Marcus Overstreet,Southern Miss,11,6,5,0,2,0,0,0,0,0,0,0
 2027,126582,Trent Perry,UCLA,16,18,2,20,24,3,19,22,15,1,0,0
 2027,126586,Baboucarr Njie,Temple,14,9,6,0,3,0,0,1,0,1,1,1
-2027,126590,Cooper Campbell,Liberty,18,27,1,1,7,0,14,16,10,0,0,0
-2027,126591,Cobi Campbell,Liberty,0,2,0,1,0,0,7,12,6,0,0,0
+2027,126590,Cooper Campbell,Liberty,20,28,1,1,7,0,16,17,12,0,0,0
+2027,126591,Cobi Campbell,Liberty,0,2,0,1,0,0,10,14,9,0,0,0
 2027,126592,Austin Cross,UMBC,1,2,1,1,0,0,2,10,1,0,0,0
 2027,126593,Evan Griffin,Troy,6,5,6,1,0,1,0,1,0,0,0,0
-2027,126595,Kevin de Kovachich,Middle Tennessee,7,8,1,3,7,0,4,9,3,0,0,0
+2027,126595,Kevin de Kovachich,Middle Tennessee,8,12,1,3,7,0,4,10,3,0,0,0
 2027,126596,Jalen Crawford,Florida St.,0,0,0,0,0,0,0,1,0,0,0,0
 2027,126597,Alier Maluk,McNeese St.,24,10,17,1,4,0,8,4,8,10,1,8
 2027,126598,Jamie Vinson,Texas A&M,6,7,4,0,1,0,0,0,0,2,2,2
 2027,126600,Anthon McDermott,Texas,0,0,0,0,0,0,1,1,1,0,0,0
 2027,126601,Tyler Boston,Seattle,13,9,2,15,16,2,9,20,7,0,0,0
-2027,126605,Isaiah Chappell,UC Davis,5,5,4,3,8,2,32,34,32,0,0,0
+2027,126605,Isaiah Chappell,UC Davis,7,5,6,3,8,2,33,34,33,0,0,0
 2027,126611,Jon Mani,UNC Greensboro,5,10,0,13,17,4,15,27,13,1,1,0
 2027,126619,Quel'Ron House,Texas St.,20,16,4,22,30,2,2,6,2,0,0,0
 2027,126620,Collin Chandler,BYU,24,15,8,2,5,0,27,29,22,7,2,5
@@ -1235,19 +1236,19 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126631,C.J. Smith,Arkansas Pine Bluff,6,4,4,3,7,0,14,32,13,0,0,0
 2027,126632,Tyrone Riley IV,Oregon,6,5,4,1,4,0,1,6,1,2,0,1
 2027,126633,James O'Donnell,Portland,21,14,12,7,7,1,0,0,0,4,0,3
-2027,126635,Zaxton King,Illinois St.,2,1,2,1,2,0,6,16,6,0,0,0
+2027,126635,Zaxton King,Illinois St.,2,2,2,1,3,0,6,17,6,0,0,0
 2027,126636,Makhai Valentine,George Mason,11,6,5,2,1,0,18,27,17,3,0,3
 2027,126642,Amir Lindsey,Fordham,14,14,1,7,18,1,16,21,12,0,0,0
-2027,126644,Cooper Koch,Iowa,19,9,8,2,4,1,24,36,24,2,0,2
+2027,126644,Cooper Koch,Iowa,21,11,9,2,4,1,27,39,27,2,0,2
 2027,126645,Trey Buchanan,South Dakota St.,0,0,0,1,0,0,1,2,1,0,0,0
 2027,126646,Ralph Akuta,Drexel,5,3,5,0,0,0,0,1,0,2,1,2
 2027,126647,Clem Edomwonyin,Drexel,31,14,25,9,8,6,0,1,0,22,2,20
 2027,126649,Martin Somerville,West Virginia,2,0,0,1,1,1,22,27,18,0,0,0
 2027,126652,Mantas Kocanas,California,11,8,7,0,2,0,1,2,1,3,0,3
 2027,126654,Tahaad Pettiford,Auburn,34,23,4,12,22,1,15,33,10,4,3,2
-2027,126662,Aidan Richard,Holy Cross,10,9,2,1,14,0,3,15,3,1,0,1
-2027,126663,Chuck Hare,Holy Cross,12,16,7,3,4,3,0,1,0,1,1,1
-2027,126666,James Brown,Howard,37,22,23,5,11,3,1,5,1,8,1,7
+2027,126662,Aidan Richard,Holy Cross,11,10,3,2,16,0,4,17,4,1,0,1
+2027,126663,Chuck Hare,Holy Cross,12,16,7,4,4,4,0,1,0,1,1,1
+2027,126666,James Brown,Howard,42,24,27,5,13,3,1,6,1,9,1,8
 2027,126667,Max Pikaar,Southern Illinois,17,7,9,0,2,0,10,15,10,9,2,7
 2027,126668,Ibrahima Traore,Morgan St.,31,13,8,10,19,4,0,0,0,6,0,2
 2027,126669,Caleb Harrison,Samford,6,0,5,1,0,0,0,0,0,0,0,0
@@ -1272,7 +1273,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126710,Jayden Mott,Central Connecticut,8,9,8,6,12,2,2,6,1,1,0,1
 2027,126713,Jerquarius Stanback,Boise St.,3,2,0,0,0,0,1,4,1,1,0,0
 2027,126723,Andrew Crawford,Northern Colorado,21,7,10,1,1,0,11,10,11,2,0,2
-2027,126727,Dorian McMillian,Jackson St.,14,7,7,15,25,4,13,53,10,3,0,2
+2027,126727,Dorian McMillian,Jackson St.,14,8,7,16,28,4,15,57,12,3,0,2
 2027,126728,Jalen Tatum,Arkansas Pine Bluff,29,37,3,9,17,1,4,18,1,2,0,1
 2027,126729,Ebo Wilson,Jackson St.,6,2,4,0,2,0,0,0,0,1,0,1
 2027,126733,John Mobley Jr.,Ohio St.,19,9,2,17,14,1,38,51,22,4,0,0
@@ -1308,8 +1309,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126798,Brayden Jackson,Central Connecticut,3,2,1,2,4,0,0,3,0,1,0,0
 2027,126800,Leon Horner,Jacksonville St.,27,14,10,23,21,5,7,16,5,0,0,0
 2027,126802,Daniel Shao,Buffalo,0,1,0,0,0,0,0,0,0,0,0,0
-2027,126803,Brandon Jennings,VCU,10,9,1,3,6,2,12,22,12,1,0,0
-2027,126805,Cade Orness,Mount St. Mary's,9,10,4,2,2,1,0,7,0,0,0,0
+2027,126803,Brandon Jennings,VCU,10,10,1,3,6,2,12,22,12,1,0,0
+2027,126805,Cade Orness,Mount St. Mary's,9,11,4,2,4,1,1,8,1,0,0,0
 2027,126811,Jaxon Olvera,Portland,28,16,10,27,36,11,11,19,10,0,0,0
 2027,126812,Taj Au-Duke,St. Bonaventure,22,17,8,21,30,4,8,22,8,0,0,0
 2027,126813,Nilavan Daniels,William & Mary,1,3,1,0,1,0,4,5,4,0,0,0
@@ -1319,12 +1320,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126820,Landren Blocker,Southeast Missouri St.,12,6,4,1,4,0,7,19,6,2,0,1
 2027,126821,AJ Bates,Utah St.,13,6,3,1,2,0,2,8,0,1,1,1
 2027,126823,Jack Robison,North Dakota St.,0,0,0,0,0,0,0,1,0,0,0,0
-2027,126824,Daniel Freitag,Oregon St.,21,16,4,11,17,2,21,24,20,3,0,3
-2027,126826,Redd Thompson Jr.,Mount St. Mary's,23,30,2,15,20,0,19,41,10,0,0,0
+2027,126824,Daniel Freitag,Oregon St.,24,18,4,12,17,2,24,28,23,4,0,3
+2027,126826,Redd Thompson Jr.,Mount St. Mary's,23,31,2,17,21,0,23,48,14,0,0,0
 2027,126829,Micah Smith,West Georgia,12,13,3,7,11,1,1,10,0,4,0,2
 2027,126830,Braylhan Thomas,Alcorn St.,5,17,0,0,12,0,8,23,5,0,1,0
 2027,126835,Josh Omojafo,South Florida,23,15,13,2,3,0,6,9,4,1,0,1
-2027,126836,Braden Frager,Nebraska,33,12,15,3,5,1,24,40,20,7,0,5
+2027,126836,Braden Frager,Nebraska,36,12,17,4,6,1,29,46,25,8,0,6
 2027,126840,Babacar Mbengue,Denver,1,1,0,2,2,1,0,0,0,0,0,0
 2027,126841,Caleb Williams,Jacksonville,3,6,1,6,12,0,12,32,9,0,0,0
 2027,126843,Andrin Njock,Appalachian St.,3,0,2,0,0,0,1,4,1,0,0,0
@@ -1347,7 +1348,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126871,Davian Williams,Prairie View A&M,5,9,0,4,12,0,6,9,4,0,0,0
 2027,126873,Dylan Grant,Charlotte,22,16,13,0,2,0,5,11,5,12,1,9
 2027,126876,George Kimble III,Auburn,13,6,1,3,8,0,3,18,3,2,0,0
-2027,126879,Brayden Fagbemi,UC Davis,6,4,0,2,7,0,6,5,5,1,0,0
+2027,126879,Brayden Fagbemi,UC Davis,6,5,0,2,8,0,8,5,7,1,0,0
 2027,126880,Baron Smith Jr.,Wagner,0,2,0,0,1,0,0,0,0,0,0,0
 2027,126881,Tyran Mason,East Tennessee St.,39,22,17,5,13,0,12,23,11,9,0,8
 2027,126886,Thokbor Majak,San Diego St.,0,1,0,0,0,0,0,0,0,0,0,0
@@ -1360,7 +1361,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126907,Saadiq Moore,Maryland Eastern Shore,8,11,5,4,8,1,8,17,7,0,0,0
 2027,126910,Marcus Wilson,Sacramento St.,18,22,6,2,7,0,4,22,3,3,1,2
 2027,126916,Donovan Rakotonanahary,Northern Kentucky,17,10,9,0,0,0,0,0,0,0,0,0
-2027,126921,Brendan Johnson,Coppin St.,16,10,8,34,46,3,13,23,9,0,0,0
+2027,126921,Brendan Johnson,Coppin St.,16,10,8,36,50,3,14,24,9,0,0,0
 2027,126923,Patrick Ngongba,Duke,40,11,26,4,7,1,4,12,4,21,0,17
 2027,126926,Darren Harris,Indiana,6,6,4,4,6,0,27,46,25,4,0,3
 2027,126928,Dayan Nessah,Loyola Chicago,22,19,15,3,4,1,4,6,4,0,0,0
@@ -1381,7 +1382,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126960,Johan Munch,SMU,16,10,11,5,3,5,0,1,0,7,2,7
 2027,126961,Isaiah Sy,San Diego St.,6,2,1,4,6,2,15,33,15,1,0,1
 2027,126963,Nate Deer,Canisius,3,3,2,1,1,0,0,0,0,0,0,0
-2027,126967,Ryan Jones Jr.,Liberty,0,1,0,0,1,0,3,6,3,0,1,0
+2027,126967,Ryan Jones Jr.,Liberty,0,1,0,0,1,0,3,7,3,0,1,0
 2027,126968,Ben Hammond,Virginia Tech,26,16,2,10,22,1,33,44,26,0,0,0
 2027,126970,Jaheem Webber,Southern Illinois,31,10,22,0,4,0,0,0,0,9,0,9
 2027,126975,Dylan Godfrey,Binghamton,10,1,9,15,13,9,22,32,22,0,0,0
@@ -1393,7 +1394,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,126991,Hamad Mousa,Cal Poly,23,13,1,13,13,0,30,44,16,2,0,0
 2027,126992,Amael L'Etang,Dayton,35,18,19,4,6,2,13,29,13,5,0,5
 2027,126994,Luke Skaljac,Miami OH,14,12,3,9,13,2,11,26,4,0,0,0
-2027,126995,Alex Bruskotter,Cleveland St.,9,10,3,2,6,2,5,15,4,0,0,0
+2027,126995,Alex Bruskotter,Cleveland St.,9,11,3,2,7,2,5,19,4,0,0,0
 2027,126996,Andrea Holden,Wright St.,42,19,16,7,13,4,7,13,7,8,2,6
 2027,126997,Isaac Munkadi,Fairfield,7,5,4,0,3,0,0,0,0,1,0,1
 2027,127000,Brant Byers,Penn St.,3,9,3,1,1,1,19,46,18,0,0,0
@@ -1408,7 +1409,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127022,Gianni Cobb,SIU Edwardsville,24,13,0,6,14,0,1,14,1,0,0,0
 2027,127024,Nigel Clarkson,Columbia,0,1,0,0,0,0,3,3,3,0,0,0
 2027,127025,Lionel Bell,Southern,3,1,2,1,2,1,0,0,0,0,0,0
-2027,127026,AJ Barnes,Grambling St.,5,2,1,0,1,0,2,12,2,0,0,0
+2027,127026,AJ Barnes,Grambling St.,6,4,1,2,1,0,2,14,2,0,0,0
 2027,127029,Josh Ibukunoluwa,Bradley,11,5,3,1,10,0,4,11,4,1,1,1
 2027,127034,Aaron Hunkin-Claytor,USC,1,0,1,1,0,1,0,0,0,0,0,0
 2027,127036,AJ Economou,Little Rock,0,0,0,0,1,0,0,1,0,0,0,0
@@ -1447,7 +1448,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127110,Bishop Boswell,Maryland,5,2,2,4,12,1,3,19,3,0,0,0
 2027,127111,Aiden Sherrell,Indiana,24,20,7,12,7,7,14,19,14,9,3,5
 2027,127112,Naas Cunningham,Jacksonville St.,8,3,1,13,22,1,15,39,13,3,0,1
-2027,127113,Derrion Reid,Oklahoma,32,19,23,2,4,0,8,21,8,11,0,10
+2027,127113,Derrion Reid,Oklahoma,33,20,24,2,4,0,11,21,11,12,0,11
 2027,127117,Jonah Hinton,Rhode Island,8,9,1,8,12,0,33,37,28,0,0,0
 2027,127118,Stefan Cicic,Mississippi,2,3,2,1,2,1,1,0,1,1,0,1
 2027,127119,KJ Greene,Tulane,19,15,1,2,5,0,2,2,1,1,1,0
@@ -1474,12 +1475,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127170,Sash Gavalyugov,Santa Clara,12,15,2,12,14,1,20,39,10,0,0,0
 2027,127171,Tate McCubbin,Northern Iowa,6,0,4,0,0,0,13,20,13,1,0,1
 2027,127172,Brian Amuneke,Fresno St.,22,19,9,4,13,1,32,35,31,4,1,2
-2027,127174,Ronnie Harrison,Washington St.,31,20,20,1,10,0,7,23,7,9,4,8
+2027,127174,Ronnie Harrison,Washington St.,32,22,21,1,10,0,7,25,7,10,4,9
 2027,127176,Eric Michaels,American,18,18,7,4,7,1,0,0,0,1,0,1
 2027,127177,Julen Iturbe,American,11,3,4,5,5,0,19,41,16,1,1,1
 2027,127178,Wyatt Nausadis,American,4,6,2,4,7,1,16,43,12,0,0,0
 2027,127182,Quin Gorman,Stony Brook,2,2,1,1,2,0,0,5,0,0,0,0
-2027,127184,Veniamin Abosi,UC Davis,12,15,8,0,4,0,4,13,3,0,1,0
+2027,127184,Veniamin Abosi,UC Davis,13,15,8,0,5,0,5,16,4,0,1,0
 2027,127185,Terrence Hill Jr.,Tennessee,18,9,1,16,16,0,20,38,13,0,0,0
 2027,127186,Jermaine Washington,New Mexico St.,6,5,1,15,15,3,23,47,15,0,0,0
 2027,127187,Cameron Patterson,Texas Southern,2,0,0,1,4,0,0,1,0,0,0,0
@@ -1504,7 +1505,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127216,Sharron Young,Western Kentucky,11,11,5,3,11,0,25,41,22,0,0,0
 2027,127217,Rich Brisco,Rider,41,34,15,12,23,5,4,2,4,11,3,8
 2027,127221,Roee Oselka,Little Rock,0,0,0,1,0,0,0,0,0,0,0,0
-2027,127222,Ben Tweedy,Manhattan,8,7,2,1,8,0,8,24,6,0,0,0
+2027,127222,Ben Tweedy,Manhattan,8,7,2,2,8,1,11,25,9,0,0,0
 2027,127228,Afan Trnka,Southern Indiana,10,13,4,6,7,0,8,18,6,0,0,0
 2027,127232,Jeremiah Johnson,Tulsa,13,9,3,4,9,1,7,5,7,1,0,1
 2027,127233,Layne Taylor,Arkansas St.,17,9,4,20,12,1,37,53,30,0,0,0
@@ -1513,7 +1514,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127242,Mario Brunetto,Vermont,0,0,0,0,2,0,0,2,0,0,0,0
 2027,127243,CJ O'Hara,Wright St.,23,14,9,6,13,1,6,18,5,0,0,0
 2027,127244,Tyler Thompson,Montana,5,6,2,5,4,3,19,39,18,1,0,0
-2027,127246,Dayton Forsythe,Oklahoma,3,0,0,2,4,0,13,12,12,0,0,0
+2027,127246,Dayton Forsythe,Oklahoma,4,0,1,2,4,0,16,12,15,0,0,0
 2027,127247,Jeff Nwankwo,Youngstown St.,15,18,5,3,9,1,21,30,18,2,0,1
 2027,127248,Kuol Atak,Virginia Tech,4,1,3,0,1,0,9,16,9,2,1,2
 2027,127251,Mekhi Turner,Tennessee Tech,14,5,8,0,2,0,0,0,0,5,0,4
@@ -1555,7 +1556,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127328,JoJo Wallace,Sacred Heart,24,28,3,9,11,1,10,29,8,0,0,0
 2027,127334,Jeremiah Wilkinson,Arkansas,8,2,2,3,15,3,30,40,29,2,0,1
 2027,127337,Ivan Njegovan,Ohio St.,6,2,3,1,2,1,0,0,0,1,0,1
-2027,127338,Jonas Nichols,Houston Christian,8,7,2,8,9,0,9,15,6,0,0,0
+2027,127338,Jonas Nichols,Houston Christian,9,7,2,10,10,1,12,18,8,0,0,0
 2027,127340,Troy Jenkins,Cal St. Fullerton,0,0,0,0,0,0,0,1,0,0,0,0
 2027,127341,Addison Arnold,Arizona,1,0,0,1,0,0,0,0,0,0,0,0
 2027,127342,JJ Rembert,McNeese St.,1,0,1,0,0,0,0,1,0,0,0,0
@@ -1589,19 +1590,19 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127395,Jayden Cooper,East Tennessee St.,10,12,3,8,12,0,6,27,5,0,0,0
 2027,127396,Evan Haywood,Pepperdine,13,16,4,3,6,0,29,48,26,0,0,0
 2027,127401,Mavrick Miller,High Point,0,0,0,0,0,0,0,1,0,0,0,0
-2027,127402,Esyah Pippa-White,Houston Christian,1,3,0,1,1,0,0,5,0,0,0,0
+2027,127402,Esyah Pippa-White,Houston Christian,1,3,0,1,1,0,2,5,1,0,0,0
 2027,127406,Jaden Smith,Ball St.,5,8,2,0,1,0,0,0,0,0,0,0
 2027,127407,Lefteris Liotopoulos,St. John's,8,10,7,2,2,1,18,19,18,0,0,0
 2027,127408,Ian Jackson,St. John's,37,19,22,1,7,0,24,53,22,6,1,5
 2027,127410,Jaylen Colon,Appalachian St.,0,3,0,4,8,0,37,59,33,0,0,0
 2027,127411,Josh Ahayere,Colgate,12,17,2,12,13,1,14,15,13,0,0,0
 2027,127412,Blake Forrest,Colgate,4,3,2,1,7,1,7,19,7,0,0,0
-2027,127417,Blake Harper,VCU,32,20,6,4,9,2,21,34,16,8,0,2
-2027,127418,Isaiah Brown,Howard,10,11,6,2,3,1,3,8,3,0,0,0
+2027,127417,Blake Harper,VCU,32,21,6,4,9,2,21,34,16,8,0,2
+2027,127418,Isaiah Brown,Howard,12,13,7,3,4,1,4,9,3,0,0,0
 2027,127421,Jamar Livingston,Youngstown St.,5,8,2,0,1,0,1,7,1,0,0,0
 2027,127423,Josh Reed,Drexel,1,2,0,2,4,1,0,3,0,0,0,0
 2027,127424,Kevon Vanderhorst,Iona,31,25,3,6,14,0,28,56,12,1,1,0
-2027,127426,Sven Djopmo,Coppin St.,3,5,1,1,1,0,0,1,0,0,1,0
+2027,127426,Sven Djopmo,Coppin St.,3,5,1,1,1,0,0,2,0,0,1,0
 2027,127427,Emmanuel Stephen,Cal St. Northridge,9,4,5,2,3,2,0,0,0,4,0,4
 2027,127428,Devon Malcolm,UC Riverside,15,15,4,5,8,3,1,11,1,2,0,2
 2027,127438,Javan Buchanan,West Virginia,18,13,8,4,8,0,5,13,4,1,0,1
@@ -1612,14 +1613,14 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127444,Tyler Doyle,Bellarmine,52,38,11,5,12,1,5,11,5,0,0,0
 2027,127448,Dutch Dowdell,Harvard,0,0,0,0,1,0,2,1,2,0,0,0
 2027,127450,Alec Squires,South Dakota St.,17,10,14,5,1,4,0,0,0,2,1,1
-2027,127451,Jamari Phillips,Washington St.,14,7,2,10,14,5,19,35,16,3,0,1
+2027,127451,Jamari Phillips,Washington St.,20,8,3,11,15,5,21,40,18,3,0,1
 2027,127454,Jackson Rogers,Alabama St.,0,0,0,0,1,0,0,1,0,0,0,0
 2027,127455,Ray Adams,Seattle,4,1,2,0,0,0,2,7,2,2,1,1
 2027,127456,Yuto Kawashima,Seattle,2,4,1,0,0,0,0,0,0,0,0,0
 2027,127458,Dellquan Warren,McNeese St.,10,17,0,2,5,0,8,18,7,0,0,0
-2027,127463,Mekai Johnson,Saint Joseph's,2,2,1,0,2,0,4,12,4,0,0,0
+2027,127463,Mekai Johnson,Saint Joseph's,2,2,1,0,3,0,5,14,5,0,0,0
 2027,127465,Steven Solano,Delaware,8,7,3,1,3,0,0,0,0,3,1,3
-2027,127466,Khaafiq Myers,Saint Joseph's,41,29,15,9,20,0,9,22,5,0,0,0
+2027,127466,Khaafiq Myers,Saint Joseph's,45,31,17,10,25,0,10,24,5,0,0,0
 2027,127467,Aidan Crotty,Fordham,0,0,0,0,0,0,0,1,0,0,0,0
 2027,127469,Quentin McCoy,Illinois,2,1,1,0,2,0,0,0,0,0,0,0
 2027,127472,Cameron Jackson,Radford,18,5,12,3,2,1,0,0,0,2,0,2
@@ -1628,7 +1629,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127478,Efstratios Kalliontzis,North Carolina A&T,6,3,2,1,1,0,0,0,0,0,0,0
 2027,127480,Seifeldin Hendawy,Winthrop,20,22,3,8,10,1,9,22,8,2,0,2
 2027,127483,Anthony Gause,Prairie View A&M,5,6,0,6,4,0,7,9,4,0,0,0
-2027,127490,Sebastian Akins,Washington St.,20,22,4,7,11,1,7,21,4,0,0,0
+2027,127490,Sebastian Akins,Washington St.,20,23,4,7,11,1,7,21,4,0,0,0
 2027,127492,Jacob Hogarth,James Madison,9,14,3,0,2,0,3,4,3,0,0,0
 2027,127493,Jacob Hudson,Gardner Webb,3,9,2,3,3,0,1,4,1,1,1,1
 2027,127496,Colin Hawkins,Pittsburgh,0,0,0,0,1,0,0,0,0,0,0,0
@@ -1651,7 +1652,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127532,Assane Mbaye,Florida A&M,4,11,2,0,2,0,0,1,0,0,1,0
 2027,127533,Jahseem Felton,Alcorn St.,1,5,0,4,15,0,4,16,4,0,0,0
 2027,127534,Godswill Erheriene,Incarnate Word,49,30,18,3,6,2,0,0,0,16,5,12
-2027,127535,Deandre Jones,Cleveland St.,18,7,13,7,8,4,0,1,0,5,0,5
+2027,127535,Deandre Jones,Cleveland St.,22,7,15,7,10,4,0,2,0,6,0,6
 2027,127536,Micah Davis,Winthrop,6,3,2,3,2,0,5,11,3,0,0,0
 2027,127541,Warren Marshall IV,Oakland,19,12,16,3,7,2,8,19,8,3,2,2
 2027,127544,Sammie Yeanay,California,27,23,8,2,5,2,10,18,10,8,1,3
@@ -1669,7 +1670,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127570,Jonathan Powell,Pittsburgh,18,6,9,4,8,3,32,47,30,8,0,5
 2027,127571,KJ Tenner,UTSA,5,11,0,31,33,0,13,25,11,0,0,0
 2027,127574,Jahki Howard,LIU,18,16,7,6,11,3,17,29,16,7,2,2
-2027,127579,Deuce Jones,UAB,20,18,7,8,24,1,8,21,6,1,0,1
+2027,127579,Deuce Jones,UAB,21,22,7,8,25,1,9,26,7,1,0,1
 2027,127580,Peter Bandelj,Nevada,10,5,7,5,5,4,12,26,12,0,0,0
 2027,127581,Cayden Ward,Cal Poly,15,9,1,0,1,0,6,16,5,1,0,1
 2027,127583,Braylon Johnson,Arkansas Pine Bluff,7,13,3,2,7,1,0,3,0,1,0,0
@@ -1684,7 +1685,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127603,Travis Perry,Dayton,0,0,0,0,6,0,17,28,15,0,0,0
 2027,127616,Jacob Koch,Iowa,1,0,0,0,0,0,1,2,1,0,0,0
 2027,127617,Chris Tadjo,Santa Clara,39,18,23,1,4,1,0,0,0,9,1,8
-2027,127623,Tamarion Hoover,Jackson St.,0,0,0,2,0,1,4,14,4,0,0,0
+2027,127623,Tamarion Hoover,Jackson St.,0,0,0,2,0,1,6,16,6,0,0,0
 2027,127624,Dominic Pangonis,Wright St.,7,5,2,2,0,1,9,8,8,2,0,2
 2027,127626,Tobi Raji,Navy,9,5,4,0,0,0,0,0,0,0,0,0
 2027,127627,TJ Nadeau,Tulane,5,11,2,16,22,2,35,37,34,0,0,0
@@ -1708,9 +1709,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127666,Damone King,Eastern Kentucky,12,14,3,22,33,5,17,27,7,0,0,0
 2027,127668,Mister Dean,UCF,9,5,5,3,3,0,2,6,1,1,0,1
 2027,127669,Carmelo Adkins,Rice,11,13,4,5,8,1,18,40,17,0,0,0
-2027,127672,D'Aundre Samuels,Houston Christian,9,15,0,6,7,1,11,20,10,0,0,0
+2027,127672,D'Aundre Samuels,Houston Christian,10,16,0,6,8,1,12,22,10,1,0,0
 2027,127675,Terry Copeland Jr.,Seton Hall,37,15,27,4,2,2,0,0,0,1,0,1
-2027,127680,Jeremy Elyzee,UAB,28,18,16,4,10,0,2,2,2,4,0,3
+2027,127680,Jeremy Elyzee,UAB,29,18,16,4,10,0,2,2,2,4,0,3
 2027,127683,Jason Clarke Jr.,IU Indy,10,12,4,2,8,0,6,10,5,0,0,0
 2027,127690,Makoi Mabor Makoi,Mercer,18,12,10,4,12,4,0,0,0,1,0,1
 2027,127692,Cameron McNamee,Dartmouth,11,13,5,2,7,1,17,32,9,0,0,0
@@ -1731,12 +1732,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127728,Eduardo Klafke,Butler,19,9,7,7,9,4,26,53,25,0,0,0
 2027,127729,John Bol,UCF,25,15,16,3,9,1,0,0,0,9,3,6
 2027,127731,Royce Parham,Marquette,36,27,27,9,12,9,12,23,12,14,2,14
-2027,127733,Josh Harris,Florida Atlantic,47,31,24,4,8,2,5,8,5,3,0,2
+2027,127733,Josh Harris,Florida Atlantic,47,35,25,4,8,2,5,8,5,3,0,2
 2027,127736,Nojus Indrusaitis,California,22,15,7,11,11,1,24,37,22,2,1,2
 2027,127739,Khalil Williams,Le Moyne,15,11,7,1,3,0,22,38,21,0,0,0
 2027,127743,Nick Janowski,Davidson,25,14,9,23,23,6,24,32,19,0,0,0
 2027,127744,Justin Bolis,Nebraska Omaha,14,23,6,5,11,1,5,12,5,1,2,1
-2027,127746,Daniel Johnson,Bethune Cookman,12,7,6,4,21,0,9,17,6,3,0,3
+2027,127746,Daniel Johnson,Bethune Cookman,15,10,9,5,22,0,10,19,7,4,1,4
 2027,127747,Folabomi Fayemi,Lafayette,1,0,1,0,0,0,0,2,0,0,0,0
 2027,127748,Lucas Orchard,Monmouth,1,0,1,0,1,0,0,0,0,0,0,0
 2027,127749,Alex Chaikin,UC San Diego,2,4,1,5,3,2,11,20,9,1,0,1
@@ -1761,7 +1762,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127801,Jeremiah Davis,Montana St.,11,10,2,12,12,3,9,19,6,0,0,0
 2027,127803,Trap Johnson,VMI,5,9,1,2,9,1,11,30,9,1,0,1
 2027,127804,Tyler Behrend,Grand Canyon,17,14,12,0,2,0,2,5,2,1,0,1
-2027,127809,Taj DeGourville,Nebraska,3,8,1,5,5,0,6,10,5,0,0,0
+2027,127809,Taj DeGourville,Nebraska,4,9,1,5,5,0,7,11,5,0,0,0
 2027,127810,Pharaoh Compton,Oregon,25,6,21,1,1,1,0,0,0,21,3,19
 2027,127811,Mark Drone,Texas St.,1,3,0,0,5,0,4,1,2,0,0,0
 2027,127815,DJ Shine,West Florida,12,21,2,9,17,1,24,41,19,0,0,0
@@ -1775,7 +1776,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127835,Oliver Faubert,Maine,7,4,6,2,0,2,1,1,1,1,0,1
 2027,127838,Isaiah Walter,UMass Lowell,15,7,7,6,6,1,18,31,17,0,0,0
 2027,127839,Luka Toews,Furman,15,13,3,2,5,0,7,9,7,0,0,0
-2027,127844,Will Cooper,Nebraska,0,0,0,0,0,0,0,1,0,0,0,0
+2027,127844,Will Cooper,Nebraska,0,0,0,0,2,0,1,1,1,0,0,0
 2027,127845,AJ Patterson,Air Force,3,8,0,0,1,0,4,4,4,0,0,0
 2027,127850,Guzman Vasilic,Cal Poly,4,1,1,0,0,0,8,25,7,0,0,0
 2027,127852,Daisean Williford,Florida A&M,10,11,3,10,21,1,26,54,24,0,0,0
@@ -1793,10 +1794,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,127880,Jamie Phillips Jr.,Jacksonville,14,16,4,37,37,10,19,44,14,1,0,1
 2027,127884,Kent Jackson,North Florida,16,9,7,10,15,3,25,46,16,0,0,0
 2027,127887,Jeremiah Evans,Louisiana,4,7,4,3,4,1,0,0,0,0,0,0
-2027,127892,Tajae Jones,Wagner,10,16,4,6,15,0,0,1,0,0,1,0
+2027,127892,Tajae Jones,Wagner,13,18,5,6,18,0,0,1,0,0,1,0
 2027,127893,Gavin Doty,Syracuse,11,8,4,4,6,1,7,21,7,0,0,0
 2027,127894,Major Freeman,Texas Southern,1,3,0,4,8,0,2,7,1,0,0,0
-2027,127896,Jalen Shelley,Texas A&M,27,12,9,5,5,1,15,18,15,8,0,6
+2027,127896,Jalen Shelley,Texas A&M,29,15,10,6,6,1,15,24,15,9,0,7
 2027,127900,Robert Hinton,Harvard,21,19,9,18,34,2,10,20,9,3,0,1
 2027,127901,Ben Eisendrath,Harvard,6,13,1,10,9,2,5,14,3,0,0,0
 2027,127902,Gerard O'Keefe,Columbia,3,6,2,40,33,21,25,35,25,0,0,0
@@ -1864,14 +1865,14 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128064,Nate Johnson,Alabama A&M,1,0,0,1,0,0,5,3,4,0,0,0
 2027,128065,Isaiah Johnson-Arigu,Northern Iowa,20,17,7,6,10,2,15,19,13,3,2,3
 2027,128069,CJ Luster,UNC Wilmington,7,4,0,2,13,0,34,37,24,0,0,0
-2027,128071,AJ Rodriguez,Wagner,10,8,4,1,3,0,6,16,6,0,0,0
+2027,128071,AJ Rodriguez,Wagner,10,8,4,1,3,0,6,17,6,0,0,0
 2027,128072,Jace Winkleman,Morehead St.,0,1,0,1,0,0,2,1,2,0,0,0
 2027,128073,Dylan Warlick,Weber St.,37,24,15,6,8,0,13,26,12,4,0,2
 2027,128074,Amari McCottry,Saint Louis,44,21,12,4,5,1,8,20,8,1,0,1
 2027,128076,Gabe Pickens,New Mexico St.,2,4,0,0,2,0,2,4,1,0,0,0
 2027,128077,Jae'Coby Osborne,New Mexico St.,17,10,9,7,12,3,3,15,3,5,0,3
 2027,128080,Joul Karram,Binghamton,2,3,2,1,1,0,0,0,0,1,0,1
-2027,128081,MJ Thomas,UNLV,19,12,8,4,3,1,0,0,0,2,0,2
+2027,128081,MJ Thomas,UNLV,20,14,9,5,3,2,0,0,0,2,0,2
 2027,128086,Caleb Middleton,Coastal Carolina,14,11,9,2,2,1,0,0,0,0,1,0
 2027,128087,Khalil Badru,Vermont,16,21,6,11,12,3,4,13,3,5,0,3
 2027,128090,Flash Burton,UMBC,17,23,3,10,28,0,8,23,7,0,1,0
@@ -1885,7 +1886,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128103,Redek Born,Northern Iowa,3,0,0,0,0,0,0,1,0,0,0,0
 2027,128104,Cade Courbat,Northern Iowa,0,0,0,0,2,0,0,1,0,0,0,0
 2027,128105,Will Hornseth,Utah St.,46,14,24,8,8,5,2,4,2,8,0,6
-2027,128111,Jahvin Carter,Middle Tennessee,19,18,1,12,23,0,9,35,9,0,0,0
+2027,128111,Jahvin Carter,Middle Tennessee,19,21,1,12,24,0,10,38,10,0,0,0
 2027,128119,Kyle Counts,St. Thomas,1,1,0,0,0,0,0,0,0,0,0,0
 2027,128120,Ryan Lafferty,Idaho,5,4,1,1,3,0,3,4,3,0,0,0
 2027,128121,Nolan Minessale,Marquette,19,4,10,1,6,0,12,20,11,1,0,1
@@ -1899,7 +1900,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128141,Braden Hausen,High Point,3,4,1,0,7,0,21,33,21,1,1,0
 2027,128146,Mercy Miller,Houston,28,10,10,16,18,9,23,31,23,6,0,1
 2027,128147,Chase McCarty,Houston,6,4,4,5,7,2,11,32,11,2,0,2
-2027,128149,Khani Rooths,Oklahoma,19,10,13,1,4,1,4,14,4,9,0,6
+2027,128149,Khani Rooths,Oklahoma,20,11,13,1,4,1,4,15,4,9,0,6
 2027,128151,Christian Henry,Kent St.,12,10,5,7,13,3,9,23,7,0,0,0
 2027,128155,Aaron Powell,Weber St.,3,8,1,4,14,0,22,39,16,0,0,0
 2027,128160,Jack Stanton,Princeton,8,1,3,3,7,2,31,37,24,0,0,0
@@ -1909,10 +1910,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128170,Latif Diouf,Kent St.,23,16,10,0,4,0,4,5,4,1,0,1
 2027,128171,Christian Alston,Tennessee St.,14,8,9,3,10,2,6,16,6,3,0,2
 2027,128173,Houston Holland,Chattanooga,0,0,0,0,0,0,0,1,0,0,0,0
-2027,128174,Dontrez Williams,UNLV,34,21,9,5,3,1,4,8,4,5,2,4
+2027,128174,Dontrez Williams,UNLV,34,22,9,5,3,1,4,9,4,5,2,4
 2027,128175,Mohammad Habhab,Eastern Michigan,33,21,15,7,13,3,7,11,6,9,0,8
 2027,128177,Isaiah Abraham,Kansas St.,11,14,9,10,9,1,9,23,9,5,0,5
-2027,128181,Ahmad Nowell,VCU,12,11,4,6,4,2,21,34,21,0,0,0
+2027,128181,Ahmad Nowell,VCU,12,12,4,6,5,2,21,34,21,0,0,0
 2027,128182,Quentin Heady,Bethune Cookman,15,11,1,3,9,0,0,5,0,1,0,0
 2027,128183,Damarion Bonds,Alabama St.,11,8,4,1,7,1,8,34,7,1,0,0
 2027,128184,Kevin McCarthy,Army,13,4,5,3,4,1,16,29,13,0,0,0
@@ -1957,7 +1958,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128266,Jack Benter,Purdue,7,3,6,4,2,0,22,30,21,1,0,1
 2027,128270,Tarik Watson,Marist,1,3,1,0,1,0,0,0,0,0,0,0
 2027,128271,Parby Kabamba,Radford,2,2,1,0,5,0,10,7,9,1,0,1
-2027,128272,Ponce James,North Carolina A&T,13,12,2,14,19,1,6,11,4,0,0,0
+2027,128272,Ponce James,North Carolina A&T,13,13,2,18,22,1,6,11,4,0,0,0
 2027,128274,Luke Bamgboye,TCU,0,1,0,0,1,0,0,0,0,0,0,0
 2027,128276,Mateen Rafiq,Cornell,5,3,3,2,3,0,27,36,25,0,0,0
 2027,128277,Ryder Cate,Mercer,0,0,0,0,0,0,0,2,0,0,0,0
@@ -1966,7 +1967,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128280,Anthony Nimani,Cornell,18,10,11,3,7,0,10,20,10,1,0,0
 2027,128282,Kingston Price,Stony Brook,1,0,0,0,1,0,1,1,1,0,0,0
 2027,128283,Aleksander Pachucki,Bucknell,20,3,15,5,10,2,39,73,38,0,0,0
-2027,128284,Ryan Pettis,Wagner,2,2,2,1,7,0,5,12,4,0,0,0
+2027,128284,Ryan Pettis,Wagner,2,2,2,1,8,0,5,14,4,0,0,0
 2027,128286,George Natsvlishvili,Winthrop,36,26,22,2,7,1,0,0,0,1,1,1
 2027,128288,Greyson Uelmen,Northern Iowa,31,26,9,3,15,0,12,17,5,0,0,0
 2027,128289,TJ Williams,Wichita St.,4,4,3,1,2,1,0,1,0,1,0,1
@@ -1979,17 +1980,17 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128309,EJ Ryans,South Dakota St.,13,12,2,11,20,0,9,15,6,1,0,0
 2027,128310,Melo Sanchez,South Dakota,0,0,0,0,0,0,0,1,0,0,0,0
 2027,128312,Moustapha Thiam,Michigan,28,10,24,2,12,2,6,11,6,13,0,13
-2027,128313,Cameron Simpson,Nicholls St.,3,2,1,1,3,0,9,22,9,0,0,0
+2027,128313,Cameron Simpson,Nicholls St.,6,2,2,1,3,0,11,26,10,0,0,0
 2027,128319,Solomon Ominu,New Orleans,6,4,4,2,0,1,0,0,0,0,0,0
 2027,128320,Ben Wesson,Longwood,0,1,0,0,0,0,2,4,1,0,0,0
 2027,128321,Tey Barbour,Harvard,10,4,4,2,5,0,24,29,23,0,0,0
 2027,128323,Kenan Parrish,Harvard,1,1,1,1,1,1,0,0,0,0,0,0
 2027,128331,Cade Norris,Samford,20,16,7,9,10,0,11,19,7,0,0,0
-2027,128332,Taj Bryant,Wagner,4,6,0,9,16,1,5,9,3,0,0,0
+2027,128332,Taj Bryant,Wagner,7,11,0,9,17,1,6,10,4,0,0,0
 2027,128333,Luca Soroa Schaller,Bucknell,34,25,12,4,12,1,10,35,9,5,0,2
 2027,128335,Flory Bidunga,Louisville,60,25,34,5,7,1,0,2,0,32,1,21
 2027,128336,Bruno Alocen,Valparaiso,1,3,0,4,1,1,8,20,8,0,0,0
-2027,128337,Jaiden Glover-Toscano,Saint Joseph's,32,21,10,0,12,0,13,42,13,5,0,3
+2027,128337,Jaiden Glover-Toscano,Saint Joseph's,37,23,11,0,16,0,15,46,15,5,0,3
 2027,128339,Jayan Walker,Alcorn St.,0,0,0,2,2,2,0,0,0,0,0,0
 2027,128340,Jahni Summers,South Dakota,20,12,8,6,18,0,23,59,21,3,0,3
 2027,128344,Gicarri Harris,Purdue,18,7,5,1,5,0,19,23,18,1,1,1
@@ -2012,7 +2013,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128394,Rubén Prey,St. John's,13,20,9,4,4,4,4,17,4,1,1,1
 2027,128400,Daylon Dickerson,West Florida,24,21,9,2,5,1,7,12,7,0,0,0
 2027,128406,Jackson Delaney,Manhattan,0,0,0,0,0,0,0,1,0,0,0,0
-2027,128409,Jayden Williams,Jackson St.,11,2,6,1,2,1,0,0,0,1,2,1
+2027,128409,Jayden Williams,Jackson St.,11,3,6,1,2,1,0,0,0,1,2,1
 2027,128411,Marko Ljubicic,Lamar,2,0,1,0,1,0,1,4,1,0,0,0
 2027,128413,Kenneth Chime,West Georgia,39,16,21,4,18,4,0,0,0,11,0,9
 2027,128416,Timoty van der Knaap,Bradley,9,13,2,0,10,0,3,18,2,1,0,1
@@ -2022,7 +2023,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,128422,Spence Wewe,Hofstra,8,5,6,3,1,1,0,0,0,2,0,2
 2027,128423,Kjay Bradley,Cal St. Bakersfield,26,10,3,12,25,1,10,24,3,0,0,0
 2027,128428,Justas Stonkus,Cal Baptist,12,21,2,8,20,2,19,38,16,2,1,0
-2027,128429,Abdou Khadre Kébé,Mount St. Mary's,30,20,16,7,20,2,18,36,16,13,3,8
+2027,128429,Abdou Khadre Kébé,Mount St. Mary's,30,22,16,7,21,2,18,38,16,13,4,8
 2027,128433,Filip Radaković,Lamar,7,8,3,0,2,0,2,5,2,0,0,0
 2027,128434,Tony Duckett,UC Riverside,20,12,6,10,17,4,10,22,4,1,0,0
 2027,128435,Chas Lewless,West Georgia,9,8,0,18,39,1,14,41,5,0,0,0
@@ -2044,7 +2045,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,133651,Jerrell Barron Jr.,Brown,3,1,2,2,6,0,0,5,0,0,0,0
 2027,133652,Okku Federiko,Northwestern,20,11,17,2,8,2,0,3,0,5,1,5
 2027,133654,Trevor Augustine,Canisius,0,0,0,0,0,0,0,2,0,0,0,0
-2027,133659,Elijah Crawford,Villanova,10,17,2,8,15,0,6,13,5,0,0,0
+2027,133659,Elijah Crawford,Villanova,11,18,2,8,16,0,6,15,5,0,0,0
 2027,133661,Fedor Zugic,Santa Clara,11,16,3,3,1,2,15,27,14,1,1,0
 2027,133666,Tommy Clark,Bellarmine,1,0,1,0,1,0,3,10,3,0,0,0
 2027,133667,Markell Alston,UCLA,0,0,0,0,0,0,2,2,2,0,0,0
@@ -2069,12 +2070,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,133700,Jon Carroll,Drake,59,27,33,11,22,2,0,3,0,7,0,6
 2027,133703,Rocco Awad,NJIT,13,12,3,2,4,1,8,26,8,0,1,0
 2027,133705,Jalen Cunningham,UNLV,0,0,0,0,0,0,1,0,1,0,0,0
-2027,133706,Issac Williamson,UNLV,3,4,2,1,4,1,9,22,9,0,0,0
+2027,133706,Issac Williamson,UNLV,3,5,2,2,5,2,9,25,9,0,0,0
 2027,133707,Mason Abittan,Weber St.,9,4,1,12,20,1,19,41,16,3,0,0
-2027,133708,Tyrin Jones,UNLV,41,30,27,7,19,0,2,6,2,20,6,18
+2027,133708,Tyrin Jones,UNLV,47,33,33,7,20,0,2,6,2,24,8,22
 2027,133710,Eli Greenberg,Stonehill,13,11,3,3,10,0,14,21,14,0,0,0
 2027,133711,Gustav Winther,Evansville,20,8,15,2,3,2,3,2,2,6,0,5
-2027,133712,Samuel Hincapie,North Dakota,29,18,7,2,5,0,14,26,10,3,0,1
+2027,133712,Samuel Hincapie,North Dakota,33,18,8,3,6,0,14,30,10,3,0,1
 2027,133714,Dylan Ducommun,Buffalo,12,5,4,2,3,0,21,45,17,2,0,1
 2027,133715,Isaiah Stewart,Tennessee St.,0,0,0,0,0,0,0,5,0,0,0,0
 2027,133716,Akai Fleming,Cincinnati,10,13,6,2,2,1,2,4,2,4,0,4
@@ -2091,7 +2092,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,133731,Kelvin Odih,Fordham,15,15,8,3,1,1,2,7,2,8,0,7
 2027,133732,Casper Pohto,St. John's,3,0,0,0,0,0,0,1,0,0,0,0
 2027,133737,Louis Bond,Northeastern,29,21,15,28,26,5,17,24,16,2,1,2
-2027,133738,Landen Birley,Idaho St.,1,1,1,0,0,0,1,3,1,0,0,0
+2027,133738,Landen Birley,Idaho St.,2,1,1,0,0,0,1,4,1,1,0,0
 2027,133739,Martin Kheil,Iona,3,7,2,0,2,0,8,22,8,0,0,0
 2027,133740,Mayo Soyoye,Baylor,6,2,5,1,1,0,0,0,0,6,0,5
 2027,133743,Isaiah Denis,North Carolina,6,10,0,0,3,0,7,19,6,0,1,0
@@ -2141,7 +2142,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,133823,Tolu Samuels,Northern Illinois,9,10,8,0,2,0,0,0,0,4,0,3
 2027,133824,Cavin Holden,Montana St.,15,3,2,8,9,0,20,31,14,1,0,0
 2027,133826,Christian Beam,Temple,2,2,2,0,1,0,0,0,0,1,0,1
-2027,133827,Omer Suljanovic,UC Davis,5,7,5,0,4,0,2,8,2,2,0,2
+2027,133827,Omer Suljanovic,UC Davis,8,7,7,0,4,0,2,9,2,2,0,2
 2027,133828,Kobi Williams,Tulsa,8,0,3,2,1,1,19,40,18,0,0,0
 2027,133830,Travelle Bryson,Western Carolina,8,11,5,4,6,1,4,14,4,5,0,4
 2027,133831,Dezmon Briscoe,Kent St.,2,1,1,0,0,0,0,0,0,0,0,0
@@ -2155,13 +2156,13 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,133845,Xander Pintelon,Wake Forest,5,7,3,0,0,0,11,33,11,0,0,0
 2027,133847,Vincent Neugebauer,Belmont,36,12,23,9,10,7,0,1,0,7,1,5
 2027,133851,Vukasin Todorovic,Niagara,5,7,3,0,0,0,0,1,0,0,0,0
-2027,133852,Keegan Van Kauwenberg,Green Bay,1,0,1,0,0,0,0,2,0,0,0,0
-2027,133854,LeBron Thomas,Green Bay,5,6,2,2,4,0,2,6,2,0,0,0
+2027,133852,Keegan Van Kauwenberg,Green Bay,1,0,1,0,0,0,0,3,0,0,0,0
+2027,133854,LeBron Thomas,Green Bay,6,6,3,2,4,0,3,8,2,0,0,0
 2027,133855,Isaac Dye,Abilene Christian,9,11,8,2,0,0,13,22,10,1,1,0
 2027,133856,Chase Thompson,Clemson,19,16,9,2,7,1,15,22,14,2,1,2
 2027,133857,Bourgeois Tshilobo,Saint Peter's,0,0,0,0,0,0,0,0,0,0,0,0
 2027,133858,Jax Howard,Middle Tennessee,0,0,0,0,0,0,3,2,2,0,0,0
-2027,133859,Luka Jovanovic,Middle Tennessee,3,4,2,0,2,0,0,0,0,1,0,1
+2027,133859,Luka Jovanovic,Middle Tennessee,5,5,2,0,2,0,0,0,0,1,0,1
 2027,133863,Timo George,Portland,31,17,20,3,5,1,0,1,0,2,0,2
 2027,133864,Joel Foxwell,Arizona St.,13,12,2,11,20,1,25,53,22,0,0,0
 2027,133866,De'Undrae Perteete,UC Riverside,4,7,3,1,1,0,5,14,5,0,0,0
@@ -2211,7 +2212,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,133926,Shamarrie Hugie,Austin Peay,7,6,4,0,2,0,1,5,1,0,0,0
 2027,133927,Landen Joseph,Dayton,19,6,4,2,9,0,22,36,13,0,0,0
 2027,133928,Drew Fuquay,Coastal Carolina,6,9,5,1,2,0,11,12,11,2,0,2
-2027,133929,Daveyon Lydner,Coppin St.,1,7,0,0,9,0,1,2,1,0,0,0
+2027,133929,Daveyon Lydner,Coppin St.,1,7,0,2,10,1,1,3,1,0,0,0
 2027,133930,Andrew Alekseyenko,Colgate,25,25,12,12,19,4,14,20,11,4,0,4
 2027,133931,Matthew Zobrist,Belmont,7,1,5,2,2,1,6,15,6,0,0,0
 2027,133932,Montana Wheeler,Kansas St.,6,3,3,1,3,0,6,17,6,0,0,0
@@ -2223,8 +2224,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,133942,Max Lipacis,La Salle,0,1,0,0,0,0,0,0,0,0,0,0
 2027,133944,Edwin Daniel,Stephen F. Austin,6,15,3,1,6,1,0,0,0,0,0,0
 2027,133945,Isaac Garrett,High Point,47,17,28,2,4,1,0,4,0,14,2,12
-2027,133946,Dame Sarr,Duke,24,9,16,0,2,0,10,27,10,7,0,6
-2027,133947,Sebastian Wilkins,Duke,15,16,7,0,0,0,3,10,3,6,2,3
+2027,133946,Dame Sarr,Duke,25,10,16,0,2,0,12,31,12,7,0,6
+2027,133947,Sebastian Wilkins,Duke,15,17,7,0,0,0,3,10,3,6,2,3
 2027,133948,Kedrick Osby,New Orleans,22,12,10,5,5,2,8,23,7,3,0,2
 2027,133952,Thiago Sucatzky,Stetson,22,22,1,1,16,0,8,9,2,0,0,0
 2027,133953,Gabe Tanner,Florida Gulf Coast,0,0,0,0,0,0,1,5,1,0,0,0
@@ -2247,7 +2248,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,133990,Chris Jones,Georgia St.,25,12,15,2,2,1,9,13,9,8,2,8
 2027,133991,Joah Chappelle,Tulane,20,6,14,3,8,3,2,2,2,8,0,5
 2027,133992,Jarvis Wright,Morehead St.,2,1,0,0,5,0,1,3,1,0,0,0
-2027,133994,Yakhya Diop,Mount St. Mary's,15,19,4,4,6,2,0,0,0,2,2,1
+2027,133994,Yakhya Diop,Mount St. Mary's,16,21,5,4,8,2,0,0,0,2,2,1
 2027,133996,Sean Blakely Drummond,Oregon St.,1,0,1,0,0,0,0,0,0,0,0,0
 2027,133998,Karson Ouse,North Dakota,0,0,0,1,0,0,0,1,0,0,0,0
 2027,133999,Gavin Gores,Wyoming,31,16,23,0,5,0,1,7,1,14,2,11
@@ -2272,11 +2273,11 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134027,Mason Watkins,North Florida,18,18,4,7,8,1,4,29,4,1,0,1
 2027,134028,BJ Plummer,North Florida,15,9,7,2,6,0,9,15,9,1,0,1
 2027,134030,Brendan Oliver,NJIT,3,5,0,2,5,0,0,5,0,0,0,0
-2027,134031,Gasper Kocevar,Howard,5,5,1,0,5,0,0,2,0,2,1,1
+2027,134031,Gasper Kocevar,Howard,5,5,1,1,5,1,0,2,0,2,1,1
 2027,134032,Wilson Jacques,DePaul,2,2,2,1,1,1,0,0,0,1,0,1
 2027,134033,Bastien Rieber,Niagara,6,5,1,3,2,0,13,26,10,0,0,0
 2027,134036,Jake Hansen,Milwaukee,1,1,0,0,2,0,4,11,4,0,0,0
-2027,134037,DeShawn Gory,Oregon St.,25,10,13,9,24,3,17,28,17,7,1,5
+2027,134037,DeShawn Gory,Oregon St.,25,10,13,12,24,6,18,31,18,7,1,5
 2027,134040,Lilian Marville,George Mason,0,1,0,1,0,0,0,4,0,0,0,0
 2027,134042,Kaden Powers,Rutgers,4,2,2,1,5,0,3,6,2,1,1,0
 2027,134043,Harun Zrno,Washington,0,0,0,1,0,1,1,4,1,0,0,0
@@ -2284,7 +2285,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134045,Tristan Thompson,Coastal Carolina,14,21,5,12,15,3,10,14,10,3,0,2
 2027,134046,Devin Brown,Alabama A&M,23,12,6,5,5,1,0,3,0,3,1,2
 2027,134047,Stefanos Spartalis,Monmouth,39,27,21,21,29,14,4,12,4,1,2,1
-2027,134048,Jordan Matthews,Nicholls St.,0,0,0,0,1,0,1,3,1,0,0,0
+2027,134048,Jordan Matthews,Nicholls St.,0,0,0,1,1,0,3,10,2,0,0,0
 2027,134050,Zubayr Griffin,Monmouth,0,0,0,0,1,0,1,3,0,0,0,0
 2027,134052,Jordan Brown,Southern Utah,1,1,0,4,9,1,2,8,2,0,0,0
 2027,134054,Ben Waller,UC Riverside,11,11,4,2,1,0,5,11,5,0,0,0
@@ -2298,9 +2299,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134069,Roman Siulepa,Mississippi,14,14,9,0,4,0,2,12,2,2,0,1
 2027,134070,Kieran Mullen,Florida Atlantic,23,18,14,0,1,0,0,0,0,4,2,4
 2027,134072,Omarr Smith,New Mexico St.,0,4,0,1,3,1,7,12,7,0,0,0
-2027,134074,Isaiah Sutherland,Green Bay,4,3,0,1,0,0,14,18,14,0,0,0
+2027,134074,Isaiah Sutherland,Green Bay,4,3,0,1,0,0,16,20,16,0,0,0
 2027,134076,David Gomez,Colorado,7,5,2,1,2,1,0,0,0,0,0,0
-2027,134077,Jaylen Harrell,Washington St.,22,9,12,8,6,2,19,38,18,0,0,0
+2027,134077,Jaylen Harrell,Washington St.,23,9,13,8,7,2,21,43,20,0,0,0
 2027,134078,Jamier Jones,Missouri,42,15,21,3,2,2,0,0,0,14,0,9
 2027,134079,Stefan Vaaks,Illinois,29,15,11,3,3,0,35,50,34,5,0,1
 2027,134080,Jovani Ruff,California,7,7,5,3,9,1,0,4,0,2,1,1
@@ -2313,9 +2314,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134088,Ade Popoola,DePaul,2,4,1,0,6,0,34,58,34,0,0,0
 2027,134089,Jaylen Lawal,Tulsa,12,13,3,6,12,1,21,39,15,2,0,1
 2027,134093,Vito Perkovic,Portland,0,0,0,0,0,0,0,1,0,0,0,0
-2027,134097,Mason Porter-Brown,Florida Atlantic,11,21,4,0,1,0,10,21,9,5,2,3
+2027,134097,Mason Porter-Brown,Florida Atlantic,11,23,4,0,1,0,10,21,9,5,2,3
 2027,134098,Fabian Flores,DePaul,13,7,12,5,5,2,0,2,0,6,1,6
 2027,134099,Jonas Johnson,DePaul,0,0,0,0,0,0,0,2,0,0,0,0
+2027,134104,Finley Keeffe,Oklahoma,0,0,0,0,0,0,0,0,0,0,0,0
 2027,134105,Truman Byrne,Lipscomb,5,5,3,0,1,0,15,29,14,0,0,0
 2027,134106,Mason Bendinger,Western Michigan,11,4,4,6,6,1,4,13,4,0,0,0
 2027,134107,Beckett Currie,Lafayette,12,9,3,10,19,1,28,58,20,0,0,0
@@ -2336,7 +2338,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134127,Grayson Bennett,Arkansas St.,4,3,4,0,0,0,1,2,1,2,2,2
 2027,134128,Royal Blue Smith,Arkansas St.,10,14,4,0,3,0,7,17,5,1,0,1
 2027,134130,Christian Harmon,Virginia,0,0,0,0,3,0,1,8,1,0,0,0
-2027,134134,Tyler Wagner,North Dakota,6,11,3,0,2,0,16,42,16,0,1,0
+2027,134134,Tyler Wagner,North Dakota,8,12,5,0,2,0,17,45,17,0,1,0
 2027,134135,Ja'Corey Robinson,Radford,15,21,4,3,9,1,4,15,4,1,0,0
 2027,134137,Davion Hill,San Diego,37,40,9,9,12,2,3,16,1,0,0,0
 2027,134138,Niko Bundalo,UT Arlington,28,14,12,4,11,0,0,6,0,10,1,7
@@ -2414,7 +2416,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134267,Eli Sparkman,South Carolina,0,1,0,0,0,0,2,2,2,0,0,0
 2027,134268,Dom Aekins,Youngstown St.,16,18,3,17,24,1,11,21,4,0,0,0
 2027,134269,Frederik Jellum,Duquesne,2,1,1,0,1,0,14,19,14,1,0,1
-2027,134272,Ognjen Stankovic,Manhattan,37,20,16,4,11,0,1,4,1,4,0,3
+2027,134272,Ognjen Stankovic,Manhattan,45,21,19,5,11,1,1,4,1,6,0,5
 2027,134275,Owen Schlager,Siena,0,3,0,0,1,0,2,2,2,0,0,0
 2027,134276,Christian Jones,UMass Lowell,13,18,2,5,15,0,16,29,10,0,0,0
 2027,134277,Mason Blackwood,St. Bonaventure,7,10,3,4,5,1,10,20,9,3,0,2
@@ -2431,10 +2433,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134295,Uchenna Amene,Central Michigan,3,3,1,1,9,0,0,5,0,0,0,0
 2027,134296,Simon Walker,Auburn,0,0,0,1,1,1,0,2,0,0,0,0
 2027,134298,Elyjah Freeman,Texas,33,15,11,1,10,0,9,14,9,13,0,6
-2027,134299,John St. Germain III,Holy Cross,9,13,2,0,4,0,3,9,3,0,0,0
+2027,134299,John St. Germain III,Holy Cross,9,14,2,0,4,0,3,10,3,0,0,0
 2027,134300,Trevon Payton,Bradley,10,8,0,6,13,0,20,45,16,0,0,0
 2027,134301,Chandler Jackson,Milwaukee,11,13,6,7,13,2,23,28,21,1,0,1
-2027,134302,Curtis Stinson Jr.,Cleveland St.,24,16,10,4,6,0,2,5,1,0,0,0
+2027,134302,Curtis Stinson Jr.,Cleveland St.,28,17,10,4,10,0,2,7,1,0,0,0
 2027,134304,Quinn Kwasniak,Merrimack,0,0,0,0,0,0,1,1,1,0,0,0
 2027,134306,Clen David Jacob Moore,Merrimack,11,1,7,0,6,0,0,3,0,3,0,3
 2027,134307,Jayden Leverett,Vanderbilt,16,5,5,1,1,1,1,1,1,5,0,4
@@ -2472,7 +2474,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134363,Christopher Leman,Mercyhurst,0,2,0,2,1,1,0,0,0,0,0,0
 2027,134369,Isaiah Skinn,Colgate,3,1,1,0,1,0,0,5,0,0,0,0
 2027,134370,Ryan-Preston Mendy,George Mason,1,0,1,0,0,0,0,1,0,1,0,1
-2027,134372,Salim London,UAB,16,14,4,11,10,3,15,23,14,0,0,0
+2027,134372,Salim London,UAB,20,14,4,12,10,3,16,25,14,0,0,0
 2027,134374,Cameron Ward,Michigan St.,20,17,18,3,2,0,0,0,0,8,1,8
 2027,134375,Jordan Scott,Michigan St.,13,2,9,11,13,7,15,25,14,2,0,2
 2027,134376,Rob Diaz III,North Dakota St.,39,21,1,8,16,1,10,26,10,1,0,0
@@ -2578,9 +2580,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134536,Kristers Skrinda,Stanford,1,0,0,0,0,0,3,4,3,0,0,0
 2027,134539,Oskar Giltay,Connecticut,16,9,10,2,2,0,0,0,0,4,1,4
 2027,134543,Tyler Mason,North Carolina Central,40,29,22,11,24,5,0,1,0,1,0,1
-2027,134547,Eyal Harel,Idaho St.,3,7,1,1,1,0,0,3,0,0,0,0
-2027,134548,Lachlan Crate,Murray St.,20,10,13,0,3,0,1,12,1,3,0,2
-2027,134549,Roman Domon,Murray St.,31,25,17,29,36,2,20,56,10,9,3,7
+2027,134547,Eyal Harel,Idaho St.,4,8,2,1,1,0,0,3,0,0,0,0
+2027,134548,Lachlan Crate,Murray St.,22,12,14,0,4,0,2,12,2,4,0,2
+2027,134549,Roman Domon,Murray St.,36,27,19,33,40,2,21,58,10,10,3,7
 2027,134550,Chandler Watts,Southern Miss,8,10,4,0,2,0,0,3,0,1,0,1
 2027,134554,Maguire Mitchell,Indiana St.,11,14,6,1,7,0,22,45,21,1,0,1
 2027,134557,Chance Sutton,Mississippi Valley St.,0,1,0,0,1,0,0,0,0,0,0,0
@@ -2614,7 +2616,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134598,Devyn Martin,Lipscomb,22,6,13,2,0,1,0,2,0,4,0,3
 2027,134599,Luke Jack,Lipscomb,11,13,7,1,5,1,3,6,3,0,0,0
 2027,134600,Christian Gurdak,Rutgers,38,17,17,20,22,12,0,3,0,4,0,4
-2027,134601,Mason Klabo,Illinois St.,11,9,6,4,1,3,22,30,17,1,0,1
+2027,134601,Mason Klabo,Illinois St.,12,10,6,4,3,3,24,34,18,1,0,1
 2027,134602,Davi Remagen,Tennessee Martin,28,24,4,15,27,0,24,30,15,2,1,0
 2027,134603,Brandon Stores Jr.,NJIT,26,24,9,4,22,3,6,33,4,1,0,0
 2027,134604,Mouhamed Sylla,West Virginia,38,20,28,5,2,2,1,2,1,27,3,18
@@ -2636,16 +2638,16 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134631,Drew Grimes,Liberty,1,0,1,0,0,0,0,0,0,1,0,1
 2027,134632,Jacob Meachem,Bucknell,0,0,0,0,1,0,1,1,1,0,0,0
 2027,134633,Brady Kester,Liberty,1,1,1,0,0,0,0,0,0,0,1,0
-2027,134634,Torr Sorensen,Liberty,1,0,1,0,0,0,3,1,3,0,0,0
+2027,134634,Torr Sorensen,Liberty,1,1,1,0,1,0,3,1,3,0,0,0
 2027,134636,Amon Dörries,Richmond,32,15,22,4,10,0,3,10,3,9,0,6
-2027,134637,Trevin Jirak,Iowa,18,4,8,4,6,3,15,19,15,1,0,1
+2027,134637,Trevin Jirak,Iowa,21,7,8,7,6,3,17,21,17,1,0,1
 2027,134638,Will Harper III,Richmond,1,5,1,2,1,0,3,7,3,0,0,0
-2027,134641,Tate Sage,Iowa,16,8,7,4,10,1,16,21,15,5,0,4
-2027,134642,Peyton McCollum,Iowa,5,3,5,0,0,0,10,32,8,0,0,0
+2027,134641,Tate Sage,Iowa,18,11,7,4,10,1,19,23,18,6,0,4
+2027,134642,Peyton McCollum,Iowa,5,4,5,0,0,0,11,33,9,0,0,0
 2027,134643,Michael Collins,Lamar,18,22,5,3,9,0,4,8,3,0,0,0
 2027,134645,Vijay Wallace,Arizona St.,1,1,1,0,1,0,1,2,1,0,0,0
-2027,134646,Mujahiid Burton,North Carolina A&T,2,2,0,4,3,1,5,7,5,0,0,0
-2027,134648,Dwayne Pierce,Grambling St.,13,19,4,15,22,0,14,24,7,5,0,1
+2027,134646,Mujahiid Burton,North Carolina A&T,2,2,0,4,3,1,5,8,5,0,0,0
+2027,134648,Dwayne Pierce,Grambling St.,15,21,4,16,27,0,14,26,7,5,0,1
 2027,134650,Nigel James Jr.,Marquette,30,22,11,6,27,1,11,28,9,5,1,3
 2027,134654,Chol Machot,Georgetown,24,11,15,1,8,1,1,3,1,12,2,11
 2027,134655,D'Andre Harrison,Loyola MD,15,18,6,9,15,3,7,9,7,1,0,1
@@ -2672,10 +2674,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134684,Nigel Walls,SMU,0,0,0,0,0,0,1,2,1,0,0,0
 2027,134686,KJ Younger,Texas St.,14,17,5,3,8,0,7,24,6,6,2,3
 2027,134687,Wei Lin,Oregon,4,9,1,9,5,2,14,15,13,0,0,0
-2027,134688,Hussain Williams,Coppin St.,5,5,1,5,7,3,13,27,12,2,1,1
+2027,134688,Hussain Williams,Coppin St.,6,5,1,6,7,3,16,31,15,2,1,1
 2027,134689,Keyshuan Tillery,Charlotte,36,24,7,12,22,1,31,45,13,0,0,0
 2027,134691,Shon Abaev,Florida St.,14,12,8,8,11,2,8,21,6,3,1,3
-2027,134694,Quron Elliott,Manhattan,19,16,7,4,6,0,3,9,3,2,0,1
+2027,134694,Quron Elliott,Manhattan,21,19,7,5,7,0,3,11,3,2,0,1
 2027,134696,Asier Miguel Torrero,Manhattan,1,2,1,2,0,1,6,11,5,0,0,0
 2027,134699,Kayden Edwards,Creighton,0,1,0,1,1,1,3,5,3,0,0,0
 2027,134700,Harrison Pickett,Arkansas Pine Bluff,3,4,2,0,5,0,2,11,1,0,0,0
@@ -2684,7 +2686,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134707,Hamoudy Mashhour,Oakland,3,2,0,0,2,0,9,28,9,0,0,0
 2027,134708,Maikcol Perez,Baylor,1,0,0,1,1,1,0,0,0,0,0,0
 2027,134709,Troy Henderson,Tennessee,3,3,0,1,6,0,8,14,7,0,0,0
-2027,134710,Clarence Massamba,UC Davis,14,11,7,3,3,0,4,14,4,4,1,3
+2027,134710,Clarence Massamba,UC Davis,17,14,8,4,3,0,5,17,5,5,1,4
 2027,134711,DeWayne Brown II,Tennessee,31,12,20,18,14,12,0,0,0,3,0,2
 2027,134714,Noah Rogers,Mount St. Mary's,0,0,0,0,2,0,0,0,0,0,0,0
 2027,134716,Neo Avdalas,North Carolina,8,5,1,3,6,0,2,8,1,2,0,0
@@ -2703,13 +2705,13 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134740,Jeremiah Green,Texas A&M,0,2,0,1,1,0,1,1,1,0,0,0
 2027,134742,Matthew Walter,Queens,0,0,0,0,0,0,1,0,1,0,0,0
 2027,134743,Lionel Larvadain,Southern,10,4,1,2,8,1,5,9,5,0,0,0
-2027,134745,Doyel Cockrill III,Nicholls St.,7,7,1,4,11,0,22,36,20,0,0,0
+2027,134745,Doyel Cockrill III,Nicholls St.,9,10,1,4,12,0,23,42,21,0,0,0
 2027,134746,Malek Robinson,Chicago St.,8,10,2,1,5,0,2,10,2,0,0,0
 2027,134748,Aaron Rowe,Missouri,2,2,0,0,1,0,0,0,0,0,0,0
 2027,134750,Frankie Mannino,Harvard,3,0,3,0,0,0,0,2,0,0,0,0
 2027,134751,Ryan Sullivan,Harvard,1,0,1,1,0,1,0,1,0,1,0,1
 2027,134753,Kareem Stagg,Georgia,14,5,9,4,2,1,18,25,16,5,2,4
-2027,134754,AJ Dent,Nicholls St.,38,18,9,7,13,1,8,20,7,7,0,3
+2027,134754,AJ Dent,Nicholls St.,44,20,11,7,13,1,9,21,8,7,0,3
 2027,134755,Kaia Isaac,Portland,6,2,2,2,5,0,1,19,1,0,0,0
 2027,134756,Leroy Kelly IV,Tarleton St.,15,4,2,4,4,0,13,28,12,1,0,0
 2027,134758,Tyler Robbins,Miami OH,7,3,6,0,0,0,0,5,0,2,0,2
@@ -2733,24 +2735,25 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134784,Hudson Mayes,New Mexico,47,27,24,5,8,2,1,10,1,6,2,3
 2027,134791,Sananda Fru,Marquette,34,13,23,3,7,1,5,12,5,14,1,9
 2027,134792,Buddy Hammer Jr.,Akron,21,9,14,1,6,0,2,9,2,8,0,8
-2027,134793,Nyk Lewis,VCU,9,12,2,6,8,1,14,31,12,0,0,0
+2027,134793,Nyk Lewis,VCU,10,12,4,5,9,0,14,31,12,0,0,0
 2027,134794,Dorian Hayes,UTSA,1,3,0,1,1,0,2,10,2,0,0,0
 2027,134795,Brent Moss,Tulsa,3,2,1,2,0,0,2,3,2,1,0,1
 2027,134796,Kaidon Rayfield,Northern Colorado,8,8,1,2,3,1,4,14,4,2,0,1
 2027,134797,Matheo Coffi,NJIT,24,18,12,3,8,3,12,29,12,4,0,4
 2027,134798,Ayuba Bryant Jr.,North Florida,39,41,24,5,6,4,0,0,0,3,1,3
 2027,134799,Collins Onyejiaka,Alabama,5,2,3,0,0,0,0,0,0,3,0,2
-2027,134800,Jalen Stokes,UC Davis,26,30,16,11,9,6,3,9,3,2,0,1
+2027,134800,Jalen Stokes,UC Davis,28,32,17,11,9,6,3,10,3,3,0,1
 2027,134803,Jonathan Noudjihidi,Saint Peter's,2,1,2,1,1,1,0,0,0,1,1,1
-2027,134804,Chase Rawlins,UC Davis,13,6,4,3,5,0,2,6,2,0,0,0
+2027,134804,Chase Rawlins,UC Davis,17,7,8,3,6,0,2,6,2,0,0,0
 2027,134805,Evan Boisdur,Abilene Christian,22,18,2,7,8,0,9,16,5,0,0,0
 2027,134806,Abdullah Amzil,Loyola MD,4,3,2,0,0,0,7,21,7,0,0,0
-2027,134807,Ylan Esso Essis,UC Davis,22,10,15,3,9,1,17,26,17,4,1,4
+2027,134807,Ylan Esso Essis,UC Davis,26,10,16,3,9,1,20,30,20,4,1,4
 2027,134808,Kevin Pikiell,Sacred Heart,0,0,0,0,3,0,0,1,0,0,0,0
 2027,134809,Jeremiah Jacobs,Sacred Heart,0,3,0,0,0,0,0,0,0,0,0,0
 2027,134810,Mooda Gittens,Sacred Heart,11,11,5,0,2,0,3,2,2,1,0,1
 2027,134811,Abdou Yadd,Sacred Heart,20,8,6,7,10,3,16,28,12,0,0,0
-2027,134813,Julian Johnson,Howard,6,4,2,1,1,1,0,0,0,0,0,0
+2027,134813,Julian Johnson,Howard,6,4,2,1,2,1,0,0,0,0,0,0
+2027,134814,Shane Frazier,Howard,0,0,0,0,0,0,0,1,0,0,0,0
 2027,134815,BJ Powell,Howard,2,7,0,0,0,0,1,1,1,0,0,0
 2027,134817,Jeremiah Johnson,Howard,2,2,0,0,0,0,1,2,1,0,0,0
 2027,134824,Tayeshaun Smith,Western Carolina,4,2,2,0,1,0,1,1,1,0,0,0
@@ -2778,7 +2781,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134861,Will Mortimore,Charleston,15,7,12,4,3,3,0,0,0,0,0,0
 2027,134862,Kobi Pearson,Stephen F. Austin,13,4,7,2,2,1,1,0,1,5,1,3
 2027,134863,Bryson Wheatfall,Texas A&M Corpus Chris,9,9,5,2,7,0,2,3,2,2,0,2
-2027,134864,Melian Martinez,Bethune Cookman,7,3,3,3,2,1,0,0,0,3,0,2
+2027,134864,Melian Martinez,Bethune Cookman,8,5,4,3,4,1,0,0,0,4,1,3
 2027,134866,Tyler Bike,New Hampshire,5,10,1,7,14,3,22,55,18,0,0,0
 2027,134867,Myles Blackley,New Hampshire,9,14,5,2,5,1,8,18,8,1,1,0
 2027,134868,Jordan Gorecki,Texas Southern,2,0,1,0,0,0,0,0,0,2,0,1
@@ -2796,7 +2799,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134884,Brendan Martin,Air Force,3,3,1,1,0,0,1,12,1,0,0,0
 2027,134885,Ramel Bethea,The Citadel,4,4,3,1,1,1,2,0,2,3,1,3
 2027,134886,Kam Sanders,Air Force,33,26,5,23,18,0,15,34,12,0,0,0
-2027,134887,Maruan Cicic,Green Bay,8,3,5,3,0,2,0,1,0,0,0,0
+2027,134887,Maruan Cicic,Green Bay,12,6,8,3,0,2,0,1,0,0,0,0
 2027,134888,MJ Feenane,West Virginia,0,1,0,0,0,0,1,1,1,0,0,0
 2027,134889,Lucas Hobin,Air Force,14,15,10,0,3,0,24,46,24,3,4,3
 2027,134893,Gustavo Guimaraes,Bradley,5,1,2,0,3,0,0,1,0,0,0,0
@@ -2838,7 +2841,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,134962,Jonathan Niv,Colgate,0,1,0,0,0,0,1,0,1,0,0,0
 2027,134964,Matt Able,North Carolina,17,11,1,4,12,2,26,34,19,2,2,0
 2027,134966,Wes Enis,Creighton,11,20,1,11,23,1,46,82,42,0,0,0
-2027,134969,Cayden Boozer,Duke,22,21,4,8,6,0,6,9,4,0,0,0
+2027,134969,Cayden Boozer,Duke,24,23,4,9,6,0,6,11,4,0,0,0
 2027,134970,Nik Khamenia,Connecticut,4,1,2,3,2,0,6,5,5,0,0,0
 2027,134975,Jabri Fitzpatrick,Eastern Michigan,16,16,6,1,4,1,7,24,7,0,0,0
 2027,134976,Trey Cady,Denver,0,0,0,0,1,0,0,0,0,0,0,0
@@ -2864,7 +2867,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135011,Bryce Jackson,Houston,0,0,0,3,4,1,1,0,1,0,0,0
 2027,135012,Jaylen Cross,Coastal Carolina,24,15,10,5,10,0,18,34,18,2,0,2
 2027,135013,Kam Wylie,Rider,14,6,3,4,6,3,3,4,3,0,0,0
-2027,135017,Hunter Carter,Nicholls St.,3,5,2,3,11,1,8,14,4,0,0,0
+2027,135017,Hunter Carter,Nicholls St.,3,6,2,4,13,1,8,18,4,0,0,0
 2027,135018,Eric Dibami,UC Santa Barbara,21,17,12,4,6,3,0,0,0,1,0,1
 2027,135022,Jerry Easter II,Oregon,4,5,1,6,3,3,0,4,0,0,0,0
 2027,135023,Chance Trujillo,Hawaii,6,9,1,4,4,1,22,41,19,1,0,1
@@ -2886,18 +2889,18 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135060,Tony Williams,Fairfield,12,12,2,14,14,1,13,35,9,0,0,0
 2027,135061,Nasir Rodriguez,Fairfield,4,4,0,1,3,0,0,9,0,0,0,0
 2027,135063,Roman Loux,Jacksonville,0,0,0,0,1,0,0,0,0,0,0,0
-2027,135065,Chancellor Perkins,Grambling St.,2,2,1,2,5,1,3,7,3,0,0,0
+2027,135065,Chancellor Perkins,Grambling St.,3,2,1,2,7,1,3,8,3,0,0,0
 2027,135066,Corbin Allen,Appalachian St.,0,0,0,0,1,0,0,0,0,0,0,0
 2027,135067,Cole Bowser,Furman,4,0,1,0,1,0,0,0,0,0,0,0
 2027,135068,Alex Wilkins,Kentucky,10,7,2,16,18,4,11,26,6,1,0,0
 2027,135069,Collin O'Neal,Furman,2,2,1,0,0,0,2,5,2,0,0,0
-2027,135072,Cedric Taylor III,Howard,43,31,20,7,19,5,15,31,15,5,1,5
+2027,135072,Cedric Taylor III,Howard,45,33,21,8,19,6,17,34,17,6,1,6
 2027,135074,Omari Witherspoon,George Washington,26,16,5,3,7,0,15,20,12,0,0,0
-2027,135075,Legend Smiley,Oregon St.,15,3,6,4,8,1,37,45,36,5,1,4
+2027,135075,Legend Smiley,Oregon St.,16,3,6,4,9,1,45,53,44,5,1,4
 2027,135079,Trent Sisley,Indiana,4,4,2,0,2,0,2,8,2,1,0,1
 2027,135080,Justin Houser,Florida Gulf Coast,17,9,7,4,5,2,8,22,8,2,0,2
 2027,135081,Drew Snively,Indiana,3,1,1,0,0,0,0,3,0,0,0,0
-2027,135084,Peteris Pinnis,Oregon St.,12,2,9,1,3,0,0,0,0,1,0,1
+2027,135084,Peteris Pinnis,Oregon St.,14,2,9,1,3,0,0,0,0,1,0,1
 2027,135085,Donte Tisinger Jr.,Boston University,0,1,0,0,0,0,0,0,0,0,0,0
 2027,135090,Ore Odutayo,Iona,20,13,11,5,10,1,10,13,10,8,1,8
 2027,135091,Deondrea Lindsey,Tennessee St.,6,13,3,0,5,0,3,13,3,2,0,2
@@ -2913,7 +2916,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135103,Alijah Arenas,USC,35,19,13,24,38,9,20,31,18,7,1,5
 2027,135106,Karim Rtail,Campbell,23,9,16,0,4,0,5,15,5,4,0,4
 2027,135110,Jasir Rencher,Washington,7,7,4,0,2,0,3,8,3,3,0,3
-2027,135111,Vuk Boskovic,Bethune Cookman,4,4,2,1,3,0,9,18,8,0,0,0
+2027,135111,Vuk Boskovic,Bethune Cookman,5,4,2,1,4,0,11,20,9,0,0,0
 2027,135112,Darrae Goodwin,Incarnate Word,19,21,8,15,28,6,9,28,9,4,0,4
 2027,135115,Eli Ellis,Charleston,1,3,0,0,0,0,0,4,0,0,0,0
 2027,135116,Je'kel Cotton,Detroit Mercy,1,4,0,2,3,0,5,21,5,0,0,0
@@ -2927,7 +2930,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135126,Coen Collier,USC Upstate,11,12,8,1,2,1,1,2,1,4,1,4
 2027,135128,Davius Loury,Chicago St.,4,4,0,0,3,0,11,21,11,0,0,0
 2027,135130,Preston Turner,UTSA,3,7,1,1,1,0,13,30,13,2,1,1
-2027,135131,Kai Rogers,Oklahoma,18,11,14,0,2,0,0,0,0,6,0,5
+2027,135131,Kai Rogers,Oklahoma,19,12,14,0,2,0,0,0,0,7,0,5
 2027,135134,J.C. Shulman,Central Arkansas,0,0,0,0,0,0,1,0,1,0,0,0
 2027,135136,Chiante Tramble,Northern Colorado,5,9,1,0,2,0,5,8,4,0,0,0
 2027,135137,Tylik Weeks,Memphis,32,22,9,15,38,2,10,19,9,4,0,2
@@ -2935,7 +2938,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135139,Felipe Patino,Stonehill,13,6,6,0,0,0,13,28,12,1,0,1
 2027,135143,Tyler Garrett,Dartmouth,0,0,0,1,0,1,1,2,1,0,0,0
 2027,135144,Cameron Hiatt,Dartmouth,14,7,4,2,4,1,13,16,12,0,0,0
-2027,135147,Tyler Kropp,Washington St.,18,15,10,4,10,1,5,11,5,0,0,0
+2027,135147,Tyler Kropp,Washington St.,20,17,11,4,12,1,5,11,5,0,0,0
 2027,135148,Connor Igoe,Columbia,39,31,19,9,18,3,6,21,6,2,0,2
 2027,135149,CJ Shaw,UC Santa Barbara,25,20,7,0,6,0,10,16,10,2,0,1
 2027,135150,Mantas Juzenas,Saint Mary's,13,13,5,18,24,10,38,54,30,0,0,0
@@ -2945,10 +2948,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135155,Francis Folefac,Syracuse,3,5,0,1,0,1,0,1,0,0,0,0
 2027,135156,Tylis Jordan,Georgia Tech,39,24,25,7,16,3,4,17,4,15,2,12
 2027,135157,Uzziah Buntyn,Northern Illinois,9,7,1,5,11,2,16,18,14,0,0,0
-2027,135159,Cam Miles,UNLV,6,14,1,4,8,1,27,46,18,2,0,1
+2027,135159,Cam Miles,UNLV,8,15,1,5,9,2,28,50,19,2,0,1
 2027,135161,Lawson Rice,Western Kentucky,0,0,0,0,1,0,1,1,1,0,0,0
 2027,135163,Eddie Cooke III,Robert Morris,4,7,1,0,6,0,7,6,6,0,0,0
-2027,135164,Marcus Whitlock,Middle Tennessee,10,8,5,2,6,1,18,23,18,4,1,4
+2027,135164,Marcus Whitlock,Middle Tennessee,10,8,5,2,6,1,22,24,22,4,1,4
 2027,135165,Josiah Shackelford,Bowling Green,18,14,2,4,12,0,17,29,13,0,0,0
 2027,135166,Christopher Parker,South Carolina St.,18,10,7,7,21,4,0,2,0,0,0,0
 2027,135168,Max Majerle,Northern Arizona,4,5,1,0,2,0,3,13,3,1,0,1
@@ -2957,7 +2960,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135172,Emondrek Erkins-Ford,Western Kentucky,20,16,11,5,14,1,6,9,6,0,0,0
 2027,135174,TJ Cope,Tarleton St.,28,12,14,0,10,0,2,8,2,11,3,8
 2027,135176,Jacoby Hill,Kennesaw St.,18,9,1,0,4,0,6,14,5,0,0,0
-2027,135180,Aleks Alston,UAB,10,8,6,4,3,3,5,12,5,5,1,2
+2027,135180,Aleks Alston,UAB,10,9,6,4,3,3,5,14,5,5,1,2
 2027,135181,Isaiah Malone,UCF,12,1,9,3,5,1,5,12,5,4,0,3
 2027,135182,Alexander Daushvili,VMI,18,19,8,0,2,0,4,15,4,1,1,0
 2027,135183,Guillermo Del Pino,Maryland,3,0,1,0,0,0,1,4,1,0,0,0
@@ -2974,7 +2977,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135200,Melakih Cunningham,Missouri St.,17,2,9,4,7,2,6,24,6,3,0,3
 2027,135201,Trey Williams Jr,Missouri St.,5,4,0,7,9,0,13,15,9,0,0,0
 2027,135202,Chuck Love III,Austin Peay,0,4,0,3,6,1,10,38,9,0,1,0
-2027,135206,Hassan Washington,Grambling St.,21,11,15,0,0,0,0,2,0,11,4,10
+2027,135206,Hassan Washington,Grambling St.,22,12,15,0,0,0,0,2,0,12,4,10
 2027,135207,Taj Walters,Little Rock,9,15,0,1,2,0,12,22,10,0,3,0
 2027,135210,Norbu Jenpa,Stonehill,0,0,0,0,0,0,0,1,0,0,0,0
 2027,135211,Trenton Ruth,Stonehill,7,12,3,10,10,0,9,24,3,0,0,0
@@ -3004,7 +3007,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135246,Amere Brown,Arkansas,0,1,0,1,0,0,0,2,0,0,0,0
 2027,135248,Camden Karel,Bowling Green,4,5,3,1,2,1,2,0,2,0,1,0
 2027,135249,Aiden Goins,Bowling Green,6,1,2,0,1,0,5,8,5,0,0,0
-2027,135250,Mekhi Fitts,Grambling St.,18,20,12,4,6,2,1,7,1,1,3,1
+2027,135250,Mekhi Fitts,Grambling St.,20,20,14,4,8,2,1,7,1,3,3,3
 2027,135253,Krystian Lewis,Tulane,25,27,4,15,23,2,21,42,17,0,0,0
 2027,135256,Dallas Gardner,Georgia Southern,49,52,7,3,9,0,7,27,4,4,0,2
 2027,135257,Boston Harker,Utah Tech,0,3,0,0,1,0,0,4,0,0,0,0
@@ -3052,7 +3055,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135327,Will Hanke,Louisville,1,0,0,0,0,0,0,0,0,0,0,0
 2027,135329,Zacch Wiggins,Old Dominion,42,29,8,8,12,3,10,24,9,2,0,2
 2027,135333,Kason Westphal,Xavier,3,3,1,2,0,2,0,0,0,1,1,0
-2027,135334,Elijah Duval,UAB,21,13,3,6,14,0,5,9,3,0,0,0
+2027,135334,Elijah Duval,UAB,21,13,3,6,14,0,6,9,3,0,0,0
 2027,135335,Cale Barclay,Southern Utah,18,12,12,4,2,3,1,9,1,0,0,0
 2027,135338,Adam Harakow,Western Michigan,18,13,8,1,1,1,15,19,14,3,0,3
 2027,135339,Jeremy Dent-Smith,Saint Mary's,17,15,8,6,10,1,28,51,24,0,0,0
@@ -3068,10 +3071,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135352,Jordan Gabriel,Marist,32,24,14,1,5,0,2,8,2,1,0,1
 2027,135353,Myles Parker,Marist,4,3,0,2,1,1,10,24,10,0,0,0
 2027,135354,Filip Jovic,UCLA,13,7,9,1,1,1,0,0,0,3,1,2
-2027,135356,Kaden Magwood,Murray St.,16,13,8,5,5,0,18,24,15,0,0,0
+2027,135356,Kaden Magwood,Murray St.,18,13,8,6,5,0,19,30,16,0,0,0
 2027,135357,Abdullahi Bashir,San Francisco,0,0,0,0,1,0,0,5,0,0,0,0
 2027,135358,Keziah Ekissi,Cal St. Northridge,5,14,0,6,7,1,10,22,10,0,0,0
-2027,135359,William Patterson,Wagner,4,1,2,0,2,0,0,0,0,2,0,2
+2027,135359,William Patterson,Wagner,5,1,3,0,2,0,0,0,0,3,0,3
 2027,135360,Joao Das Chagas,Sacramento St.,0,1,0,0,0,0,0,0,0,0,0,0
 2027,135362,Emmanuel Kanga,George Mason,29,10,18,4,7,3,0,0,0,4,0,4
 2027,135363,Devin Booker,La Salle,14,11,11,11,14,6,16,39,14,3,1,3
@@ -3081,7 +3084,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135368,Luke Walsh,Southern Illinois,0,1,0,0,1,0,3,10,3,0,0,0
 2027,135371,JJ Apathjang,Northern Kentucky,3,2,1,1,0,0,2,8,1,0,0,0
 2027,135372,Christian Brown,Mississippi,21,8,17,2,0,1,0,0,0,5,0,5
-2027,135378,Jalen Reece,Texas A&M,4,5,3,0,2,0,3,15,1,0,0,0
+2027,135378,Jalen Reece,Texas A&M,4,5,3,0,2,0,4,15,1,0,0,0
 2027,135380,Matt Gilhool,Kansas St.,5,5,5,0,0,0,3,2,3,1,1,1
 2027,135381,Jack Smiley,Belmont,18,13,7,13,11,2,17,34,14,1,0,1
 2027,135382,Cameron Johnson,Mercyhurst,16,15,11,12,15,6,7,25,7,2,0,2
@@ -3094,7 +3097,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135392,Adriel Nyorha,Pacific,16,16,4,8,16,2,21,37,21,1,0,1
 2027,135393,Jalen StClair,Delaware St.,7,4,1,2,10,1,2,11,1,0,0,0
 2027,135395,Judson Bjornstad,Samford,1,0,0,0,2,0,0,0,0,0,0,0
-2027,135396,"Fawaz ""Tacko"" Ifaola",Florida Atlantic,16,3,11,3,2,3,0,0,0,2,0,2
+2027,135396,"Fawaz ""Tacko"" Ifaola",Florida Atlantic,16,3,12,3,2,3,0,0,0,2,0,2
 2027,135397,Jalin Holland,Colorado,28,13,13,2,5,0,10,20,10,6,2,4
 2027,135398,Leonardo Van Elswyk,Stony Brook,0,0,0,1,1,0,0,2,0,0,0,0
 2027,135399,Josiah Sanders,Colorado,30,18,14,2,5,0,6,23,6,0,0,0
@@ -3102,10 +3105,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135401,Elijah Griffin,Cornell,1,0,0,0,0,0,0,0,0,0,0,0
 2027,135402,Julien Gomez,Western Michigan,10,7,2,1,1,0,15,19,15,0,0,0
 2027,135403,Braylon Mullins,Connecticut,12,7,8,11,15,4,35,59,31,4,0,3
-2027,135404,Isaac Ericksen,Illinois St.,0,1,0,0,0,0,1,0,1,0,0,0
-2027,135405,Nick Allen,Illinois St.,19,8,15,2,2,2,0,0,0,1,1,1
-2027,135406,Ty'Reek Coleman,Iowa,19,11,3,7,9,0,6,12,5,2,0,0
-2027,135410,Mathis Courbon,Murray St.,9,3,5,1,2,1,1,12,1,3,1,3
+2027,135404,Isaac Ericksen,Illinois St.,0,1,0,0,0,0,1,1,1,0,0,0
+2027,135405,Nick Allen,Illinois St.,20,8,15,2,2,2,0,0,0,1,1,1
+2027,135406,Ty'Reek Coleman,Iowa,19,11,3,8,9,0,6,12,5,2,0,0
+2027,135410,Mathis Courbon,Murray St.,9,3,5,1,2,1,1,13,1,3,1,3
 2027,135411,Dillon Butler,Murray St.,0,1,0,0,0,0,0,1,0,0,0,0
 2027,135412,David Iweze,Cincinnati,11,9,7,0,1,0,1,3,1,7,3,7
 2027,135413,Elijah Perryman,Cincinnati,16,9,0,1,2,0,5,11,1,0,0,0
@@ -3135,7 +3138,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135455,Filip Brankovic,High Point,10,4,6,3,2,1,8,18,8,0,0,0
 2027,135456,Kevair Kennedy,Wake Forest,45,28,4,15,21,1,8,19,5,0,2,0
 2027,135460,Trey Simpson,Kennesaw St.,8,6,3,2,1,0,6,21,5,2,1,1
-2027,135461,Jordan Lowery,Cleveland St.,7,13,1,4,13,0,9,17,9,0,0,0
+2027,135461,Jordan Lowery,Cleveland St.,8,15,1,4,16,0,9,19,9,0,0,0
 2027,135462,Samuel Obenjo,Robert Morris,26,8,18,1,3,1,0,1,0,4,1,4
 2027,135463,Darius Washington III,Coastal Carolina,31,18,4,7,18,0,5,31,2,0,1,0
 2027,135464,Bahsil Laster,Norfolk St.,31,26,9,4,12,0,7,21,4,5,0,3
@@ -3143,9 +3146,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135466,TJ Robinson,Longwood,27,27,3,4,10,0,5,15,4,0,0,0
 2027,135467,Jahki Gupton,Norfolk St.,20,12,7,4,10,3,10,15,10,8,1,5
 2027,135468,Bol Agu,Fairleigh Dickinson,11,17,4,21,13,10,6,10,6,0,0,0
-2027,135469,Xavion Staton,Oregon St.,21,8,14,4,2,3,5,7,5,11,3,6
+2027,135469,Xavion Staton,Oregon St.,22,9,15,4,2,3,5,8,5,12,4,7
 2027,135471,Liam Dagostino,Stony Brook,0,0,0,0,0,0,0,1,0,0,0,0
-2027,135472,Brayden Shorter,Murray St.,9,9,5,1,1,1,40,59,39,3,0,2
+2027,135472,Brayden Shorter,Murray St.,9,9,5,1,1,1,41,60,39,3,0,2
 2027,135473,Martins Kilups,Oral Roberts,6,5,4,1,0,1,3,11,3,0,0,0
 2027,135474,Cal Furnish,Oral Roberts,5,7,0,7,12,1,15,28,10,0,0,0
 2027,135477,Jacob Walker,Oklahoma St.,28,13,4,14,18,0,10,22,6,1,0,0
@@ -3153,9 +3156,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135483,Luke Devine,Notre Dame,0,0,0,1,0,0,0,1,0,0,0,0
 2027,135484,Exavier Wilson,Akron,2,0,1,1,0,0,0,0,0,0,0,0
 2027,135485,Tristian Ford,Dayton,23,19,5,6,6,0,18,21,10,0,0,0
-2027,135486,Josiah Brown,Coppin St.,2,6,1,0,0,0,0,1,0,0,0,0
-2027,135488,Nelson Lamizana,Coppin St.,8,2,3,4,10,2,1,5,0,0,0,0
-2027,135489,Jamari Piercy,Coppin St.,16,21,3,6,16,1,5,9,4,0,0,0
+2027,135486,Josiah Brown,Coppin St.,2,6,1,0,1,0,0,1,0,0,0,0
+2027,135488,Nelson Lamizana,Coppin St.,10,3,4,5,10,2,1,6,0,0,0,0
+2027,135489,Jamari Piercy,Coppin St.,19,23,3,9,18,1,6,12,4,0,0,0
 2027,135490,Roor Akhuar,Fordham,13,6,11,1,1,0,10,27,10,4,1,4
 2027,135492,Riley Massey,North Dakota St.,17,13,2,7,9,0,20,43,14,0,0,0
 2027,135493,Dom Clay,Lindenwood,7,8,3,5,7,2,8,21,8,0,0,0
@@ -3210,8 +3213,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135568,Dominick LaDuca,New Haven,0,0,0,0,0,0,0,1,0,0,0,0
 2027,135569,Nano Barrantes,Illinois Chicago,1,0,1,0,1,0,0,1,0,0,0,0
 2027,135572,Rashund Washington Jr,Illinois Chicago,28,24,8,1,2,0,18,19,17,6,2,1
-2027,135575,TJ Drain,Liberty,16,5,11,5,4,3,0,1,0,11,0,8
-2027,135576,Zander Carter,Liberty,26,18,4,1,8,1,12,19,12,1,0,1
+2027,135575,TJ Drain,Liberty,19,8,13,6,4,4,0,1,0,12,0,9
+2027,135576,Zander Carter,Liberty,29,19,5,1,8,1,12,20,12,1,0,1
 2027,135579,Mike James,Alabama St.,6,7,4,11,20,0,15,19,14,0,0,0
 2027,135581,Jaeden Roberts,Western Carolina,9,9,3,7,10,5,21,38,13,0,0,0
 2027,135582,Ashton Walker,Monmouth,16,23,4,21,27,0,8,27,8,0,0,0
@@ -3219,9 +3222,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135586,Johann Grünloh,Virginia,40,21,28,6,3,5,5,25,5,11,5,10
 2027,135589,Trent MacLean,Saint Mary's,1,0,0,0,0,0,3,1,3,0,0,0
 2027,135592,Cael Jones,Jackson St.,1,0,1,0,0,0,0,0,0,0,0,0
-2027,135593,Mike Williams,Jackson St.,13,18,4,18,18,3,21,36,13,0,0,0
-2027,135594,Deyan Kolev,Jackson St.,0,1,0,0,0,0,0,0,0,0,0,0
-2027,135596,Karmello Branch,Bethune Cookman,2,4,2,0,2,0,1,5,1,0,0,0
+2027,135593,Mike Williams,Jackson St.,14,18,4,18,19,3,21,37,13,0,0,0
+2027,135594,Deyan Kolev,Jackson St.,0,2,0,0,0,0,0,2,0,0,0,0
+2027,135596,Karmello Branch,Bethune Cookman,2,6,2,0,2,0,1,6,1,0,0,0
 2027,135598,Kobe Butler,Jackson St.,1,5,1,0,1,0,0,1,0,0,0,0
 2027,135599,Micah Tucker,Grand Canyon,1,1,0,0,0,0,2,3,2,0,0,0
 2027,135600,Austin Williford,Saint Joseph's,12,14,2,2,9,1,4,19,4,0,1,0
@@ -3250,7 +3253,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,135635,Timofei Rudovskii,Pittsburgh,0,0,0,0,0,0,0,0,0,0,0,0
 2027,135636,Reed Woerner,Bryant,0,1,0,0,0,0,4,2,3,0,0,0
 2027,135638,Rrezon Elezaj,Appalachian St.,6,3,6,0,0,0,0,0,0,3,0,3
-2027,137646,"Owen Bronston, Jr.",Cleveland St.,2,2,0,2,1,2,15,27,10,0,0,0
+2027,137646,"Owen Bronston, Jr.",Cleveland St.,2,2,0,2,4,2,17,28,12,0,0,0
 2027,137652,Jacob Martin,SIU Edwardsville,0,1,0,0,0,0,0,0,0,0,0,0
 2027,137659,Antonio Baker Jr.,Florida A&M,9,4,1,6,4,0,4,3,3,1,0,0
 2027,143658,Nikola Dzepina,Washington,24,11,12,15,19,4,17,31,17,7,1,5
@@ -3273,7 +3276,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,143699,Marsai Mason,Lindenwood,29,18,17,2,8,1,4,12,4,1,1,1
 2027,143700,Marko Lukanoski,Lindenwood,0,1,0,0,1,0,0,0,0,0,0,0
 2027,143701,Kyle Grill,Bradley,7,6,3,2,3,0,4,12,4,0,0,0
-2027,143702,Lazerek Houston,Washington St.,17,18,5,6,18,2,15,28,12,1,0,0
+2027,143702,Lazerek Houston,Washington St.,17,22,5,6,19,2,17,35,14,1,0,0
 2027,143703,Casey Jones,Washington St.,10,1,2,0,1,0,0,3,0,1,0,0
 2027,143707,Daniel Culberson,Cal St. Northridge,6,3,0,2,9,0,1,5,1,0,0,0
 2027,143708,Jordan Hare,Cal St. Northridge,0,0,0,0,1,0,0,1,0,0,0,0
@@ -3436,8 +3439,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,143894,Isaiah Wilks,Louisiana,5,5,1,7,10,0,2,11,2,0,0,0
 2027,143897,Bryson Lucas,Florida Gulf Coast,30,14,12,10,12,3,14,29,10,6,2,3
 2027,143900,Kingston Wheatley,Florida Gulf Coast,0,3,0,0,2,0,0,1,0,0,0,0
-2027,143901,Drew Harris,Howard,27,17,16,6,9,4,5,10,5,8,3,7
-2027,143902,Josiah Lawson,Howard,10,9,4,6,8,2,12,30,12,1,0,0
+2027,143901,Drew Harris,Howard,30,21,18,6,10,4,6,11,6,9,4,8
+2027,143902,Josiah Lawson,Howard,12,9,5,7,10,3,13,32,13,1,0,0
 2027,143903,Nino Carter-Smith,Northern Illinois,3,3,1,0,3,0,9,10,8,0,0,0
 2027,143904,Brayden Gross,Northern Illinois,21,18,13,2,6,1,1,7,1,1,0,1
 2027,143905,Keller Hanson,Northern Illinois,1,0,0,1,1,0,4,16,4,0,0,0
@@ -3470,7 +3473,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,143937,Isaac Johnson,Manhattan,15,10,8,1,1,0,0,5,0,7,0,5
 2027,143938,Dasean Lewis,Manhattan,0,0,0,0,0,0,0,1,0,0,0,0
 2027,143939,Novak Manojlovic,Manhattan,20,10,10,5,13,0,0,0,0,0,0,0
-2027,143940,Anthony Pacciarelli,Manhattan,3,3,2,1,4,1,3,11,3,0,0,0
+2027,143940,Anthony Pacciarelli,Manhattan,3,4,2,1,4,1,4,12,4,0,0,0
 2027,143941,Tyre Acuff,Central Michigan,0,0,0,0,0,0,1,0,0,0,0,0
 2027,143942,Jacob Bascom,Central Michigan,17,7,5,3,5,1,0,5,0,0,0,0
 2027,143943,Jayden Hackett,Central Michigan,2,0,2,0,1,0,7,9,7,0,0,0
@@ -3516,16 +3519,16 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,143989,David Gaymon,Gardner Webb,2,2,1,1,5,0,1,7,0,2,0,1
 2027,143990,Ginuwine Tropnas,Gardner Webb,2,1,0,0,0,0,0,0,0,0,0,0
 2027,143991,Brave Rutsindura,Gardner Webb,3,2,1,0,0,0,0,0,0,1,0,0
-2027,143993,Nathan Amoran,Idaho St.,16,12,6,0,2,0,10,16,10,1,0,1
-2027,143994,McKae Amundsen,Idaho St.,0,0,0,1,0,0,0,3,0,0,0,0
-2027,143995,Kenyon DeMuynck,Idaho St.,17,13,10,3,5,0,5,17,5,4,0,4
-2027,143997,Joven Dulay,Idaho St.,4,4,3,0,0,0,10,24,9,0,0,0
-2027,143998,Eli Garner,Idaho St.,3,8,3,2,8,1,13,23,12,1,0,1
-2027,143999,Malachi Johnson,Idaho St.,26,18,12,9,12,2,10,27,10,2,0,2
-2027,144000,Malik Johnson,Idaho St.,9,4,7,1,5,1,0,2,0,4,0,4
-2027,144001,Ike Palmer,Idaho St.,7,6,3,1,3,1,0,1,0,0,0,0
-2027,144002,MaCarhy Morris,Idaho St.,18,20,1,25,23,3,6,16,5,0,0,0
-2027,144003,Bryce Lowenbach,Idaho St.,1,0,1,1,0,1,0,2,0,0,0,0
+2027,143993,Nathan Amoran,Idaho St.,17,12,7,0,2,0,11,18,10,1,0,1
+2027,143994,McKae Amundsen,Idaho St.,0,0,0,2,0,0,0,4,0,0,0,0
+2027,143995,Kenyon DeMuynck,Idaho St.,20,17,11,3,5,0,6,18,6,5,0,5
+2027,143997,Joven Dulay,Idaho St.,4,4,3,0,0,0,10,26,9,0,0,0
+2027,143998,Eli Garner,Idaho St.,4,8,3,2,12,1,13,26,12,1,0,1
+2027,143999,Malachi Johnson,Idaho St.,27,23,12,9,13,2,10,30,10,2,1,2
+2027,144000,Malik Johnson,Idaho St.,12,5,8,1,6,1,0,2,0,4,0,4
+2027,144001,Ike Palmer,Idaho St.,8,6,3,1,5,1,0,1,0,0,0,0
+2027,144002,MaCarhy Morris,Idaho St.,20,26,1,26,24,3,6,19,5,0,0,0
+2027,144003,Bryce Lowenbach,Idaho St.,1,0,1,1,0,1,0,3,0,0,0,0
 2027,144005,Kingston Whitty,N.C. State,3,1,1,0,1,0,2,6,2,0,0,0
 2027,144006,Robert Jurkovic,N.C. State,6,2,5,1,2,1,1,2,1,0,0,0
 2027,144007,Shah Hall,N.C. State,0,1,0,0,0,0,0,0,0,0,0,0
@@ -3541,8 +3544,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144019,Antonio McKoy,Western Carolina,3,7,0,0,2,0,0,1,0,1,0,0
 2027,144020,Jacob Zhu,Western Carolina,10,6,3,4,14,0,7,12,6,1,0,1
 2027,144021,Fola Sodipo,Western Carolina,3,3,1,0,2,0,0,3,0,0,0,0
-2027,144022,Josh Irving,Texas A&M,17,9,13,1,1,1,2,0,2,15,4,13
-2027,144023,Neiko Mundey,Texas A&M,13,4,5,1,1,0,3,7,3,3,0,2
+2027,144022,Josh Irving,Texas A&M,20,10,14,2,1,2,2,2,2,18,4,14
+2027,144023,Neiko Mundey,Texas A&M,14,4,6,1,1,0,3,10,3,4,0,3
 2027,144024,Kyle Moran,Texas A&M,0,0,0,0,1,0,0,0,0,0,0,0
 2027,144025,Deke Cooper Jr,Army,20,15,12,1,2,0,2,9,2,4,0,3
 2027,144026,Henry Rasmussen,Army,0,0,0,0,0,0,0,1,0,0,0,0
@@ -3580,7 +3583,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144068,Derelle Desire,Tulsa,5,2,3,1,1,1,0,0,0,1,0,1
 2027,144069,Denton Forsythe,Tulsa,3,6,0,1,2,0,8,11,5,0,0,0
 2027,144070,Jacob Lanier,Nebraska,5,4,5,0,0,0,5,8,3,2,0,2
-2027,144071,Colin Rice,Nebraska,2,1,2,0,1,0,0,5,0,0,0,0
+2027,144071,Colin Rice,Nebraska,3,1,2,0,2,0,1,5,1,0,0,0
 2027,144072,Max Booher,Eastern Michigan,0,0,0,0,0,0,2,7,2,0,0,0
 2027,144073,Kaden Johnson,Eastern Michigan,20,14,13,7,10,2,0,1,0,2,1,2
 2027,144074,Jaiden Martin,Eastern Michigan,8,9,4,2,1,2,14,15,14,0,0,0
@@ -3590,7 +3593,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144078,Jordan Wright,Eastern Michigan,9,4,4,1,0,1,2,1,2,1,0,1
 2027,144079,Donovan Flamer,Saint Joseph's,5,0,3,0,0,0,0,2,0,1,0,1
 2027,144080,Davis Kemper,Saint Joseph's,0,0,0,0,1,0,4,5,3,0,0,0
-2027,144082,BJ Ranson,Saint Joseph's,29,15,17,3,7,1,22,39,16,1,0,1
+2027,144082,BJ Ranson,Saint Joseph's,31,16,18,3,9,1,24,44,17,1,0,1
 2027,144083,Keoni Sacco,Saint Joseph's,10,7,5,1,1,1,0,1,0,4,0,4
 2027,144084,Caleb Williams,Auburn,24,10,7,4,9,1,5,16,3,2,0,2
 2027,144085,Narcisse Ngoy,Auburn,26,13,20,1,0,0,0,0,0,18,1,17
@@ -3638,11 +3641,11 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144149,Birkir Eythorsson,Austin Peay,1,2,0,0,0,0,2,11,2,0,0,0
 2027,144150,Alex Davis,Austin Peay,5,3,2,0,0,0,0,0,0,1,0,1
 2027,144151,RJ Chastang,Lindenwood,0,0,0,0,0,0,0,0,0,0,0,0
-2027,144152,Eli Herbert,Liberty,4,2,3,2,0,1,16,35,15,0,0,0
+2027,144152,Eli Herbert,Liberty,4,2,3,2,1,1,18,36,17,0,0,0
 2027,144153,Dillon Claussen,Liberty,1,2,0,0,0,0,0,2,0,0,0,0
 2027,144154,Egor Amosov,Connecticut,2,2,2,0,1,0,3,9,2,1,0,1
 2027,144156,Junior County,Connecticut,5,7,2,3,4,1,6,14,5,0,0,0
-2027,144157,Eli Sancomb,Liberty,31,18,11,10,17,1,9,18,3,0,0,0
+2027,144157,Eli Sancomb,Liberty,37,19,15,12,17,2,10,20,4,0,0,0
 2027,144158,Matthew Shelton,Liberty,4,2,3,0,0,0,0,7,0,0,0,0
 2027,144159,Reece Davidson,Liberty,5,2,2,0,2,0,3,8,3,0,1,0
 2027,144160,Jacori Ervin,Central Connecticut,0,2,0,0,0,0,0,0,0,0,0,0
@@ -3650,11 +3653,11 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144163,Jhace Johnson,Central Connecticut,4,12,0,9,18,1,8,30,6,0,0,0
 2027,144166,Colben Landrew,Connecticut,31,19,15,5,4,2,11,32,10,4,0,2
 2027,144167,David Smith,Central Connecticut,0,1,0,0,0,0,2,4,2,0,0,0
-2027,144169,Joaquim Boumtje Boumtje,Duke,26,17,19,0,1,0,12,23,12,15,3,10
-2027,144170,Bryson Howard,Duke,11,3,5,0,3,0,2,19,2,3,0,1
+2027,144169,Joaquim Boumtje Boumtje,Duke,28,19,19,0,1,0,12,26,12,15,3,10
+2027,144170,Bryson Howard,Duke,11,3,5,0,3,0,6,23,6,3,0,1
 2027,144171,Maxime Meyer,Duke,3,4,2,0,0,0,0,1,0,1,0,1
-2027,144172,Deron Rippey Jr.,Duke,5,6,2,1,2,0,4,11,3,2,0,1
-2027,144173,Cameron Williams,Duke,10,5,6,0,1,0,4,10,4,6,0,5
+2027,144172,Deron Rippey Jr.,Duke,5,7,2,1,2,0,4,12,3,2,0,1
+2027,144173,Cameron Williams,Duke,15,8,8,0,1,0,5,10,5,7,0,6
 2027,144174,Desmeon Jones,Wichita St.,0,1,0,0,0,0,1,0,0,0,0,0
 2027,144175,Ricards Aizpurs,TCU,4,3,1,0,2,0,1,5,1,0,0,0
 2027,144177,Ryan Hunt,TCU,13,4,12,3,3,3,0,0,0,0,0,0
@@ -3677,12 +3680,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144196,Lueth Awan,Hawaii,0,1,0,0,0,0,1,0,1,0,1,0
 2027,144198,Ousmane Ndiaye,Kentucky,11,4,7,0,6,0,7,16,6,4,2,4
 2027,144199,Mason Williams,Kentucky,5,5,3,14,12,2,10,17,6,0,0,0
-2027,144200,Carter Evanson,North Dakota,9,11,5,2,6,0,9,17,7,0,0,0
-2027,144201,Jayden Moore,North Dakota,19,26,0,6,15,0,4,15,4,0,0,0
-2027,144203,Jayden Thomas,North Dakota,19,15,8,0,0,0,2,1,2,7,2,5
-2027,144204,Luke Winkel,North Dakota,15,14,2,6,17,0,10,20,2,0,0,0
-2027,144205,Andrija Radojevic,North Dakota,14,7,8,2,4,2,2,4,1,0,0,0
-2027,144206,Zack Parks,North Dakota,16,11,6,2,4,0,10,16,10,1,0,0
+2027,144200,Carter Evanson,North Dakota,9,11,5,2,7,0,11,18,9,0,0,0
+2027,144201,Jayden Moore,North Dakota,25,30,1,8,15,0,4,16,4,0,0,0
+2027,144203,Jayden Thomas,North Dakota,23,16,9,0,1,0,2,2,2,9,2,5
+2027,144204,Luke Winkel,North Dakota,16,16,2,7,17,0,10,23,2,0,0,0
+2027,144205,Andrija Radojevic,North Dakota,15,7,9,2,4,2,2,4,1,0,0,0
+2027,144206,Zack Parks,North Dakota,17,11,6,2,6,0,10,16,10,1,0,0
 2027,144207,Sage Hanson,North Dakota,1,0,0,0,0,0,1,1,1,0,0,0
 2027,144208,Daemon Ely,North Dakota,10,8,8,0,2,0,0,0,0,0,0,0
 2027,144209,Chiek Diallo,St. Bonaventure,1,1,1,1,1,0,0,0,0,1,0,1
@@ -3734,10 +3737,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144266,Talan Staley,Bowling Green,0,0,0,0,0,0,0,1,0,0,0,0
 2027,144268,KJ Torbert,Bowling Green,13,4,7,0,0,0,0,7,0,2,0,1
 2027,144269,Antonio Shannon,Grambling St.,10,8,6,3,5,1,13,32,12,0,0,0
-2027,144270,Antoine Shannon,Grambling St.,7,6,4,1,5,1,4,9,4,0,0,0
+2027,144270,Antoine Shannon,Grambling St.,7,6,4,1,5,1,6,9,6,0,0,0
 2027,144272,Colin Byrd,Grambling St.,0,0,0,0,0,0,0,1,0,0,0,0
-2027,144273,Imokhuede Erims,Grambling St.,2,2,1,0,1,0,1,3,1,0,0,0
-2027,144274,Isaiah Howard,Grambling St.,29,25,9,11,11,0,12,23,9,4,0,2
+2027,144273,Imokhuede Erims,Grambling St.,4,2,3,0,2,0,1,4,1,0,0,0
+2027,144274,Isaiah Howard,Grambling St.,30,29,9,14,13,0,14,27,10,4,0,2
 2027,144275,Willie Foster,Northern Kentucky,22,16,3,5,15,0,10,25,10,5,1,1
 2027,144277,Gabrielius Jokubauskas,Northern Kentucky,1,4,0,1,2,0,8,24,7,0,0,0
 2027,144279,Aiden Derkack,Dayton,38,16,19,2,6,0,8,17,7,3,0,2
@@ -3769,7 +3772,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144311,Marcis Ponder,Florida St.,33,18,17,0,2,0,0,0,0,16,2,9
 2027,144312,Amare Robinson,Florida St.,1,2,0,0,1,0,0,1,0,0,0,0
 2027,144313,Jasen Lopez,Florida St.,5,3,2,0,4,0,3,5,1,0,0,0
-2027,144314,Mohamed Sankhe,Washington St.,12,3,3,0,2,0,0,0,0,3,0,1
+2027,144314,Mohamed Sankhe,Washington St.,16,3,4,0,2,0,0,0,0,4,0,1
 2027,144315,Maximo Adams,North Carolina,15,13,5,4,7,1,18,25,16,3,0,2
 2027,144316,Sayon Keita,North Carolina,25,20,15,1,5,1,0,0,0,14,5,12
 2027,144317,Alex Samodurov,North Carolina,9,5,2,2,4,2,5,8,5,1,0,0
@@ -3818,9 +3821,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144367,Jayden Wright,Eastern Illinois,6,4,0,8,9,0,11,17,6,0,0,0
 2027,144368,Gavin Welch,Eastern Illinois,2,5,2,9,17,6,21,37,21,0,0,0
 2027,144369,Tanner Vogel,Eastern Illinois,32,13,21,0,6,0,8,18,7,4,0,4
-2027,144370,Korie Corbett,UAB,0,3,0,1,1,0,1,4,1,0,0,0
+2027,144370,Korie Corbett,UAB,2,4,0,2,1,0,1,4,1,0,0,0
 2027,144371,Kaleb Davis,UAB,3,1,0,1,0,0,0,0,0,1,0,0
-2027,144372,Tim Holliday,UAB,0,0,0,0,0,0,2,2,2,0,0,0
+2027,144372,Tim Holliday,UAB,0,0,0,0,0,0,5,4,5,0,0,0
 2027,144373,Matt Mbole,UAB,4,3,2,0,2,0,0,0,0,3,1,2
 2027,144374,Kamden McGilveary,Ball St.,13,8,4,1,1,0,2,9,2,2,0,0
 2027,144375,Aris Rodriguez,Utah Tech,16,16,7,4,12,0,8,22,7,3,1,2
@@ -3829,7 +3832,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144378,Will Dopfer,Longwood,4,5,1,0,0,0,0,4,0,1,1,1
 2027,144381,David Musis,Florida Atlantic,5,1,3,0,1,0,1,2,1,0,0,0
 2027,144382,Matthew Puodziukaitis,Florida Atlantic,0,1,0,0,1,0,1,0,1,0,1,0
-2027,144383,Felipe Quinones,Florida Atlantic,26,17,3,7,9,0,2,15,2,1,0,0
+2027,144383,Felipe Quinones,Florida Atlantic,25,16,3,8,9,0,2,15,2,1,0,0
 2027,144384,Baylor Allen,Vanderbilt,0,0,0,0,0,0,0,4,0,0,0,0
 2027,144385,Anthony Brown Jr,Vanderbilt,7,4,3,7,8,0,15,27,7,0,0,0
 2027,144386,Chase Byington,Vanderbilt,0,0,0,0,0,0,1,3,1,0,0,0
@@ -3850,7 +3853,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144403,Jafet Valencia,Delaware,1,0,0,1,0,0,1,1,1,0,0,0
 2027,144404,Kuol Kuol,Missouri St.,0,1,0,0,0,0,0,0,0,0,0,0
 2027,144406,Kevin Stubblefield Jr,Missouri St.,8,12,1,7,14,0,6,9,6,0,0,0
-2027,144407,Jordan Williams,Illinois St.,0,1,0,1,0,1,1,1,1,0,0,0
+2027,144407,Jordan Williams,Illinois St.,0,1,0,1,0,1,2,1,2,0,0,0
 2027,144409,Amare Oba,Missouri St.,3,2,1,0,0,0,0,2,0,1,0,1
 2027,144410,Dylan Rowe,Missouri St.,8,11,1,14,17,2,0,2,0,1,0,0
 2027,144411,Ngundeng Ruey,Missouri St.,7,3,4,2,3,0,1,2,1,5,0,3
@@ -3899,7 +3902,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144468,Nolan Adekunle,Virginia,10,9,5,0,2,0,20,22,20,0,0,0
 2027,144469,Joseph Hartman,Michigan,1,2,1,2,1,2,4,8,4,0,0,0
 2027,144470,Favour Ibe,Virginia,4,0,2,1,0,1,0,1,0,1,0,1
-2027,144471,Jaidyn Coon,Iowa,20,5,17,0,1,0,2,3,2,14,1,13
+2027,144471,Jaidyn Coon,Iowa,21,5,18,0,1,0,2,4,2,14,1,13
 2027,144472,Ethan Harris,Iowa,0,1,0,0,1,0,5,5,5,0,0,0
 2027,144473,Lenny Anigbata,Chattanooga,18,9,12,0,4,0,20,33,19,6,1,6
 2027,144474,John Fleeman,Chattanooga,0,5,0,0,0,0,0,1,0,0,0,0
@@ -3913,8 +3916,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144483,Tre Powell,Chattanooga,0,3,0,0,1,0,0,4,0,0,0,0
 2027,144484,Anthony Swift,Chattanooga,1,0,1,0,0,0,0,1,0,1,0,1
 2027,144488,Ben Moser,Oklahoma,0,0,0,0,0,0,0,3,0,0,0,0
-2027,144489,Quincy Wadley,Oklahoma,8,6,1,2,1,0,4,21,3,2,0,0
-2027,144490,Gage Mayfield,Oklahoma,8,7,5,0,0,0,0,4,0,2,1,2
+2027,144489,Quincy Wadley,Oklahoma,10,6,2,2,2,0,7,22,6,3,0,1
+2027,144490,Gage Mayfield,Oklahoma,11,7,8,0,0,0,0,4,0,5,1,5
 2027,144491,Nasir Washington,Rider,1,6,0,8,12,0,3,15,3,0,0,0
 2027,144493,Richie Rosa,Rider,2,7,0,6,11,0,6,9,5,0,0,0
 2027,144494,Elton James,Georgia Southern,13,13,8,2,1,0,2,14,2,3,1,2
@@ -3951,9 +3954,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144529,Taesyn Slating,UMBC,0,0,0,0,0,0,1,0,1,0,0,0
 2027,144530,Carlos Varela,UMBC,11,4,5,0,2,0,6,22,3,0,0,0
 2027,144531,Evan Morton,UMBC,12,12,5,10,8,2,16,48,14,0,0,0
-2027,144532,Arius Alijosius,Holy Cross,0,2,0,0,2,0,29,44,25,0,0,0
-2027,144533,Kole Hanson,Holy Cross,7,9,1,7,13,3,15,29,14,0,0,0
-2027,144534,Tristen Wilson,Holy Cross,29,32,9,4,7,2,5,7,5,0,0,0
+2027,144532,Arius Alijosius,Holy Cross,0,2,0,0,2,0,32,48,28,0,0,0
+2027,144533,Kole Hanson,Holy Cross,7,10,1,8,14,3,15,32,14,0,0,0
+2027,144534,Tristen Wilson,Holy Cross,32,34,12,4,8,2,5,8,5,1,0,1
 2027,144535,Harris Reynolds,Clemson,2,5,0,0,0,0,3,5,3,0,0,0
 2027,144536,Sammy Jackson,VCU,1,7,1,1,2,1,6,11,5,1,1,1
 2027,144537,Amare James,Clemson,1,0,0,0,0,0,0,1,0,0,0,0
@@ -3965,7 +3968,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144543,Gavin Lowe,Weber St.,14,13,4,10,11,0,11,27,9,0,0,0
 2027,144544,Rahman Olajuwon,Louisiana,3,3,2,0,0,0,0,5,0,1,1,1
 2027,144545,Kosi Mgbejiofor,Holy Cross,2,3,1,0,0,0,0,0,0,0,0,0
-2027,144546,Jaelon Germany,Holy Cross,26,16,5,12,18,0,1,11,1,1,1,0
+2027,144546,Jaelon Germany,Holy Cross,28,16,5,13,19,0,2,12,1,1,1,0
 2027,144547,Liam Rigney,Holy Cross,2,1,1,0,0,0,0,0,0,0,0,0
 2027,144548,Elijah Williams,Baylor,28,8,18,0,3,0,8,23,8,12,1,10
 2027,144549,Dylan Mingo,Baylor,23,15,12,14,20,4,4,14,3,2,0,1
@@ -4013,7 +4016,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144610,Max Vanlaningham,Long Beach St.,6,4,2,0,2,0,0,0,0,0,0,0
 2027,144611,Jaden Tengan,Long Beach St.,12,14,1,14,13,4,19,30,17,0,0,0
 2027,144612,Brett Wright,Long Beach St.,0,2,0,0,0,0,23,27,22,0,0,0
-2027,144613,Aden Goffe,Idaho St.,1,3,0,3,1,0,2,4,0,0,0,0
+2027,144613,Aden Goffe,Idaho St.,1,5,0,3,1,0,2,4,0,0,0,0
 2027,144614,Omar Mowafak,Utah Valley,2,8,0,2,2,1,0,3,0,0,0,0
 2027,144615,Deng Deng,Utah Valley,5,6,5,0,0,0,1,3,1,4,0,4
 2027,144616,Sebastian Muchitsch,Utah Valley,1,1,1,0,1,0,0,1,0,0,0,0
@@ -4048,7 +4051,7 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144647,Marko Masic,Vermont,2,2,2,1,0,0,0,3,0,0,0,0
 2027,144649,Korbin Dixon,Elon,8,4,2,1,1,0,2,2,2,1,0,1
 2027,144650,Caleb Zhu,Elon,15,14,12,2,0,2,0,0,0,5,0,5
-2027,144651,Max Alexander,Houston Christian,25,13,2,18,14,3,9,12,5,0,0,0
+2027,144651,Max Alexander,Houston Christian,27,16,3,18,17,3,9,13,5,0,0,0
 2027,144655,Kobe Edwards,Charleston,8,2,2,3,1,0,1,3,0,1,0,1
 2027,144656,Jashawn Ladd,Charleston,1,1,1,0,1,0,1,5,1,0,0,0
 2027,144657,Nicolo Virginio,Charleston,1,0,0,0,0,0,1,2,1,0,0,0
@@ -4167,13 +4170,13 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144799,Mading Kuany,Georgia,7,4,5,0,0,0,8,20,8,5,3,4
 2027,144800,David Ugonna Ike,Georgia,2,3,2,0,0,0,0,0,0,2,0,2
 2027,144801,Kemauri Millender,Georgia,1,0,0,0,0,0,0,0,0,0,0,0
-2027,144802,Crue Gard,Mount St. Mary's,1,1,0,0,0,0,0,0,0,0,0,0
-2027,144803,Ryan Brzezanski,Mount St. Mary's,0,2,0,0,0,0,1,1,1,0,0,0
-2027,144804,Noah Limol,Mount St. Mary's,7,7,3,1,1,1,0,0,0,4,0,2
+2027,144802,Crue Gard,Mount St. Mary's,1,1,0,0,1,0,0,0,0,0,0,0
+2027,144803,Ryan Brzezanski,Mount St. Mary's,0,2,0,0,0,0,2,1,1,0,0,0
+2027,144804,Noah Limol,Mount St. Mary's,8,8,3,1,1,1,0,0,0,4,0,2
 2027,144805,Jayden Hodge,Northwestern,0,2,0,1,1,1,0,0,0,0,0,0
-2027,144806,Julien Smith,Mount St. Mary's,0,4,0,2,6,0,3,8,2,0,0,0
+2027,144806,Julien Smith,Mount St. Mary's,0,4,0,2,8,0,3,10,2,0,0,0
 2027,144808,Symon Ghai,Northwestern,7,5,7,1,1,1,0,0,0,3,2,3
-2027,144810,Miquel Llompart,Mount St. Mary's,0,2,0,0,0,0,1,13,1,0,0,0
+2027,144810,Miquel Llompart,Mount St. Mary's,0,2,0,0,1,0,1,15,1,0,0,0
 2027,144812,Juaquin Dixon,West Georgia,7,22,0,12,11,4,5,23,3,0,0,0
 2027,144813,Aleix Sempere,West Georgia,28,23,11,4,7,0,0,1,0,3,0,1
 2027,144814,Jaylin Sweat,West Georgia,1,0,1,0,0,0,0,0,0,0,0,0
@@ -4240,11 +4243,11 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144887,Pace Prosser,Siena,33,27,7,11,10,0,28,43,17,0,0,0
 2027,144888,Sei'Mir Roberson,Siena,0,1,0,0,0,0,0,0,0,0,0,0
 2027,144890,Angelos Bratakos,Siena,0,0,0,0,0,0,0,0,0,0,0,0
-2027,144891,Quintero Barnett,Middle Tennessee,27,14,5,8,13,0,24,39,24,0,0,0
+2027,144891,Quintero Barnett,Middle Tennessee,31,18,5,12,13,0,30,44,28,0,0,0
 2027,144892,Aiden Bolden,Middle Tennessee,0,1,0,0,1,0,0,0,0,0,0,0
-2027,144893,Landyn Colyer,Middle Tennessee,12,15,4,1,4,0,8,16,8,2,2,1
+2027,144893,Landyn Colyer,Middle Tennessee,12,16,4,1,4,0,8,18,8,2,2,1
 2027,144894,Braylin Davis,Middle Tennessee,0,0,0,0,1,0,0,0,0,0,0,0
-2027,144895,Kaleb Siler,Middle Tennessee,24,22,15,6,10,5,0,0,0,2,0,2
+2027,144895,Kaleb Siler,Middle Tennessee,25,23,15,6,10,5,0,0,0,2,0,2
 2027,144896,Garrison White,Middle Tennessee,0,0,0,0,1,0,0,0,0,0,0,0
 2027,144897,Ethan Butler,Syracuse,0,1,0,0,0,0,0,0,0,0,0,0
 2027,144898,Iker Martinez,Syracuse,1,1,1,0,0,0,0,0,0,0,0,0
@@ -4258,8 +4261,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,144907,Ian Bailey,UNC Asheville,7,2,4,0,1,0,0,0,0,0,0,0
 2027,144908,Logan Johnson,UNC Asheville,1,0,0,0,0,0,1,2,1,0,0,0
 2027,144911,Carter Fisk,Villanova,3,3,0,0,1,0,0,5,0,0,1,0
-2027,144912,Adam Oumiddoch,Villanova,8,7,2,2,4,0,7,15,7,0,0,0
-2027,144913,Luigi Suigo,Villanova,46,14,31,9,11,6,5,11,5,20,2,19
+2027,144912,Adam Oumiddoch,Villanova,8,7,2,2,5,0,7,15,7,0,0,0
+2027,144913,Luigi Suigo,Villanova,49,15,33,9,11,6,5,12,5,21,2,20
 2027,144914,Justin Caldwell,Georgetown,2,3,1,0,0,0,0,0,0,0,0,0
 2027,144915,Pedro Pastre,Georgetown,0,0,0,0,0,0,3,4,3,0,0,0
 2027,144917,Trevor Frank,Portland St.,2,0,1,0,1,0,4,11,3,0,0,0
@@ -4339,13 +4342,13 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145011,Jackson Kiss,UNLV,13,9,4,0,1,0,0,4,0,1,1,1
 2027,145012,Yusef Gray Jr,Iowa St.,2,0,2,0,1,0,0,1,0,0,0,0
 2027,145014,Dorian Rinaldo-Komlan,Iowa St.,1,1,1,0,0,0,0,0,0,0,0,0
-2027,145015,Jonas Boulefaa,Murray St.,8,5,5,0,2,0,14,13,12,2,1,2
-2027,145016,Pavle Nikolic,Murray St.,14,6,10,0,3,0,3,8,3,2,0,2
-2027,145017,Mark Padjen,Murray St.,1,0,1,0,0,0,2,2,2,0,0,0
-2027,145018,Navon Shabazz,Murray St.,1,1,0,1,0,0,0,4,0,0,1,0
-2027,145019,Talis Soulhac,Murray St.,23,17,5,1,2,0,4,19,3,0,0,0
+2027,145015,Jonas Boulefaa,Murray St.,8,6,5,1,2,0,15,16,13,2,1,2
+2027,145016,Pavle Nikolic,Murray St.,18,7,12,0,3,0,3,11,3,3,0,3
+2027,145017,Mark Padjen,Murray St.,2,0,1,0,0,0,2,2,2,0,0,0
+2027,145018,Navon Shabazz,Murray St.,2,1,1,1,0,0,0,6,0,0,1,0
+2027,145019,Talis Soulhac,Murray St.,24,20,5,1,2,0,5,19,4,0,0,0
 2027,145020,Cody Peck,Dayton,1,1,0,0,1,0,0,0,0,0,0,0
-2027,145021,Noah Cleveland,Illinois St.,24,9,21,2,1,1,0,0,0,8,0,8
+2027,145021,Noah Cleveland,Illinois St.,27,10,22,2,1,1,0,0,0,8,0,8
 2027,145022,Brandon Fussell,Samford,6,7,1,3,4,0,12,15,10,1,0,1
 2027,145024,Lawson Lee,Samford,1,2,1,0,0,0,0,1,0,0,0,0
 2027,145025,Diing Maiwen,Fairleigh Dickinson,6,2,5,1,1,0,5,7,5,5,1,5
@@ -4360,8 +4363,8 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145035,Elijah Hayeems,Bryant,6,4,2,1,3,0,0,5,0,1,0,0
 2027,145036,Connor Lyons,Bryant,1,0,0,0,2,0,3,14,3,0,0,0
 2027,145039,Thor Grissom,Bryant,0,0,0,0,0,0,1,0,1,0,0,0
-2027,145040,Yabi Aklog,Oregon St.,3,4,1,0,0,0,0,2,0,0,0,0
-2027,145041,Jemai Lake,Oregon St.,10,11,5,1,1,0,4,14,3,0,0,0
+2027,145040,Yabi Aklog,Oregon St.,5,4,2,0,0,0,0,2,0,0,0,0
+2027,145041,Jemai Lake,Oregon St.,10,12,5,1,1,0,5,17,4,0,0,0
 2027,145042,Kahu Treacher,Oregon St.,2,0,2,0,1,0,1,1,1,0,0,0
 2027,145043,Babacar Sane,St. John's,20,10,13,2,2,2,6,12,5,6,0,5
 2027,145044,Quinn Ellis,St. John's,39,7,13,7,12,5,3,20,3,3,0,2
@@ -4459,13 +4462,13 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145163,Hale Hansen,Montana St.,0,1,0,0,0,0,1,1,1,0,0,0
 2027,145164,Isaiah Crane,Montana St.,1,1,0,3,2,0,4,2,4,0,0,0
 2027,145165,DJ Johnson,Montana St.,0,0,0,0,0,0,0,2,0,0,0,0
-2027,145166,Danny Delgardo III,North Carolina A&T,4,8,2,10,13,0,16,25,11,1,0,1
-2027,145167,Saxton Simley,North Carolina A&T,11,10,7,5,9,3,2,6,2,4,0,3
-2027,145168,Vasileious Pourlidas,North Carolina A&T,0,0,0,3,5,0,15,19,13,0,0,0
+2027,145166,Danny Delgardo III,North Carolina A&T,7,8,4,10,15,0,17,31,12,1,0,1
+2027,145167,Saxton Simley,North Carolina A&T,12,10,8,5,11,3,2,7,2,4,0,3
+2027,145168,Vasileious Pourlidas,North Carolina A&T,0,0,0,3,5,0,15,23,13,0,0,0
 2027,145169,Matthew Webster,North Carolina A&T,2,1,1,0,3,0,0,5,0,0,0,0
-2027,145170,Brandon Ivery,North Carolina A&T,1,4,0,4,5,2,3,10,2,0,0,0
+2027,145170,Brandon Ivery,North Carolina A&T,2,4,1,4,6,2,3,12,2,1,0,1
 2027,145171,Rodney Westmoreland III,North Carolina A&T,2,2,1,2,0,2,0,2,0,0,0,0
-2027,145172,Antoine Hurns,North Carolina A&T,13,8,4,1,1,0,4,23,4,4,0,2
+2027,145172,Antoine Hurns,North Carolina A&T,19,10,7,2,1,0,4,24,4,8,0,5
 2027,145174,Trevon Carter-Givens,Creighton,20,4,13,1,1,1,0,0,0,16,0,13
 2027,145175,Katrelle Harmon,Creighton,21,21,4,1,5,0,0,11,0,3,0,1
 2027,145176,Wesly Rosa,Creighton,0,2,0,0,0,0,0,0,0,0,0,0
@@ -4548,11 +4551,11 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145271,Atticus Richmond,Kansas,0,0,0,0,0,0,0,4,0,0,0,0
 2027,145272,Tyran Stokes,Kansas,33,32,15,2,4,2,12,19,12,11,2,8
 2027,145273,Alexey Sereda,South Alabama,2,2,2,0,0,0,0,2,0,1,0,1
-2027,145274,Cheikh Biteye,Nicholls St.,5,1,2,0,1,0,0,3,0,2,0,1
+2027,145274,Cheikh Biteye,Nicholls St.,8,5,2,0,1,0,0,4,0,2,0,1
 2027,145275,Jah-Mel Bruce,Nicholls St.,10,5,0,0,5,0,1,10,1,0,0,0
 2027,145276,Mor Mboup,Nicholls St.,1,1,0,1,0,0,0,0,0,0,0,0
 2027,145277,AJ McPeters,Nicholls St.,1,0,0,2,5,0,10,10,9,0,0,0
-2027,145278,Jared Taylor,Nicholls St.,10,16,4,6,6,5,3,10,2,3,0,2
+2027,145278,Jared Taylor,Nicholls St.,11,24,4,6,6,5,3,10,2,3,1,2
 2027,145279,Mike Broxton jr,UTSA,10,4,8,1,0,1,0,0,0,6,3,6
 2027,145280,Chinedum Okpukpara,UTSA,1,3,1,0,2,0,0,0,0,0,0,0
 2027,145281,Kanyon Taylor,UTSA,0,0,0,0,0,0,0,3,0,0,0,0
@@ -4582,12 +4585,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145315,Landon Davis,Illinois,1,0,0,0,0,0,5,4,5,0,0,0
 2027,145316,Ethan Brown,Illinois,15,4,5,2,0,1,30,30,29,1,0,0
 2027,145317,Andre Stanton,Chicago St.,2,0,2,0,1,0,0,0,0,0,0,0
-2027,145318,Osmar Garcia-Araujo,Liberty,16,4,9,2,1,1,0,0,0,0,0,0
-2027,145320,Micah Bays,Cleveland St.,2,2,1,0,2,0,1,4,1,0,0,0
-2027,145321,Xavier McKinney,Cleveland St.,14,5,10,2,5,0,0,4,0,0,0,0
-2027,145322,Ogbe Uagboe,Cleveland St.,4,2,2,1,1,0,4,11,3,0,0,0
+2027,145318,Osmar Garcia-Araujo,Liberty,20,5,12,2,3,1,0,0,0,0,0,0
+2027,145320,Micah Bays,Cleveland St.,2,2,1,1,4,0,4,5,1,0,0,0
+2027,145321,Xavier McKinney,Cleveland St.,15,5,11,2,5,0,0,5,0,0,0,0
+2027,145322,Ogbe Uagboe,Cleveland St.,4,2,2,1,3,0,5,12,3,0,0,0
 2027,145324,Braden McCruter,Cleveland St.,0,0,0,0,0,0,0,1,0,0,0,0
-2027,145325,Gavin Headings,Cleveland St.,9,4,4,4,3,3,0,0,0,0,0,0
+2027,145325,Gavin Headings,Cleveland St.,10,4,5,4,3,3,0,0,0,0,0,0
 2027,145326,Theo Airhienbuwa,Seton Hall,1,2,1,0,0,0,0,0,0,1,1,1
 2027,145327,Ilay Dolinski,Seton Hall,9,3,7,0,3,0,3,0,3,0,0,0
 2027,145329,Darien Moore Jr.,Seton Hall,5,1,2,1,0,0,2,4,2,0,0,0
@@ -4614,11 +4617,12 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145354,Ethan Sheats,Nebraska Omaha,0,1,0,1,0,0,1,1,1,0,0,0
 2027,145356,Dylan Bordon,San Francisco,25,22,2,12,24,2,16,47,12,0,0,0
 2027,145357,Jordan Mathews,Saint Peter's,14,9,5,0,4,0,0,0,0,0,0,0
-2027,145358,Ne'quan Brown,Green Bay,15,17,8,5,7,0,10,29,7,3,0,2
+2027,145358,Ne'quan Brown,Green Bay,18,17,10,6,8,0,10,34,7,3,0,2
 2027,145359,Christian Burnett,Green Bay,2,2,1,0,0,0,3,5,2,0,0,0
-2027,145360,Ahmere Carson,Green Bay,29,22,10,4,7,0,11,32,7,0,0,0
+2027,145360,Ahmere Carson,Green Bay,32,23,10,4,10,0,12,33,8,0,0,0
 2027,145361,Tadej Colnaric,Green Bay,1,0,0,1,1,1,0,1,0,0,0,0
-2027,145362,Stewart Erhart,Green Bay,2,2,2,1,4,1,1,1,0,0,0,0
+2027,145362,Stewart Erhart,Green Bay,4,3,2,2,5,2,2,3,1,0,0,0
+2027,145363,Henry Gruetzmacher,Green Bay,0,0,0,0,1,0,0,0,0,0,0,0
 2027,145364,Clarence Payia,Green Bay,4,4,3,3,3,2,4,14,1,1,0,0
 2027,145366,Derrick Jackson Jr,UMKC,0,0,0,1,1,0,1,2,1,0,0,0
 2027,145367,Lincoln Goodwin,UMKC,8,16,4,11,16,0,15,23,15,1,0,0
@@ -4670,9 +4674,9 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145426,JJ Harris,Loyola Marymount,0,3,0,0,0,0,2,2,2,0,0,0
 2027,145428,Jordan Ghee,Boston College,0,1,0,0,0,0,0,0,0,0,0,0
 2027,145429,Zak Smrekar,Boston College,30,13,11,12,12,2,9,24,8,6,0,2
-2027,145430,Julian Dabrowski,UC Davis,0,0,0,0,0,0,0,1,0,0,0,0
-2027,145431,Caspian Jones,UC Davis,2,3,0,1,1,1,0,0,0,0,0,0
-2027,145432,Nnadalu Noble,UC Davis,0,1,0,0,0,0,0,1,0,0,0,0
+2027,145430,Julian Dabrowski,UC Davis,0,1,0,0,0,0,0,1,0,0,0,0
+2027,145431,Caspian Jones,UC Davis,2,4,0,1,1,1,0,2,0,0,0,0
+2027,145432,Nnadalu Noble,UC Davis,2,2,0,0,0,0,0,1,0,1,1,0
 2027,145433,Koby Moir,UC Davis,0,0,0,0,0,0,0,1,0,0,0,0
 2027,145434,David Abisogun,Texas St.,3,4,1,0,1,0,0,0,0,1,0,1
 2027,145435,Kole Grandison,Texas St.,2,3,1,3,3,1,7,3,6,0,0,0
@@ -4784,11 +4788,11 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145560,Ali Diouf,Quinnipiac,9,4,4,1,5,1,2,9,2,3,1,3
 2027,145562,Michael Parrotta,Quinnipiac,1,13,0,0,0,0,1,3,1,0,0,0
 2027,145563,Lucas Sekasi,Quinnipiac,19,17,2,7,31,1,11,17,7,2,0,1
-2027,145564,Blake Nettles,Jackson St.,9,5,1,0,2,0,1,1,1,2,0,0
-2027,145566,AT Manyuon,Jackson St.,15,14,5,1,8,0,4,12,1,4,0,2
+2027,145564,Blake Nettles,Jackson St.,10,7,2,0,2,0,1,1,1,2,0,0
+2027,145566,AT Manyuon,Jackson St.,19,15,6,2,8,0,4,12,1,4,0,2
 2027,145567,DJ Davis,Jackson St.,1,2,1,4,21,0,11,27,9,0,0,0
-2027,145568,TK Lawson,Jackson St.,2,5,1,0,2,0,0,1,0,1,0,0
-2027,145569,Nikk Williams,Jackson St.,20,9,16,2,5,1,2,3,2,6,1,6
+2027,145568,TK Lawson,Jackson St.,2,6,1,0,2,0,0,1,0,1,0,0
+2027,145569,Nikk Williams,Jackson St.,22,10,17,2,6,1,2,3,2,6,1,6
 2027,145570,Matthieu Biembongo,Western Illinois,10,8,7,2,5,0,0,0,0,1,0,1
 2027,145571,Jordan Cain,Western Illinois,11,9,4,0,3,0,0,3,0,0,0,0
 2027,145572,Isaiah Davis,Western Illinois,1,2,1,0,2,0,0,2,0,0,0,0
@@ -4798,10 +4802,10 @@ year,pid,player,team,rim_made,rim_miss,rim_assisted,mid_made,mid_miss,mid_assist
 2027,145577,Daivion Traylor,Western Illinois,37,18,20,8,12,4,0,0,0,14,0,12
 2027,145578,Shay Stephens,Western Illinois,8,3,0,1,4,0,18,33,17,0,0,0
 2027,145579,Taye Moore,Western Illinois,9,10,2,1,15,0,7,17,5,0,0,0
-2027,145580,Gavin Edwards,Wagner,1,6,0,1,2,0,1,8,1,0,0,0
-2027,145581,Jaren Curtis,Wagner,5,5,1,1,2,0,2,7,2,0,0,0
+2027,145580,Gavin Edwards,Wagner,1,6,0,2,2,0,1,8,1,0,0,0
+2027,145581,Jaren Curtis,Wagner,8,5,2,1,3,0,2,8,2,0,0,0
 2027,145582,Fredrick Hassan,Wagner,1,2,0,0,1,0,0,2,0,0,0,0
-2027,145583,Daye Kaba,Wagner,9,10,3,0,2,0,2,5,2,0,1,0
+2027,145583,Daye Kaba,Wagner,15,12,4,0,3,0,2,6,2,0,1,0
 2027,145584,Dennis Johnson III,Portland St.,15,8,6,5,10,2,13,15,12,0,0,0
 2027,145585,Sayed Sayed,Texas Southern,2,5,1,1,1,0,1,6,1,0,0,0
 2027,145588,Micah Bell,Prairie View A&M,13,10,3,8,19,1,3,15,3,4,0,0
