@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       year:
-        description: "Season year (2026 => 2025-2026)"
+        description: "Season year (2027 => 2026-2027)"
         required: true
-        default: "2026"
+        default: "2027"
       season_type:
         description: "regular, postseason, or both"
         required: true
@@ -14,7 +14,7 @@ on:
       teams_csv:
         description: "Path to teams CSV in repo"
         required: true
-        default: "player_cards_pipeline/data/manual/plays_2026_teams.csv"
+        default: "player_cards_pipeline/data/manual/plays_2027_teams.csv"
       team_col:
         description: "Team column name in teams CSV"
         required: true
@@ -69,12 +69,12 @@ jobs:
             echo "teams_csv exists: ${{ inputs.teams_csv }}"
             exit 0
           fi
-          echo "teams_csv missing, generating from bt_advstats_2026.csv -> ${{ inputs.teams_csv }}"
+          echo "teams_csv missing, generating from bt_advstats_${{ inputs.year }}.csv -> ${{ inputs.teams_csv }}"
           python3 - <<'PY'
           import csv
           from pathlib import Path
 
-          src = Path("player_cards_pipeline/data/bt/bt_advstats_2026.csv")
+          src = Path("player_cards_pipeline/data/bt/bt_advstats_${{ inputs.year }}.csv")
           out = Path("${{ inputs.teams_csv }}")
           teams = set()
           if src.exists():
@@ -181,12 +181,12 @@ jobs:
             echo "teams_csv exists: ${{ inputs.teams_csv }}"
             exit 0
           fi
-          echo "teams_csv missing, generating from bt_advstats_2026.csv -> ${{ inputs.teams_csv }}"
+          echo "teams_csv missing, generating from bt_advstats_${{ inputs.year }}.csv -> ${{ inputs.teams_csv }}"
           python3 - <<'PY'
           import csv
           from pathlib import Path
 
-          src = Path("player_cards_pipeline/data/bt/bt_advstats_2026.csv")
+          src = Path("player_cards_pipeline/data/bt/bt_advstats_${{ inputs.year }}.csv")
           out = Path("${{ inputs.teams_csv }}")
           teams = set()
           if src.exists():
@@ -292,12 +292,12 @@ jobs:
             echo "teams_csv exists: ${{ inputs.teams_csv }}"
             exit 0
           fi
-          echo "teams_csv missing, generating from bt_advstats_2026.csv -> ${{ inputs.teams_csv }}"
+          echo "teams_csv missing, generating from bt_advstats_${{ inputs.year }}.csv -> ${{ inputs.teams_csv }}"
           python3 - <<'PY'
           import csv
           from pathlib import Path
 
-          src = Path("player_cards_pipeline/data/bt/bt_advstats_2026.csv")
+          src = Path("player_cards_pipeline/data/bt/bt_advstats_${{ inputs.year }}.csv")
           out = Path("${{ inputs.teams_csv }}")
           teams = set()
           if src.exists():

@@ -18,7 +18,6 @@ from zoneinfo import ZoneInfo
 
 
 BASE_URL = "https://api.collegebasketballdata.com"
-DEFAULT_API_KEY = "SXMeiEWTsy0KNablQhQVQBL7LhVcVnubACJUUAoeT/xWHKo+kV0fAxjAjaHEc6Ph"
 
 
 def log(msg: str) -> None:
@@ -133,6 +132,8 @@ class Client:
             self.request_count += 1
             if self.sleep_sec > 0:
                 time.sleep(self.sleep_sec)
+        if status != 200:
+            raise RuntimeError(f"CBBD {path} failed (HTTP {status}) after {self.request_count} requests")
         return status, body
 
 
@@ -285,7 +286,7 @@ def main() -> None:
     manifest_dir = out / "manifest"
     manifest_dir.mkdir(parents=True, exist_ok=True)
     manifest_path = manifest_dir / "plays_daily_ingest.json"
-    api_key = os.getenv("CBBD_API_KEY", DEFAULT_API_KEY).strip()
+    api_key = os.getenv("CBBD_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("Missing CBBD_API_KEY")
 

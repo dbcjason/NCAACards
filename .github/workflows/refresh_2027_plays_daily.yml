@@ -8,7 +8,7 @@ on:
         required: false
         default: ""
   schedule:
-    - cron: '30 10 * * *'
+    - cron: '30 10 * 1-4,11-12 *'
 
 concurrency:
   group: refresh-2027-plays-${{ github.ref }}
@@ -35,6 +35,8 @@ jobs:
         with:
           python-version: '3.11'
       - name: Append 2027 plays
+        env:
+          CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
         run: |
           EXTRA_ARGS=""
           if [ -n "${{ github.event.inputs.target_date }}" ]; then

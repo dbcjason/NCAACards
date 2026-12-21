@@ -31,7 +31,6 @@ except Exception:  # noqa: BLE001
 
 
 BASE_URL = "https://api.collegebasketballdata.com"
-API_KEY = "SXMeiEWTsy0KNablQhQVQBL7LhVcVnubACJUUAoeT/xWHKo+kV0fAxjAjaHEc6Ph"
 
 
 def log(msg: str) -> None:
@@ -437,6 +436,8 @@ class Client:
                 txt = resp.read().decode("utf-8", errors="replace")
                 body = json.loads(txt) if txt else None
         except HTTPError as e:
+            if e.code in (401, 403, 429):
+                raise RuntimeError(f"CBBD {path} failed (HTTP {e.code})") from e
             status = int(e.code)
             txt = e.read().decode("utf-8", errors="replace")
             try:
@@ -781,9 +782,9 @@ def main() -> None:
     max_csv_bytes = int(max(args.max_csv_mb, 0) * 1024 * 1024)
 
     # Support GitHub Actions and local runs without editing code.
-    api_key = os.environ.get("CBBD_API_KEY", API_KEY).strip()
+    api_key = os.environ.get("CBBD_API_KEY", "").strip()
     if not api_key:
-        raise RuntimeError("Missing API key. Set CBBD_API_KEY or set API_KEY in the script.")
+        raise RuntimeError("Missing API key. Set CBBD_API_KEY.")
 
     out = Path(args.out_root) / season_label(args.year)
     ensure_dir(out / "raw")
