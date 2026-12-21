@@ -1,4 +1,4 @@
-name: Refresh 2027 Plays (Daily)
+name: Refresh 2027 Plays (Manual)
 
 on:
   workflow_dispatch:
@@ -7,8 +7,6 @@ on:
         description: "Optional YYYY-MM-DD; blank uses yesterday ET"
         required: false
         default: ""
-  schedule:
-    - cron: '30 10 * 1-4,11-12 *'
 
 concurrency:
   group: refresh-2027-plays-${{ github.ref }}
